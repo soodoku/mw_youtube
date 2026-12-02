@@ -1,4 +1,4 @@
-"""Generate the manuscript's sample descriptions and pilot estimates from frozen rows."""
+"""Generate the manuscript's sample descriptions and estimates from frozen rows."""
 
 import argparse
 import json
@@ -15,31 +15,21 @@ from mw_youtube.records import read, save
 def generate(snapshot, target, out):
     run = snapshot / "runs" / f"delhi{target}_per_minute"
     manifest = run / "selected.csv"
-    frozen = manifest.exists()
-    if not frozen:
-        manifest = run / "verified_so_far.csv"
     pilot = snapshot / "selected_30.csv"
     catalog = snapshot / "video_metadata.jsonl"
     selected = read(manifest)
-    party_data = snapshot / "analysis" / "delhi30_apparent_diners" / "muse"
-    all_diners = snapshot / "analysis" / f"delhi{target}_apparent_diners" / "muse"
-    coded = (
-        all_diners if frozen and (all_diners / "spend.json").exists() else party_data
-    )
-    analysis_manifest = manifest if coded == all_diners else pilot
-    summary, original = (
-        profile(path, catalog) for path in (manifest, analysis_manifest)
-    )
-    frames = read(coded / "frames.csv")
-    people = read(coded / "sightings.csv")
+    party_data = snapshot / "analysis" / f"delhi{target}_apparent_diners" / "muse"
+    summary = profile(manifest, catalog)
+    frames = read(party_data / "frames.csv")
+    people = read(party_data / "sightings.csv")
     estimates = {
         (r["population"], r["roles"], r["frame_quality"]): r
         for r in estimate_shares(frames, people, ("all_visible", *APPARENT))
         if r["venue"] == "all"
     }
-    pilot_ids = {r["video_id"] for r in read(analysis_manifest)}
-    if {r["video_id"] for r in frames} != pilot_ids:
-        raise ValueError("Annotation roster and pilot selection disagree")
+    selected_ids = {r["video_id"] for r in selected}
+    if {r["video_id"] for r in frames} != selected_ids:
+        raise ValueError("Annotation roster and frozen selection disagree")
     receipts = [
         snapshot / "frames" / "per_minute" / r["video_id"] / "complete.json"
         for r in selected
@@ -49,13 +39,12 @@ def generate(snapshot, target, out):
         for p in receipts
         if p.is_file()
     }
-    pilot_counts = [n for vid, n in counts.items() if vid in pilot_ids]
     if (
-        len(pilot_counts) != len(pilot_ids)
-        or sum(pilot_counts) != len(frames)
+        counts.keys() != selected_ids
+        or sum(counts.values()) != len(frames)
         or len({r["frame_id"] for r in frames}) != len(frames)
     ):
-        raise ValueError("Pilot image receipts and coded frame coverage disagree")
+        raise ValueError("Image receipts and coded frame coverage disagree")
     discovery = json.loads((snapshot / "result.json").read_text())
     primary = estimates["apparent_diner", "everyone", "readable"]
     visible = estimates["all_visible", "everyone", "readable"]
@@ -83,32 +72,19 @@ def generate(snapshot, target, out):
             + r" \\"
         )
     sample = []
-    for label, a, b in [
-        ("Eligible uploads", original["uploads"], summary["uploads"]),
-        ("Distinct channels", original["channels"], summary["channels"]),
-        (
-            "Channels contributing one upload",
-            original["single_upload_channels"],
-            summary["single_upload_channels"],
-        ),
-        (
-            "Uploads with publisher coordinates",
-            original["publisher_coordinates"],
-            summary["publisher_coordinates"],
-        ),
-        (
-            "Uploads with a reported filming date",
-            original["recording_dates_supplied"],
-            summary["recording_dates_supplied"],
-        ),
+    for label, value in [
+        ("Eligible videos", summary["uploads"]),
+        ("Distinct channels", summary["channels"]),
+        ("Channels contributing one video", summary["single_upload_channels"]),
+        ("Videos with publisher coordinates", summary["publisher_coordinates"]),
+        ("Videos with a reported filming date", summary["recording_dates_supplied"]),
         (
             "Distinct publication dates",
-            len({r["published_utc"][:10] for r in read(analysis_manifest)}),
             len({r["published_utc"][:10] for r in selected}),
         ),
-        ("Sampled images", f"{sum(pilot_counts):,}", f"{sum(counts.values()):,}"),
+        ("Sampled images", f"{sum(counts.values()):,}"),
     ]:
-        sample.append(f"{label} & {a} & {b}" + r" \\")
+        sample.append(f"{label} & {value}" + r" \\")
     published = sorted(r["published_utc"][:10] for r in selected)
     without_both = estimates["apparent_diner", "exclude_both", "readable"]
     confirmed_roles = estimates[
@@ -119,9 +95,8 @@ def generate(snapshot, target, out):
     classified = int(primary["n_women"]) + int(primary["n_men"])
     raw_share = 100 * int(primary["n_women"]) / classified
     macros = dict(
-        PilotUploads=original["uploads"],
-        PilotChannels=original["channels"],
-        PilotFrames=len(frames),
+        PilotUploads=summary["uploads"],
+        PilotFrames=f"{len(frames):,}",
         PilotWomen=primary["n_women"],
         PilotMen=primary["n_men"],
         PilotWomenShare=f"{float(primary['percent_women']):.1f}",
@@ -133,6 +108,7 @@ def generate(snapshot, target, out):
         WithDrinks=f"{float(with_drinks['percent_women']):.1f}",
         RawShare=f"{raw_share:.1f}",
         Contributing=primary["contributing_videos"],
+        VisibleUnclear=f"{int(visible['n_gender_unclear']):,}",
         UnclearGender=primary["n_gender_unclear"],
         UnclearAge=primary["n_age_unclear"],
         CompleteFrames=sum(r["quality"] == "countable" for r in frames),
@@ -141,6 +117,7 @@ def generate(snapshot, target, out):
         LastDate=published[-1],
         CurrentUploads=summary["uploads"],
         SampleChannels=summary["channels"],
+        LargestChannelUploads=summary["channel_counts"][0]["uploads"],
         PartyReviewUploads=len(read(pilot)),
         Searches=discovery["searches"],
         Hits=f"{discovery['hits']:,}",
@@ -164,6 +141,9 @@ def generate(snapshot, target, out):
             )
             macros[prefix_name + "Opportunity"] = row["eligible_frames"]
             macros[prefix_name + label + "Videos"] = row["event_videos"]
+    shared = party["everyone", "two_or_more", "same_party"]
+    macros["PartyLow"] = f"{float(shared['video_low95']):.1f}"
+    macros["PartyHigh"] = f"{float(shared['video_high95']):.1f}"
     opportunities = [
         r
         for r in read(party_data / "party_frames.csv")
@@ -171,15 +151,30 @@ def generate(snapshot, target, out):
     ]
     positive = [r for r in opportunities if r["same_party"] == "1"]
     contributions = Counter(r["video_id"] for r in positive)
-    top_id, top_n = contributions.most_common(1)[0]
-    remainder = [r for r in opportunities if r["video_id"] != top_id]
+    top_channel, top_n = Counter(r["channel_id"] for r in positive).most_common(1)[0]
+    remainder = [r for r in opportunities if r["channel_id"] != top_channel]
     remaining_yes = [r for r in remainder if r["same_party"] == "1"]
+    top_title = next(
+        r["channel_title"]
+        for r in summary["channel_counts"]
+        if r["channel_id"] == top_channel
+    )
+    macros["PartyChannel"] = (
+        top_title.replace("&", r"\&").replace("_", r"\_").replace("%", r"\%")
+    )
+    pilot_ids = {r["video_id"] for r in read(pilot)}
+    nested = [r for r in positive if r["video_id"] in pilot_ids]
+    macros["NestedFrames"] = len(nested)
+    macros["NestedVideos"] = len({r["video_id"] for r in nested})
     mixed = [r for r in opportunities if r["mixed_in_frame"] == "1"]
 
     def weight(rows):
         return sum(float(r["within_video_weight"]) for r in rows)
 
     small_numbers = "zero one two three four five six seven eight nine".split()
+    for name in ("NestedFrames", "NestedVideos"):
+        n = macros[name]
+        macros[name] = small_numbers[n] if n < len(small_numbers) else str(n)
     for name, n in (
         ("PartyFramesWords", len(positive)),
         ("PartyVideosWords", len(contributions)),

@@ -32,8 +32,23 @@ def run(snapshot, selection, cap, workers, pilot=None):
         code(folder, packet, cap, output / "muse_ledger", only)
         print(video, len(rows) if only is None else len(only), flush=True)
 
+    from museclient import BudgetError
+
+    def attempt(video):
+        try:
+            one(video)
+        except BudgetError:
+            return video
+
     with ThreadPoolExecutor(max_workers=workers) as pool:
-        list(pool.map(one, videos if pilot is None else pilot))
+        deferred = [
+            v
+            for v in pool.map(attempt, videos if pilot is None else pilot)
+            if v is not None
+        ]
+    # Once concurrent reservations settle, a deferred call can fit the original cap.
+    for video in deferred:
+        one(video)
 
 
 if __name__ == "__main__":

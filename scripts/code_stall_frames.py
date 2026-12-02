@@ -8,6 +8,7 @@ from pathlib import Path
 from prepare_frame_review import KEY, META, prepare, table
 
 from mw_youtube.codebook import book_sha, frozen_context, prompt, schema, validate
+from mw_youtube.muse import complete
 from mw_youtube.records import save
 
 
@@ -42,7 +43,8 @@ def run(folder, out, cap, ledger=None, only=None):
                 "image_url": {"url": f"data:image/jpeg;base64,{image}"},
             },
         ]
-        answer, call = client.complete(
+        answer, call = complete(
+            client,
             [{"role": "user", "content": content}],
             schema(book),
             name="stall_frame",

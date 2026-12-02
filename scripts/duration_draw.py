@@ -355,8 +355,8 @@ def follow_reviews(snapshot, target, review_through=0):
         for name in ("screening.csv", "footage_reviews.csv", "machine_screening.csv")
     ]
 
-    def revision():
-        return tuple((p.stat().st_mtime_ns, p.stat().st_size) for p in watched)
+    def revision(files):
+        return tuple((p.stat().st_mtime_ns, p.stat().st_size) for p in files)
 
     with ExitStack() as stack:
         page = None
@@ -371,7 +371,7 @@ def follow_reviews(snapshot, target, review_through=0):
         while True:
             # The screening pass refreshes machine_screening.csv itself. Watch
             # the two reviewer-maintained inputs for edits made during capture.
-            before = revision()[:2]
+            before = revision(watched[:2])
             status = run(snapshot, target, images_only=True, page_provider=get_page)
             if (
                 status["errors"]
@@ -379,14 +379,14 @@ def follow_reviews(snapshot, target, review_through=0):
                 or status["next_review"] is None
             ):
                 return status
-            after = revision()
+            after = revision(watched)
             if after[:2] != before:
                 continue
             if review_through:
                 folder = snapshot / "eligibility" / "footage"
                 for row in resolve(read(watched[0]), read(watched[2])):
                     rank = int(row["video_rank"])
-                    if rank > review_through or revision() != after:
+                    if rank > review_through or revision(watched) != after:
                         break
                     receipt = folder / f"{rank:04d}_{row['video_id']}" / "review.json"
                     if row["decision"] or rank in attempted or receipt.exists():
@@ -409,7 +409,7 @@ def follow_reviews(snapshot, target, review_through=0):
                 status["next_review"],
                 flush=True,
             )
-            while revision() == after:
+            while revision(watched) == after:
                 time.sleep(15)
 
 

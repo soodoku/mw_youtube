@@ -16,6 +16,7 @@ class DiningPartyTest(unittest.TestCase):
             frame = dict(
                 frame_id="f",
                 video_id="v",
+                channel_id="channel",
                 watch_at="source",
                 quality="countable",
                 within_video_weight=1,

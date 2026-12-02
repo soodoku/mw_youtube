@@ -6,7 +6,7 @@ REVIEW_THROUGH ?= 495
 FRAME_PYTHON = uv run --no-project --with-requirements requirements-frames.txt python
 
 .PHONY: paper capture status monthly-plan monthly-collect combine
-paper: pilot-parties
+paper: dining-parties
 	python3 scripts/manuscript_tables.py $(SNAPSHOT) --target $(TARGET)
 	cd ms && latexmk -Werror -xelatex -interaction=nonstopmode -halt-on-error main.tex
 
@@ -17,10 +17,10 @@ status:
 	$(FRAME_PYTHON) scripts/duration_draw.py $(SNAPSHOT) --target $(TARGET) --status
 
 monthly-plan:
-	python3 scripts/collect_candidates.py plan --city delhi --year 2025 --topic street_food --monthly --max-results 50
+	python3 scripts/collect_candidates.py plan --city $(CITY) --year $(YEAR) --topic street_food --monthly --max-results 50
 
 monthly-collect:
-	python3 scripts/collect_candidates.py collect --snapshot $(SNAPSHOT)/waves/monthly50 --city delhi --year 2025 --topic street_food --monthly --max-results 50
+	python3 scripts/collect_candidates.py collect --snapshot $(SNAPSHOT)/waves/monthly50 --city $(CITY) --year $(YEAR) --topic street_food --monthly --max-results 50
 
 combine:
 	$(FRAME_PYTHON) scripts/combine_waves.py --reuse-first $(SNAPSHOT)_combined $(SNAPSHOT) $(SNAPSHOT)/waves/monthly50
@@ -39,7 +39,7 @@ FRAME_INDEX = $(SNAPSHOT)/analysis/$(DRAW)/uncoded/$(CITY)_$(YEAR)_street_food_$
 PILOT = $(SNAPSHOT)/analysis/delhi30_apparent_diners/muse
 NEW_CITIES = ho_chi_minh_city london dhaka karachi
 
-.PHONY: muse pilot-parties city-discovery
+.PHONY: muse dining-parties city-discovery
 muse:
 	@test -n "$(CAP_USD)" || { echo "Set CAP_USD to the authorized cumulative Muse limit."; exit 1; }
 	@test -s "$(FRAME_INDEX)"
@@ -49,8 +49,8 @@ muse:
 	python3 scripts/summarize_apparent_diners.py $(SNAPSHOT) $(ROSTER) $(DINERS)
 	python3 scripts/dining_parties.py $(DINERS) $(DINERS)/party_pair_reviews.csv --queue $(if $(filter delhi,$(CITY)),--seed $(PILOT)/party_pair_reviews.csv)
 
-pilot-parties:
-	python3 scripts/dining_parties.py $(PILOT) $(PILOT)/party_pair_reviews.csv $(PILOT)
+dining-parties:
+	python3 scripts/dining_parties.py $(DINERS) $(DINERS)/party_pair_reviews.csv $(DINERS)
 
 city-discovery:
 	@set -e; for city in $(NEW_CITIES); do \
@@ -58,3 +58,7 @@ city-discovery:
 	    folder="data/$${city}_$(YEAR)_street_food"; \
 	    test -f "$$folder/screening.csv" || python3 scripts/sample_videos.py queue "$$folder"; \
 	done
+
+.PHONY: archive
+archive:
+	python3 scripts/package_data.py $(SNAPSHOT) $(TARGET) $(SNAPSHOT)/runs/$(DRAW)/delhi-street-food-data.zip

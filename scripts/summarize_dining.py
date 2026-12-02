@@ -126,15 +126,15 @@ def eligible(row, population, roles, venue, complete):
     }[roles]
 
 
-def cluster_interval(rows, clusters, field):
+def cluster_interval(rows, clusters, field, outcome="group", positive="woman"):
     totals = {g: [0.0, 0.0] for g in sorted(clusters)}
     for r in rows:
         weight = float(r["within_video_weight"])
-        totals[r[field]][0] += weight * (r["group"] == "woman")
+        totals[r[field]][0] += weight * (r[outcome] == positive)
         totals[r[field]][1] += weight
     values = list(totals.values())
     informative = sum(den > 0 for _, den in values)
-    if informative < 2 or len({r["group"] for r in rows}) < 2:
+    if informative < 2 or len({r[outcome] for r in rows}) < 2:
         return informative, None, None
     rng = random.Random(20261121)
     shares = []
@@ -241,6 +241,10 @@ def run(design, coding, out, review=None):
         json.loads(p.read_text()) for p in (coding / "muse_ledger").glob("*.json")
     ]
     if entries:
+        image_ids = {f["jpeg_sha256"] for f in frames}
+        entries = [
+            e for e in entries if e.get("key_extra", {}).get("sha256") in image_ids
+        ]
         calls = {v["call_id"] for v in entries if v["status"] == "valid"}
         if any(f["call_id"] not in calls for f in frames):
             raise ValueError("Frame references a missing contributor ledger entry")

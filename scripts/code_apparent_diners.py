@@ -2,6 +2,7 @@
 
 import argparse
 import base64
+import fcntl
 import hashlib
 import json
 from collections import defaultdict
@@ -10,6 +11,7 @@ from pathlib import Path
 
 from mw_youtube.codebook import choices, object_schema
 from mw_youtube.design import CONFIG
+from mw_youtube.muse import complete
 from mw_youtube.records import read, save
 
 BOOK = json.loads((CONFIG / "apparent_diner.json").read_text())
@@ -70,7 +72,7 @@ def run(snapshot, data, cap, workers, pilot=None):
         + json.dumps(BOOK["categories"], ensure_ascii=False)
     )
 
-    def annotate(frame):
+    def annotate_one(frame):
         vid = frame["video_id"]
         name = f"i{frame['interval']}_r{frame['rank']}.jpg"
         people = roster[frame["frame_id"]]
@@ -99,7 +101,8 @@ def run(snapshot, data, cap, workers, pilot=None):
                 },
             },
         ]
-        answer, call = client.complete(
+        answer, call = complete(
+            client,
             [{"role": "user", "content": content}],
             SCHEMA,
             name="apparent_diners",
@@ -121,6 +124,14 @@ def run(snapshot, data, cap, workers, pilot=None):
             )
             + "\n",
         )
+
+    def annotate(frame):
+        # A second worker seeing an in-flight identical Muse request must wait for its receipt.
+        locks = root / "frame_locks"
+        locks.mkdir(exist_ok=True)
+        with (locks / frame["frame_id"]).open("a") as handle:
+            fcntl.flock(handle, fcntl.LOCK_EX)
+            annotate_one(frame)
 
     deferred = []
 

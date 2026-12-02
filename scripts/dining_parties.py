@@ -5,7 +5,7 @@ from collections import defaultdict
 from itertools import product
 from pathlib import Path
 
-from summarize_dining import eligible
+from summarize_dining import cluster_interval, eligible
 
 from mw_youtube.records import read, table
 
@@ -63,6 +63,7 @@ def review_queue(data, out, seed=None):
 
 def summarize(data, reviews, out):
     frames, people = read(data / "frames.csv"), read(data / "sightings.csv")
+    clusters = {k: {f[k] for f in frames} for k in ("video_id", "channel_id")}
     full = diners(people, "everyone")
     expected = {k for group in full.values() for k in pairs(group)}
     labels = {}
@@ -93,6 +94,7 @@ def summarize(data, reviews, out):
                         for k in (
                             "frame_id",
                             "video_id",
+                            "channel_id",
                             "watch_at",
                             "within_video_weight",
                         )
@@ -117,6 +119,13 @@ def summarize(data, reviews, out):
             for event in ("mixed_in_frame", "same_party", "party_unclear"):
                 yes = [r for r in subset if r[event]]
                 weighted = sum(float(r["within_video_weight"]) for r in yes)
+                intervals = {}
+                for field, groups_in_draw in clusters.items():
+                    _, low, high = cluster_interval(
+                        subset, groups_in_draw, field, event, 1
+                    )
+                    stem = field.removesuffix("_id")
+                    intervals.update({f"{stem}_low95": low, f"{stem}_high95": high})
                 results.append(
                     {
                         "roles": scope,
@@ -127,6 +136,7 @@ def summarize(data, reviews, out):
                         "event_videos": len({r["video_id"] for r in yes}),
                         "eligible_videos": len({r["video_id"] for r in subset}),
                         "weighted_percent": 100 * weighted / total if total else None,
+                        **intervals,
                     }
                 )
     out.mkdir(exist_ok=True, parents=True)
