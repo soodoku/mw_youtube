@@ -1,0 +1,42 @@
+{
+  "frame": {
+    "interval": 2,
+    "rank": 2,
+    "requested_ms": 854114,
+    "sha256": "30cbf91c75312a92eaa465a8438bbe844dfc9d81613636a11ad6b7abf9f448f4",
+    "jpeg": "i2_r2.jpg",
+    "video_id": "oEEO85utSZs",
+    "setting": "street_stall",
+    "shot": "people_and_surroundings",
+    "service_area": "customer_side",
+    "quality": "countable",
+    "n_enumerated": 3,
+    "evidence": "man eating thalis at low table in front of tandoor oven and menu boards for chur chur naan and shakes on paved street",
+    "model": "muse-spark-1.3-contributor",
+    "call_id": "aa6fd3ae9f252be6fe0cc6e9",
+    "codebook_sha256": "b70351f05852047a72323cd6b001513d5bc5f095c30c066ea83d7283ff904030"
+  },
+  "sightings": [
+    {
+      "activity": "eating_drinking",
+      "cue": "center foreground in purple shirt seated at food table putting food in mouth",
+      "group": "man",
+      "person_id": 1,
+      "role": "patron"
+    },
+    {
+      "activity": "standing_sitting",
+      "cue": "background center in red shirt torso behind green tandoor head cropped",
+      "group": "age_unclear",
+      "person_id": 2,
+      "role": "unclear"
+    },
+    {
+      "activity": "standing_sitting",
+      "cue": "top left background in white shirt partial torso behind counter",
+      "group": "age_unclear",
+      "person_id": 3,
+      "role": "unclear"
+    }
+  ]
+}

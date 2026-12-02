@@ -1,0 +1,56 @@
+{
+  "frame": {
+    "interval": 0,
+    "rank": 1,
+    "requested_ms": 279636,
+    "sha256": "83eb4cadf439d06cfdb84ef8c4904dfd73d478726e379bcde0781ae0e4d798c5",
+    "jpeg": "i0_r1.jpg",
+    "video_id": "oEEO85utSZs",
+    "setting": "other_public_space",
+    "shot": "person_closeup",
+    "service_area": "unclear",
+    "quality": "partial",
+    "n_enumerated": 5,
+    "evidence": "sunlit street with auto-rickshaw and teal cart-like structures in background but no clearly identifiable food counter or food in view; foreground aproned man dominates; background overexposed and blurry preventing full enumeration",
+    "model": "muse-spark-1.3-contributor",
+    "call_id": "5f60c90a912457028b3751ee",
+    "codebook_sha256": "b70351f05852047a72323cd6b001513d5bc5f095c30c066ea83d7283ff904030"
+  },
+  "sightings": [
+    {
+      "activity": "standing_sitting",
+      "cue": "left foreground in red shirt/blue apron with earbud, head bowed, hands out of frame",
+      "group": "man",
+      "person_id": 1,
+      "role": "unclear"
+    },
+    {
+      "activity": "unclear",
+      "cue": "center background just behind foreground man, short dark-haired head looking down",
+      "group": "man",
+      "person_id": 2,
+      "role": "unclear"
+    },
+    {
+      "activity": "standing_sitting",
+      "cue": "middle-right behind foreground man, long black ponytail in white shirt leaning forward",
+      "group": "gender_unclear",
+      "person_id": 3,
+      "role": "unclear"
+    },
+    {
+      "activity": "standing_sitting",
+      "cue": "right side in white shirt/blue jeans, back to camera bending over",
+      "group": "gender_unclear",
+      "person_id": 4,
+      "role": "unclear"
+    },
+    {
+      "activity": "standing_sitting",
+      "cue": "far right background in white shirt bending over near teal cart structure",
+      "group": "man",
+      "person_id": 5,
+      "role": "unclear"
+    }
+  ]
+}

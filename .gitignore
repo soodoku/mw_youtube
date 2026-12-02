@@ -189,3 +189,13 @@ data/**/.eligibility.lock
 # Local versioned review packets and API caches. Joined annotations are published.
 data/**/coding_v5/
 data/**/coding_apparent_diners/
+
+# XeLaTeX build intermediates
+/ms/*.aux
+/ms/*.bbl
+/ms/*.blg
+/ms/*.fdb_latexmk
+/ms/*.fls
+/ms/*.log
+/ms/*.out
+/ms/*.xdv

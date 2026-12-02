@@ -50,7 +50,11 @@ def validate_vocabulary(packet, city, topic, languages):
         raise ValueError("Missing language in vocabulary")
 
 
-def searches(city, year, topic, config=CONFIG, vocabulary=None):
+def searches(
+    city, year, topic, config=CONFIG, vocabulary=None, *, monthly=False, max_results=25
+):
+    if not 1 <= max_results <= 50:
+        raise ValueError("Expected 1 to 50 results per search")
     cities = json.loads((config / "cities.json").read_text())
     topics = json.loads((config / "topics.json").read_text())
     if (
@@ -73,11 +77,13 @@ def searches(city, year, topic, config=CONFIG, vocabulary=None):
             for lang in place["names"]
             for concept, phrase in topics[topic]["phrases"][lang].items()
         ]
-    for quarter in range(1, 5):
-        start = date(year, 3 * quarter - 2, 1)
-        stop = date(year + (quarter == 4), (quarter * 3) % 12 + 1, 1) - timedelta(
-            days=1
-        )
+    months_per_period = 1 if monthly else 3
+    for month in range(1, 13, months_per_period):
+        quarter = (month - 1) // 3 + 1
+        start = date(year, month, 1)
+        next_month = month - 1 + months_per_period
+        stop = date(year + next_month // 12, next_month % 12 + 1, 1) - timedelta(days=1)
+        period = f"{year}M{month:02}" if monthly else f"{year}Q{quarter}"
         for keyword in keywords:
             lang, concept, phrase = (
                 keyword[k] for k in ("language", "concept", "phrase")
@@ -86,7 +92,7 @@ def searches(city, year, topic, config=CONFIG, vocabulary=None):
             keyword_id = keyword["keyword_id"]
             for duration in ("short", "medium", "long"):
                 yield {
-                    "search_id": f"{city}-{year}Q{quarter}-{topic}-{lang}-{keyword_id}-{duration}",
+                    "search_id": f"{city}-{period}-{topic}-{lang}-{keyword_id}-{duration}",
                     "city": city,
                     "year": year,
                     "quarter": quarter,
@@ -100,7 +106,7 @@ def searches(city, year, topic, config=CONFIG, vocabulary=None):
                         "order": "relevance",
                         "regionCode": place["region_code"],
                         "safeSearch": "moderate",
-                        "maxResults": 25,
+                        "maxResults": max_results,
                         "q": phrase.format(city=local_city),
                         "relevanceLanguage": lang,
                         "videoDuration": duration,

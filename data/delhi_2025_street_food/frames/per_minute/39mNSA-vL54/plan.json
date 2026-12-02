@@ -1,0 +1,46 @@
+{
+  "video_id": "39mNSA-vL54",
+  "seed": "20261121",
+  "duration": "294701/1000",
+  "per_interval": 2,
+  "capture_method": "chrome",
+  "source_sha256": null,
+  "first_time": null,
+  "source": {
+    "watch_url": "https://www.youtube.com/watch?v=39mNSA-vL54",
+    "opened_utc": "2026-12-02T02:05:35.033256+00:00",
+    "browser_version": "158.0.8127.38"
+  },
+  "moments": [
+    {
+      "interval": 0,
+      "rank": 1,
+      "requested_ms": 32212
+    },
+    {
+      "interval": 0,
+      "rank": 2,
+      "requested_ms": 41865
+    },
+    {
+      "interval": 1,
+      "rank": 1,
+      "requested_ms": 150094
+    },
+    {
+      "interval": 1,
+      "rank": 2,
+      "requested_ms": 187526
+    },
+    {
+      "interval": 2,
+      "rank": 1,
+      "requested_ms": 249587
+    },
+    {
+      "interval": 2,
+      "rank": 2,
+      "requested_ms": 202842
+    }
+  ]
+}

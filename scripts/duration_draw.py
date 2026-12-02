@@ -7,14 +7,25 @@ import os
 import shutil
 import subprocess
 import sys
+import time
 from contextlib import ExitStack
 from fractions import Fraction
 from pathlib import Path
 
-from acquire_frames import DEFAULT_RESERVE, MIB, dump, now, room, sha, verify
-from chrome_frames import capture, duration_seconds, player, watch
+from acquire_frames import (
+    DEFAULT_RESERVE,
+    MIB,
+    StorageLimitError,
+    dump,
+    now,
+    room,
+    sha,
+    verify,
+)
+from chrome_frames import capture, duration_seconds, player, review_one, watch
 from prepare_frame_review import run as prepare
 from sample_frames import draw
+from sample_profile import profile
 from sample_videos import QUEUE, REVIEW, SEED, choose, key, rank
 from screen_eligibility import resolve, screen
 
@@ -34,6 +45,7 @@ def capture_upload(snapshot, root, row, get_page):
     if done.exists():
         verify(folder)
         return len(read_json(done)["frames"])
+    room(folder, DEFAULT_RESERVE, 8 * MIB)
     page = get_page()
     actual = watch(page, vid, duration_seconds(row["duration"]))
     pilot = snapshot / "frames" / vid
@@ -178,7 +190,9 @@ def capture_status(snapshot, target):
     )
 
 
-def run(snapshot, target, cap=None):
+def run(snapshot, target, cap=None, images_only=False, page_provider=None):
+    if images_only and cap is not None:
+        raise ValueError("Image collection and paid coding must run separately")
     if cap is not None and cap <= 0:
         raise ValueError("Expected a positive total spending cap")
     if target <= 0:
@@ -225,6 +239,10 @@ def run(snapshot, target, cap=None):
                 )
     if not manifest.exists() or not confirmed:
         write_table(manifest, [*QUEUE, *REVIEW], selected)
+    dump(
+        run_dir / "sample_profile.json",
+        profile(manifest, snapshot / "video_metadata.jsonl"),
+    )
     status = dict(
         target=target,
         selection_final=confirmed,
@@ -247,10 +265,14 @@ def run(snapshot, target, cap=None):
         for row in selected:
             vid = row["video_id"]
             try:
-                count = capture_upload(snapshot, root, row, get_page)
+                count = capture_upload(snapshot, root, row, page_provider or get_page)
+                status["completed"][vid] = count
+                if images_only:
+                    dump(report, status)
+                    print(row["video_rank"], vid, count, "frames", flush=True)
+                    continue
                 coding = snapshot / "coding_v4" / vid
                 prepare(root / vid, coding, snapshot / "video_metadata.jsonl")
-                status["completed"][vid] = count
                 dump(report, status)
                 if cap is not None:
                     from code_stall_frames import run as code
@@ -277,8 +299,11 @@ def run(snapshot, target, cap=None):
                     str(exc).splitlines()[0][:180],
                     flush=True,
                 )
+                if isinstance(exc, StorageLimitError):
+                    dump(report, status)
+                    break
             dump(report, status)
-    if selected:
+    if selected and not images_only:
         coded = []
         for row in selected:
             directory = snapshot / "coding_v4" / row["video_id"]
@@ -323,10 +348,91 @@ def run(snapshot, target, cap=None):
     return status
 
 
+def follow_reviews(snapshot, target, review_through=0):
+    """Collect new verified uploads as eligibility decisions arrive."""
+    watched = [
+        snapshot / name
+        for name in ("screening.csv", "footage_reviews.csv", "machine_screening.csv")
+    ]
+
+    def revision():
+        return tuple((p.stat().st_mtime_ns, p.stat().st_size) for p in watched)
+
+    with ExitStack() as stack:
+        page = None
+        attempted = set()
+
+        def get_page():
+            nonlocal page
+            if page is None:
+                page = stack.enter_context(player())
+            return page
+
+        while True:
+            # The screening pass refreshes machine_screening.csv itself. Watch
+            # the two reviewer-maintained inputs for edits made during capture.
+            before = revision()[:2]
+            status = run(snapshot, target, images_only=True, page_provider=get_page)
+            if (
+                status["errors"]
+                or status["selection_final"]
+                or status["next_review"] is None
+            ):
+                return status
+            after = revision()
+            if after[:2] != before:
+                continue
+            if review_through:
+                folder = snapshot / "eligibility" / "footage"
+                for row in resolve(read(watched[0]), read(watched[2])):
+                    rank = int(row["video_rank"])
+                    if rank > review_through or revision() != after:
+                        break
+                    receipt = folder / f"{rank:04d}_{row['video_id']}" / "review.json"
+                    if row["decision"] or rank in attempted or receipt.exists():
+                        continue
+                    attempted.add(rank)
+                    try:
+                        review_one(get_page(), row, folder, (0.08, 0.37, 0.72))
+                    except OSError:
+                        raise
+                    except Exception as exc:
+                        print(
+                            "Review footage pending:",
+                            rank,
+                            row["video_id"],
+                            str(exc).splitlines()[0],
+                            flush=True,
+                        )
+            print(
+                "Waiting for eligibility review at rank",
+                status["next_review"],
+                flush=True,
+            )
+            while revision() == after:
+                time.sleep(15)
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("snapshot", type=Path)
     parser.add_argument("--target", type=int, default=30)
+    parser.add_argument(
+        "--follow-reviews",
+        action="store_true",
+        help="Keep the image-only worker alive while the review sheets are updated",
+    )
+    parser.add_argument(
+        "--review-through",
+        type=int,
+        default=0,
+        help="With --follow-reviews, use the same tab to prepare missing eligibility stills through this rank",
+    )
+    parser.add_argument(
+        "--images-only",
+        action="store_true",
+        help="Save sampled JPEGs, receipts and sample profile without preparing coding packets",
+    )
     parser.add_argument(
         "--cap-usd", type=float, help="Optional cumulative v4 Muse ledger cap"
     )
@@ -336,6 +442,12 @@ if __name__ == "__main__":
         help="Count saved images without starting capture",
     )
     args = parser.parse_args()
+    if args.review_through < 0 or (args.review_through and not args.follow_reviews):
+        parser.error("--review-through requires --follow-reviews and a positive rank")
+    if args.follow_reviews and (
+        not args.images_only or args.cap_usd is not None or args.status
+    ):
+        parser.error("--follow-reviews requires --images-only and a capture run")
     if args.status:
         print(json.dumps(capture_status(args.snapshot, args.target), indent=2))
         raise SystemExit(0)
@@ -343,6 +455,9 @@ if __name__ == "__main__":
     folder.mkdir(parents=True, exist_ok=True)
     with (folder / ".lock").open("a") as lock:
         fcntl.flock(lock, fcntl.LOCK_EX)
-        status = run(args.snapshot, args.target, args.cap_usd)
+        if args.follow_reviews:
+            status = follow_reviews(args.snapshot, args.target, args.review_through)
+        else:
+            status = run(args.snapshot, args.target, args.cap_usd, args.images_only)
     if status["errors"]:
         raise SystemExit(1)

@@ -4,7 +4,10 @@
     "phrases": {
       "en": {"street_food": "{city} street food", "stall_cart": "{city} food stall", "roadside_food": "{city} roadside food"},
       "hi": {"street_food": "{city} स्ट्रीट फूड", "stall_cart": "{city} खाने का ठेला", "roadside_food": "{city} सड़क किनारे खाना"},
-      "mr": {"street_food": "{city} स्ट्रीट फूड", "stall_cart": "{city} खाऊची गाडी", "roadside_food": "{city} रस्त्यावरचे खाद्यपदार्थ"}
+      "mr": {"street_food": "{city} स्ट्रीट फूड", "stall_cart": "{city} खाऊची गाडी", "roadside_food": "{city} रस्त्यावरचे खाद्यपदार्थ"},
+      "vi": {"street_food": "ẩm thực đường phố {city}", "stall_cart": "quầy hàng ăn {city}", "roadside_food": "quán ăn vỉa hè {city}"},
+      "bn": {"street_food": "{city} স্ট্রিট ফুড", "stall_cart": "{city} খাবারের দোকান", "roadside_food": "{city} রাস্তার খাবার"},
+      "ur": {"street_food": "{city} اسٹریٹ فوڈ", "stall_cart": "{city} کھانے کا ٹھیلا", "roadside_food": "{city} سڑک کنارے کھانا"}
     }
   }
 }

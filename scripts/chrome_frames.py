@@ -3,7 +3,6 @@
 import argparse
 import base64
 import csv
-import json
 import os
 import re
 import time
@@ -182,6 +181,34 @@ def capture(page, vid, expected, seconds, path):
     return frame["t"]
 
 
+def review_one(page, row, out, fractions):
+    from acquire_frames import DEFAULT_RESERVE, MIB, dump, room
+
+    rank = int(row["video_rank"])
+    vid = row["video_id"]
+    folder = out / f"{rank:04d}_{vid}"
+    folder.mkdir(parents=True, exist_ok=True)
+    if (folder / "review.json").exists():
+        return
+    duration = watch(page, vid, duration_seconds(row["duration"]))
+    moments = []
+    for i, fraction in enumerate(fractions):
+        t = duration * fraction
+        file = f"review_{i}.jpg"
+        room(folder, DEFAULT_RESERVE, 8 * MIB)
+        displayed = capture(page, vid, duration, t, folder / file)
+        moments.append(dict(file=file, requested_s=t, displayed_s=displayed))
+    record = dict(
+        video_id=vid,
+        rank=rank,
+        watch_url=row["watch_url"],
+        moments=moments,
+        browser_session="attached_premium",
+    )
+    dump(folder / "review.json", record)
+    print(rank, vid, "ready", flush=True)
+
+
 def review(
     snapshot, out, first, last, ranks=None, fractions=(0.03, 0.20, 0.45, 0.68, 0.88)
 ):
@@ -200,34 +227,14 @@ def review(
                 "unavailable",
             }:
                 continue
-            vid = row["video_id"]
-            folder = out / f"{rank:04d}_{vid}"
-            folder.mkdir(exist_ok=True)
-            if (folder / "review.json").exists():
-                continue
             try:
-                duration = watch(page, vid, duration_seconds(row["duration"]))
-                moments = []
-                for i, fraction in enumerate(fractions):
-                    t = duration * fraction
-                    file = f"review_{i}.jpg"
-                    displayed = capture(page, vid, duration, t, folder / file)
-                    moments.append(
-                        dict(file=file, requested_s=t, displayed_s=displayed)
-                    )
-                record = dict(
-                    video_id=vid,
-                    rank=rank,
-                    watch_url=row["watch_url"],
-                    moments=moments,
-                    browser_session="attached_premium",
-                )
-                (folder / "review.json").write_text(json.dumps(record, indent=2) + "\n")
-                print(rank, vid, "ready", flush=True)
+                review_one(page, row, out, fractions)
+            except OSError:
+                raise
             except Exception as exc:
                 print(
                     rank,
-                    vid,
+                    row["video_id"],
                     type(exc).__name__,
                     str(exc).splitlines()[0][:160],
                     flush=True,

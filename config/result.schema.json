@@ -70,6 +70,36 @@
           "const": "video_metadata.jsonl"
         }
       }
+    },
+    "source_waves": {
+      "type": "array",
+      "minItems": 2,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "wave",
+          "folder",
+          "unique_ids",
+          "previously_seen"
+        ],
+        "properties": {
+          "wave": {
+            "type": "string"
+          },
+          "folder": {
+            "type": "string"
+          },
+          "unique_ids": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "previously_seen": {
+            "type": "integer",
+            "minimum": 0
+          }
+        }
+      }
     }
   }
 }

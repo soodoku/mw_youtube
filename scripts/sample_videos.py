@@ -114,6 +114,9 @@ if __name__ == "__main__":
         if sheet.exists():
             raise SystemExit("Screening sheet already exists; preserving reviews.")
         write_table(sheet, [*QUEUE, *REVIEW], queue)
+        evidence = folder / "footage_reviews.csv"
+        if not evidence.exists():
+            write_table(evidence, [*KEY, "timestamp", "evidence", "reviewer"], [])
     else:
         decisions = read(sheet, [*KEY, *REVIEW])
         resolved = decisions if args.manual_only else resolve(decisions, screen(folder))

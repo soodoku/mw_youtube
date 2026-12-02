@@ -5,8 +5,10 @@ import json
 import re
 from pathlib import Path
 
+from sample_profile import profile
+
 from mw_youtube.analysis import build
-from mw_youtube.records import read, table
+from mw_youtube.records import read, save, table
 from mw_youtube.tables import typed_rows
 
 if __name__ == "__main__":
@@ -18,13 +20,25 @@ if __name__ == "__main__":
     )
     p.add_argument("--frame-root", type=Path)
     p.add_argument(
+        "--since",
+        type=Path,
+        help="Export the additional uploads since this baseline after all images are complete",
+    )
+    p.add_argument(
         "--host-fields",
         action="store_true",
         help="Include nullable v4 host/vendor counts",
     )
     p.add_argument("--coding", type=Path, nargs="*", default=[])
-    p.add_argument("--coder", choices=("muse", "human"), required=True)
+    p.add_argument(
+        "--coder",
+        choices=("muse", "human", "uncoded"),
+        required=True,
+        help="Use uncoded to export image inventory and coverage before annotation",
+    )
     args = p.parse_args()
+    if args.coder == "uncoded" and args.coding:
+        p.error("An uncoded inventory cannot include annotation directories")
     rows, coverage, hits = build(
         args.snapshot,
         args.selected,
@@ -35,6 +49,19 @@ if __name__ == "__main__":
     )
     if not coverage:
         raise SystemExit("Empty selection")
+    extra = []
+    if args.since:
+        full = read(args.selected)
+        old = read(args.since)
+        ids = {r["video_id"] for r in old}
+        if len(ids) != len(old) or not ids < {r["video_id"] for r in full}:
+            p.error("The baseline must be a distinct subset of the current draw")
+        if any(
+            c["planned_moments"] == 0 or c["extracted"] != c["planned_moments"]
+            for c in coverage
+        ):
+            p.error("The batch still has missing images")
+        extra = [r for r in full if r["video_id"] not in ids]
     design = json.loads((args.snapshot / "result.json").read_text())
     parts = [
         design["city"],
@@ -77,6 +104,14 @@ if __name__ == "__main__":
             )
         elif path.exists():
             raise ValueError(f"Empty export would leave stale data at {path}")
+    if extra:
+        batch = out / f"next_{len(extra)}.csv"
+        table(batch, extra, list(extra[0]))
+        summary = profile(batch, args.snapshot / "video_metadata.jsonl")
+        save(
+            out / f"{batch.stem}_profile.json",
+            json.dumps(summary, ensure_ascii=False, indent=2) + "\n",
+        )
     print(
         f"{out}: {len(rows)} moments, {len(coverage)} selected videos, {len(hits)} search hits"
     )

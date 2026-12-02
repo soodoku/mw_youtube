@@ -214,11 +214,29 @@ if __name__ == "__main__":
     parser.add_argument("--city", required=True)
     parser.add_argument("--year", type=int, required=True)
     parser.add_argument("--topic", required=True)
+    parser.add_argument(
+        "--monthly",
+        action="store_true",
+        help="Search each month separately in a new wave",
+    )
+    parser.add_argument(
+        "--max-results", type=int, default=25, help="Results per search (1 to 50)"
+    )
     parser.add_argument("--config", type=Path, default=CONFIG)
     parser.add_argument("--vocabulary", type=Path, help="Frozen reviewed keyword JSON")
     args = parser.parse_args()
     vocabulary = json.loads(args.vocabulary.read_text()) if args.vocabulary else None
-    plan = list(searches(args.city, args.year, args.topic, args.config, vocabulary))
+    plan = list(
+        searches(
+            args.city,
+            args.year,
+            args.topic,
+            args.config,
+            vocabulary,
+            monthly=args.monthly,
+            max_results=args.max_results,
+        )
+    )
     if args.action == "plan":
         print(json.dumps(plan, ensure_ascii=False, indent=2))
     else:

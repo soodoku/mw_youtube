@@ -1,0 +1,28 @@
+{
+  "frame": {
+    "interval": 1,
+    "rank": 2,
+    "requested_ms": 567797,
+    "sha256": "6d76d5b62b5689e17a534b80eb8be21632ad84d8828d90cac3b9f0ceda732274",
+    "jpeg": "i1_r2.jpg",
+    "video_id": "oEEO85utSZs",
+    "setting": "restaurant_interior",
+    "shot": "person_closeup",
+    "service_area": "customer_side",
+    "quality": "countable",
+    "n_enumerated": 1,
+    "evidence": "indoor dining tables chairs curtains and menu placemat with thali and clay cup, man eating",
+    "model": "muse-spark-1.3-contributor",
+    "call_id": "878831ab59dfe9d116e4a8eb",
+    "codebook_sha256": "b70351f05852047a72323cd6b001513d5bc5f095c30c066ea83d7283ff904030"
+  },
+  "sightings": [
+    {
+      "activity": "eating_drinking",
+      "cue": "center frame in white shirt putting food to mouth over thali looking at camera",
+      "group": "man",
+      "person_id": 1,
+      "role": "patron"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "video_id": "IbVeUxTkgzY",
+  "seed": "20261121",
+  "duration": "20941/1000",
+  "per_interval": 1,
+  "capture_method": "chrome",
+  "source_sha256": null,
+  "first_time": null,
+  "source": {
+    "watch_url": "https://www.youtube.com/watch?v=IbVeUxTkgzY",
+    "opened_utc": "2026-12-02T05:16:51.176093+00:00",
+    "browser_version": "158.0.8127.38"
+  },
+  "moments": [
+    {
+      "interval": 0,
+      "rank": 1,
+      "requested_ms": 5864
+    },
+    {
+      "interval": 1,
+      "rank": 1,
+      "requested_ms": 13653
+    },
+    {
+      "interval": 2,
+      "rank": 1,
+      "requested_ms": 15722
+    }
+  ]
+}

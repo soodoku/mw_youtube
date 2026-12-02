@@ -1,4 +1,8 @@
 {
   "delhi": {"boundary": "National Capital Territory of Delhi", "region_code": "IN", "names": {"en": "Delhi", "hi": "दिल्ली"}},
-  "mumbai": {"boundary": "Greater Mumbai", "region_code": "IN", "names": {"en": "Mumbai", "hi": "मुंबई", "mr": "मुंबई"}}
+  "mumbai": {"boundary": "Greater Mumbai", "region_code": "IN", "names": {"en": "Mumbai", "hi": "मुंबई", "mr": "मुंबई"}},
+  "ho_chi_minh_city": {"boundary": "Ho Chi Minh City within its January 1, 2025 municipal limits, excluding areas incorporated from Binh Duong and Ba Ria–Vung Tau in July 2025", "region_code": "VN", "names": {"en": "Ho Chi Minh City", "vi": "Sài Gòn"}},
+  "london": {"boundary": "Greater London, including the City of London and the 32 boroughs", "region_code": "GB", "names": {"en": "London"}},
+  "dhaka": {"boundary": "Dhaka North and Dhaka South city corporations, excluding the remainder of Dhaka District", "region_code": "BD", "names": {"en": "Dhaka", "bn": "ঢাকা"}},
+  "karachi": {"boundary": "Karachi Division in Sindh, Pakistan", "region_code": "PK", "names": {"en": "Karachi", "ur": "کراچی"}}
 }

@@ -1,0 +1,204 @@
+{
+  "finished_utc": "2026-12-02T05:40:12.062153+00:00",
+  "plan_sha256": "d66e1b57b4a3066ae6136cd8db551e6801dfa0905a3faeebc2844b4d4655f4a4",
+  "frames": [
+    {
+      "interval": 0,
+      "rank": 4,
+      "requested_ms": 21407,
+      "file": "i0_r4.jpg",
+      "sha256": "15889994cb28277b321449187fbd51f9979efdf5136b5580d0841f1f730d1619",
+      "player_time_s": 21.407,
+      "pts": null,
+      "time_base": null,
+      "browser_session": "attached_premium"
+    },
+    {
+      "interval": 0,
+      "rank": 3,
+      "requested_ms": 32889,
+      "file": "i0_r3.jpg",
+      "sha256": "36873b9ef5d74a74908fed5e1541c22980a70245bb1d3cf742d382b74620b160",
+      "player_time_s": 32.889,
+      "pts": null,
+      "time_base": null,
+      "browser_session": "attached_premium"
+    },
+    {
+      "interval": 0,
+      "rank": 6,
+      "requested_ms": 67375,
+      "file": "i0_r6.jpg",
+      "sha256": "af6e33d0415300bff74ad550a8e0a13edb34d0f3fea646718252f76113d8dd53",
+      "player_time_s": 67.375,
+      "pts": null,
+      "time_base": null,
+      "browser_session": "attached_premium"
+    },
+    {
+      "interval": 0,
+      "rank": 1,
+      "requested_ms": 87975,
+      "file": "i0_r1.jpg",
+      "sha256": "959bd6bc0665799aa557d048616e603e80907a9435477407ca30b5fc0beaa898",
+      "player_time_s": 87.975,
+      "pts": null,
+      "time_base": null,
+      "browser_session": "attached_premium"
+    },
+    {
+      "interval": 0,
+      "rank": 5,
+      "requested_ms": 160162,
+      "file": "i0_r5.jpg",
+      "sha256": "852b375fc8ff8512ba3a87280d36cc6c0043e9278e9cd11258e679b644825ec3",
+      "player_time_s": 160.162,
+      "pts": null,
+      "time_base": null,
+      "browser_session": "attached_premium"
+    },
+    {
+      "interval": 0,
+      "rank": 2,
+      "requested_ms": 291373,
+      "file": "i0_r2.jpg",
+      "sha256": "aec7f1fe9d2ded1bc307e187f7d49163486d1e6d6215df9e9ae4f92fded836b2",
+      "player_time_s": 291.373,
+      "pts": null,
+      "time_base": null,
+      "browser_session": "attached_premium"
+    },
+    {
+      "interval": 1,
+      "rank": 1,
+      "requested_ms": 384364,
+      "file": "i1_r1.jpg",
+      "sha256": "aa3a0accfbe3e282074819efb8f56e6efa67835b8d76ba12b5445704785782dc",
+      "player_time_s": 384.364,
+      "pts": null,
+      "time_base": null,
+      "browser_session": "attached_premium"
+    },
+    {
+      "interval": 1,
+      "rank": 4,
+      "requested_ms": 399993,
+      "file": "i1_r4.jpg",
+      "sha256": "129c8fcadaf961d6f829e3c7fa17e18124617910302ebaf6d94846f60707a315",
+      "player_time_s": 399.993,
+      "pts": null,
+      "time_base": null,
+      "browser_session": "attached_premium"
+    },
+    {
+      "interval": 1,
+      "rank": 3,
+      "requested_ms": 417783,
+      "file": "i1_r3.jpg",
+      "sha256": "aebdb3a911da0ef5efd9232ea4835ff98f0b3eb2f38f8b74790a9a529a9d8bcb",
+      "player_time_s": 417.783,
+      "pts": null,
+      "time_base": null,
+      "browser_session": "attached_premium"
+    },
+    {
+      "interval": 1,
+      "rank": 5,
+      "requested_ms": 556452,
+      "file": "i1_r5.jpg",
+      "sha256": "eb1edafbd4ee9d5cc4f2c236a8359f633db612a42e150d78dfb3a832878969a9",
+      "player_time_s": 556.452,
+      "pts": null,
+      "time_base": null,
+      "browser_session": "attached_premium"
+    },
+    {
+      "interval": 1,
+      "rank": 6,
+      "requested_ms": 618448,
+      "file": "i1_r6.jpg",
+      "sha256": "3df9711ff316e65dd24c736a823184c6900b75abef46bdfdf0a630ed7a6ee8c3",
+      "player_time_s": 618.448,
+      "pts": null,
+      "time_base": null,
+      "browser_session": "attached_premium"
+    },
+    {
+      "interval": 1,
+      "rank": 2,
+      "requested_ms": 667790,
+      "file": "i1_r2.jpg",
+      "sha256": "8e559cf37d6cad7183032006c60c637dedbdd85b6def847942010594f6cd68ca",
+      "player_time_s": 667.79,
+      "pts": null,
+      "time_base": null,
+      "browser_session": "attached_premium"
+    },
+    {
+      "interval": 2,
+      "rank": 1,
+      "requested_ms": 725849,
+      "file": "i2_r1.jpg",
+      "sha256": "d1ab1a7b5509a7a21e6841f7eafbe76a995104dddfb0cd1ee47a5cedb6fbc5fd",
+      "player_time_s": 725.849,
+      "pts": null,
+      "time_base": null,
+      "browser_session": "attached_premium"
+    },
+    {
+      "interval": 2,
+      "rank": 4,
+      "requested_ms": 735335,
+      "file": "i2_r4.jpg",
+      "sha256": "e76ee2b652394e6e19fd40c94fda5526dd0e16b00906f391c41d64591da0fbad",
+      "player_time_s": 735.335,
+      "pts": null,
+      "time_base": null,
+      "browser_session": "attached_premium"
+    },
+    {
+      "interval": 2,
+      "rank": 3,
+      "requested_ms": 757765,
+      "file": "i2_r3.jpg",
+      "sha256": "d7c6d8ec0cb3df3e9702fb566f75d8b471412e6cb3970cd1b9a430a12c160ae7",
+      "player_time_s": 757.765,
+      "pts": null,
+      "time_base": null,
+      "browser_session": "attached_premium"
+    },
+    {
+      "interval": 2,
+      "rank": 2,
+      "requested_ms": 766599,
+      "file": "i2_r2.jpg",
+      "sha256": "5a66bf907f1a41dc50537be19bc9d99079791bedf00abf4a6965092612cc10a2",
+      "player_time_s": 766.599,
+      "pts": null,
+      "time_base": null,
+      "browser_session": "attached_premium"
+    },
+    {
+      "interval": 2,
+      "rank": 5,
+      "requested_ms": 776049,
+      "file": "i2_r5.jpg",
+      "sha256": "a61194c89c4cca5837703a0e6632a2d047cb22f4cb940e7cc4879d435f53a15c",
+      "player_time_s": 776.049,
+      "pts": null,
+      "time_base": null,
+      "browser_session": "attached_premium"
+    },
+    {
+      "interval": 2,
+      "rank": 6,
+      "requested_ms": 790471,
+      "file": "i2_r6.jpg",
+      "sha256": "608651f6562c44db6934de1964c4ee5d31134388662f4bb93cc9f04e04c2e2e3",
+      "player_time_s": 790.471,
+      "pts": null,
+      "time_base": null,
+      "browser_session": "attached_premium"
+    }
+  ]
+}
