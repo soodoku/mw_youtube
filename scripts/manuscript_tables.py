@@ -171,6 +171,36 @@ def generate(snapshot, target, out):
     def weight(rows):
         return sum(float(r["within_video_weight"]) for r in rows)
 
+    hits = read(snapshot / "search_hits.csv")
+    languages = {vid: set() for vid in selected_ids}
+    for hit in hits:
+        if hit["in_requested_window"] == "1" and hit["video_id"] in languages:
+            languages[hit["video_id"]].add(hit["query_language"])
+    if not all(languages.values()):
+        raise ValueError("Selected video without an in-window discovery hit")
+    english_ids = {vid for vid, langs in languages.items() if "en" in langs}
+    english_opportunities = [r for r in opportunities if r["video_id"] in english_ids]
+    english_positive = [r for r in english_opportunities if r["same_party"] == "1"]
+    english_diners = next(
+        row
+        for row in estimate_shares(
+            [r for r in frames if r["video_id"] in english_ids],
+            [r for r in people if r["video_id"] in english_ids],
+            ("apparent_diner",),
+        )
+        if (row["roles"], row["venue"], row["frame_quality"])
+        == ("everyone", "all", "readable")
+    )
+    macros.update(
+        EnglishUploads=len(english_ids),
+        EnglishAndHindi=sum(langs == {"en", "hi"} for langs in languages.values()),
+        HindiAlone=sum(langs == {"hi"} for langs in languages.values()),
+        EnglishDinerShare=f"{english_diners['percent_women']:.1f}",
+        EnglishShared=len(english_positive),
+        EnglishOpportunities=len(english_opportunities),
+        EnglishPartyShare=f"{100 * weight(english_positive) / weight(english_opportunities):.1f}",
+    )
+
     small_numbers = "zero one two three four five six seven eight nine".split()
     for name in ("NestedFrames", "NestedVideos"):
         n = macros[name]
