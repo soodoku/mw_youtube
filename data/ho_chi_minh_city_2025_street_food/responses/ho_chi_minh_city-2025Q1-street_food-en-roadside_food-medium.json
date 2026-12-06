@@ -1,0 +1,835 @@
+{
+  "resource": "search",
+  "params": {
+    "part": "snippet",
+    "type": "video",
+    "order": "relevance",
+    "regionCode": "VN",
+    "safeSearch": "moderate",
+    "maxResults": 25,
+    "q": "Ho Chi Minh City roadside food",
+    "relevanceLanguage": "en",
+    "videoDuration": "medium",
+    "publishedAfter": "2025-01-01T00:00:00Z",
+    "publishedBefore": "2025-03-31T23:59:59Z"
+  },
+  "retrieved_utc": "2026-12-06T05:28:57.537509+00:00",
+  "items": [
+    {
+      "kind": "youtube#searchResult",
+      "etag": "2NJSCzursJXHK_jrC3R9tOmrUq8",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "QzegCBrJ83o"
+      },
+      "snippet": {
+        "publishedAt": "2025-01-29T04:00:15Z",
+        "channelId": "UCo7a6riBFJ3tkeHjvkXPn1g",
+        "title": "Discovering hidden gems of Ho Chi Minh City&#39;s food scene",
+        "description": "American chef and content creator Chad Kubanoff moved to Vietnam a decade ago, with the intention of leaving within a year.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/QzegCBrJ83o/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/QzegCBrJ83o/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/QzegCBrJ83o/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/QzegCBrJ83o/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/QzegCBrJ83o/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "CNBC International",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-01-29T04:00:15Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "JZ8PcvV1Cya9_QyDu4uQNs1zNwY",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "jSH9k3AfKpQ"
+      },
+      "snippet": {
+        "publishedAt": "2025-02-27T14:30:31Z",
+        "channelId": "UCP33utDHhNj5xJDiaB9fq0g",
+        "title": "Boom Boom Freelancers 2025 Bui Vien Street Saigon Part 2. Nightlife District Ho Chi Minh. Vietnam 🇻🇳",
+        "description": "Dive into the pulsating heart of Saigon with our latest video, “Saigon Nightlife Exposed: Boom Boom Freelancers 2025 Bui Vien ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/jSH9k3AfKpQ/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/jSH9k3AfKpQ/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/jSH9k3AfKpQ/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          }
+        },
+        "channelTitle": "Thailand and more",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-02-27T14:30:31Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "ceOiDfV6GP3nkMdV21mH849sMb0",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "Bhynd5X5o9g"
+      },
+      "snippet": {
+        "publishedAt": "2025-03-01T06:00:07Z",
+        "channelId": "UCT-uo-xs6NSWok1c9SQnflg",
+        "title": "🇻🇳[4K] Ho Chi Minh City After Dark 😍 | Beautiful Ladies &amp; Nightlife",
+        "description": "Location: Ho Chi Minh City, Vietnam Subscribe for more walking tours from around the world! Discover the irresistible ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/Bhynd5X5o9g/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/Bhynd5X5o9g/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/Bhynd5X5o9g/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/Bhynd5X5o9g/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/Bhynd5X5o9g/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Rihard Travel",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-03-01T06:00:07Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "p5k1lDci1qcpe_vf4EKRwLTScKI",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "GnjGZ7o0IrY"
+      },
+      "snippet": {
+        "publishedAt": "2025-02-05T16:00:27Z",
+        "channelId": "UC6oN6JQYskroabAvCCtULbQ",
+        "title": "🇻🇳 A TRUE Vietnamese Experience | Vietnamese Baguette on the Streets 🥖✨",
+        "description": "Join me as I dive into the heart of Vietnam's vibrant street food scene, where the iconic Bánh Mì is made fresh right on the bustling ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/GnjGZ7o0IrY/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/GnjGZ7o0IrY/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/GnjGZ7o0IrY/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/GnjGZ7o0IrY/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/GnjGZ7o0IrY/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Street Food Review",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-02-05T16:00:27Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "KUqpHMEWLsA04AHclFeMwrsfsBQ",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "Drv4NDagA74"
+      },
+      "snippet": {
+        "publishedAt": "2025-03-02T19:54:13Z",
+        "channelId": "UCRY6WiJy3eLAMS0Nx5LKffg",
+        "title": "Ho Chi Minh City: A Frenzy of Activity! The Bustle and Beauty of Saigon",
+        "description": "Saigon #VietnamTravel Ho Chi Minh City: A Frenzy of Activity! The Bustle and Beauty of Saigon Welcome to Ho Chi Minh City, ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/Drv4NDagA74/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/Drv4NDagA74/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/Drv4NDagA74/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/Drv4NDagA74/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/Drv4NDagA74/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "YoloAdventureTravel",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-03-02T19:54:13Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "cnzLrGVC3nQ5YqYHKtN-AAy6fG8",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "iacvCGHGavM"
+      },
+      "snippet": {
+        "publishedAt": "2025-02-06T07:39:33Z",
+        "channelId": "UCBTtedty5-m0xx7O4fRoq9w",
+        "title": "VIETNAM STREET FOOD",
+        "description": "Vietnamese street food is a vibrant and essential part of the country's culture, offering a delicious mix of flavors, fresh ingredients, ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/iacvCGHGavM/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/iacvCGHGavM/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/iacvCGHGavM/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/iacvCGHGavM/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/iacvCGHGavM/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Saffron",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-02-06T07:39:33Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "ZyrsuA1Z1BLmhOrjC0oz2AtFgL8",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "c3MoeaIvhFU"
+      },
+      "snippet": {
+        "publishedAt": "2025-03-04T06:00:19Z",
+        "channelId": "UCT-uo-xs6NSWok1c9SQnflg",
+        "title": "🇻🇳[4K] How Much For Massage ● Bui Vien ● Ho Chi Minh, Vietnam  Walkstreet",
+        "description": "Location: Ho Chi Minh City, Vietnam Subscribe for more walking tours from around the world! Freedom is earning from ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/c3MoeaIvhFU/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/c3MoeaIvhFU/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/c3MoeaIvhFU/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/c3MoeaIvhFU/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/c3MoeaIvhFU/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Rihard Travel",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-03-04T06:00:19Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "EhClftwkyXyGKHI03t5V6PoRVsg",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "h8OnnF-9KQ0"
+      },
+      "snippet": {
+        "publishedAt": "2025-01-02T10:00:38Z",
+        "channelId": "UCFNQT1BGWK1Y3qfvrhTHqwg",
+        "title": "ตี๋อ้วน ชวนอร่อย Ep.122 ร้านจีจี้ อาหารเวียดนาม",
+        "description": "ร้านจีจี้ อาหารเวียดนาม ร้านอาหารเวียดนามริมทางแถวถนนรัตนาธิเบศร์เปิดมาแล้ว 21ปี ขายอาหารเวียดนามราคาถูก ให้เยอะ ราคาเริ่มต้น 25 บาท ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/h8OnnF-9KQ0/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/h8OnnF-9KQ0/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/h8OnnF-9KQ0/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/h8OnnF-9KQ0/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/h8OnnF-9KQ0/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "ตี๋อ้วน ชวนหิว",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-01-02T10:00:38Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "VSJK0S2Z8skWFVFvyTxtAS_woAc",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "epJv37_EE2A"
+      },
+      "snippet": {
+        "publishedAt": "2025-03-03T11:00:54Z",
+        "channelId": "UCccjuyo-jB0ax8d6-03MCPg",
+        "title": "More authentic than Pham Ngu Lao Street? Cô Giang Food Street late night shop exploration! 🍜",
+        "description": "There is more to Ho Chi Minh City than Pham Ngu Lao Street at night! This time, we avoided the places where tourists gather and ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/epJv37_EE2A/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/epJv37_EE2A/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/epJv37_EE2A/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/epJv37_EE2A/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/epJv37_EE2A/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Immersive World",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-03-03T11:00:54Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "xLDGGMULbRkrl-UZ0n3tadVEbTw",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "Op1aikgpxAE"
+      },
+      "snippet": {
+        "publishedAt": "2025-03-09T10:00:27Z",
+        "channelId": "UC-Hhh62odu2YMLyrXci7ICw",
+        "title": "【越南旅遊】胡志明自由行🇻🇳一個適合說走就走的國家！越南河粉｜酒吧街｜西贡中心邮政局｜景點打卡 Ho Chi Minh travel vlog",
+        "description": "On my first visit to Ho Chi Minh City, I instantly fell in love with it! The chilly weather was incredibly comfortable, and the daytime ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/Op1aikgpxAE/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/Op1aikgpxAE/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/Op1aikgpxAE/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/Op1aikgpxAE/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/Op1aikgpxAE/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Paris 派瑞絲",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-03-09T10:00:27Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "luF1XHic4RZUShngxtvb5319nXE",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "Fc1NTLixE3k"
+      },
+      "snippet": {
+        "publishedAt": "2025-02-12T16:15:01Z",
+        "channelId": "UC6oN6JQYskroabAvCCtULbQ",
+        "title": "SOLD 400 Vietnamese Sizzling Steak and Eggs for BREAKFAST | A Breakfast Like No Other! 🔥🥩🍳",
+        "description": "The sound of steak hitting a scorching hotplate, the rich aroma of butter and garlic filling the air, and the energy of a Vietnamese ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/Fc1NTLixE3k/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/Fc1NTLixE3k/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/Fc1NTLixE3k/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/Fc1NTLixE3k/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/Fc1NTLixE3k/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Street Food Review",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-02-12T16:15:01Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "UIszjfnApAtKhK7Nz64ptnB6DRQ",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "uCH6EZKRPjE"
+      },
+      "snippet": {
+        "publishedAt": "2025-01-22T14:58:38Z",
+        "channelId": "UCoswsOTGU01uClBN239u7XA",
+        "title": "🚶‍➡️👀 Walk at morning version of Bui Vien Street, peaceful atmosphere~👀🚶‍➡️逛逛狂欢过后的范五老街，很多小吃～🍜👀",
+        "description": "Bui Vien Street, located in the bustling heart of Ho Chi Minh City, Vietnam, is a vibrant destination known as the \"Backpacker's ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/uCH6EZKRPjE/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/uCH6EZKRPjE/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/uCH6EZKRPjE/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/uCH6EZKRPjE/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/uCH6EZKRPjE/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "YY walker 随走随拍",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-01-22T14:58:38Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "eb0-A9HgUFcTO4NMtI_QTe_7MM4",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "RvHAdyxG0N4"
+      },
+      "snippet": {
+        "publishedAt": "2025-01-08T11:16:07Z",
+        "channelId": "UCiOp_gJHtVmjvAd1jFS6m3Q",
+        "title": "In the 4th District #nice #lifeinhochiminhcity #Saigonlove #LoveSaigon #travel #hochiminh #hcmc",
+        "description": "In the late afternoon, at 5 p.m., the city hummed with the frenetic energy of people returning home. The air, still carrying the ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/RvHAdyxG0N4/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/RvHAdyxG0N4/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/RvHAdyxG0N4/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/RvHAdyxG0N4/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          }
+        },
+        "channelTitle": "Saigon Love",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-01-08T11:16:07Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "dAUd5nJP3Y_EIU9iKlWfNTSfO1Y",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "M3oMS7j2HOQ"
+      },
+      "snippet": {
+        "publishedAt": "2025-03-31T07:00:10Z",
+        "channelId": "UC_kZ-KJVAC5QThOxpx4eMhA",
+        "title": "Is This The BEST Steak Sandwich In South Africa?",
+        "description": "Welcome to a brand new episode of Hammy Eats! In this exciting episode, Nick Hamman takes you on a delicious journey to ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/M3oMS7j2HOQ/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/M3oMS7j2HOQ/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/M3oMS7j2HOQ/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/M3oMS7j2HOQ/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/M3oMS7j2HOQ/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Hammy Eats",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-03-31T07:00:10Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "Ks4VPZGQxREUjd7A1YNyysf1MpI",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "OP8a4dv9yog"
+      },
+      "snippet": {
+        "publishedAt": "2025-01-23T03:16:01Z",
+        "channelId": "UC7V-2Pae5A8bY7BEj3alMKA",
+        "title": "We take a sleeper style bus from Hoi An to Quy Nhon Vietnam!",
+        "description": "Join us as we embark on a 6-hour bus ride from the charming streets of Hoi An to the coastal city of Quy Nhon in Vietnam.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/OP8a4dv9yog/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/OP8a4dv9yog/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/OP8a4dv9yog/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/OP8a4dv9yog/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/OP8a4dv9yog/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Lindsay and Trevor",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-01-23T03:16:01Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "6bdE_lJUTu1jmweTUS1lGYcxZSY",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "6vm_WndGKBU"
+      },
+      "snippet": {
+        "publishedAt": "2025-01-11T18:59:47Z",
+        "channelId": "UC78WmrXElntD0J3WW3APzOA",
+        "title": "ベトナム🇻🇳ホーチミン滞在🇻🇳街路樹の伐採見物とローカルご飯、お気に入りケバブ",
+        "description": "旦那様の実家が田舎に移住したのきっかけに田舎生活に便乗  冬の数ヶ月は東南アジアで滞在を目指します   旦那様は冬が得意 ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/6vm_WndGKBU/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/6vm_WndGKBU/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/6vm_WndGKBU/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/6vm_WndGKBU/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/6vm_WndGKBU/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "いなほ　ちゃんねる ☆ inaho channel ",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-01-11T18:59:47Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "h3tN3G48bC0rfQ_IetrEC_7PwJo",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "oP6PoCJGAyY"
+      },
+      "snippet": {
+        "publishedAt": "2025-03-02T14:01:32Z",
+        "channelId": "UCEWMpIp0hnOfacghl3Jxdqw",
+        "title": "Ashu sir - Green Flag ❎ Green Forest✅ | Vlog -122",
+        "description": "Saath trailer: https://youtu.be/f9eVFmuSSPw?si=BPVKWhL7qqFaDFS4 In this vlog, we bring you an exciting mix of education and ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/oP6PoCJGAyY/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/oP6PoCJGAyY/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/oP6PoCJGAyY/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/oP6PoCJGAyY/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/oP6PoCJGAyY/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "The Ghai Family",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-03-02T14:01:32Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "mbRJew3aAkkhsuz7Rnl0lP6FeR8",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "rd75umNQzLA"
+      },
+      "snippet": {
+        "publishedAt": "2025-03-12T19:42:15Z",
+        "channelId": "UCBdoxkPsQQpFPdPVBn-wGZg",
+        "title": "Full Tour of the OREGON ZOO!",
+        "description": "Join us for a full tour of the Oregon Zoo! We explored every exhibit and saw lots of incredible animals. From elephants to otters, ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/rd75umNQzLA/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/rd75umNQzLA/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/rd75umNQzLA/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/rd75umNQzLA/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/rd75umNQzLA/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Exit Thru the Gift Shop",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-03-12T19:42:15Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "7fAfq9I56fetHa4O_5p7et4aJIw",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "HX_SYBrpvMg"
+      },
+      "snippet": {
+        "publishedAt": "2025-03-21T15:40:28Z",
+        "channelId": "UCZaVzW7czpW8-CnbZGcVRRg",
+        "title": "My Visit To #1 African Store In St. John&#39;s, NL, Canada, MED TROPICALS #medtropicals",
+        "description": "This Is Number One African Store In St. John's, Newfoundland and Labrador, Canada. The Store That Has Virtually Everything ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/HX_SYBrpvMg/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/HX_SYBrpvMg/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/HX_SYBrpvMg/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/HX_SYBrpvMg/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          }
+        },
+        "channelTitle": "AarengaTV",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-03-21T15:40:28Z"
+      }
+    }
+  ]
+}

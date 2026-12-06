@@ -1,0 +1,1099 @@
+{
+  "resource": "search",
+  "params": {
+    "part": "snippet",
+    "type": "video",
+    "order": "relevance",
+    "regionCode": "VN",
+    "safeSearch": "moderate",
+    "maxResults": 25,
+    "q": "Ho Chi Minh City roadside food",
+    "relevanceLanguage": "en",
+    "videoDuration": "short",
+    "publishedAfter": "2025-10-01T00:00:00Z",
+    "publishedBefore": "2025-12-31T23:59:59Z"
+  },
+  "retrieved_utc": "2026-12-06T05:29:19.572458+00:00",
+  "items": [
+    {
+      "kind": "youtube#searchResult",
+      "etag": "c0e-cBSr8VnhNWq5e4BQUUJlizM",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "4t2NH_EGsgg"
+      },
+      "snippet": {
+        "publishedAt": "2025-12-09T11:51:24Z",
+        "channelId": "UCl8cZuguR9QrEDitSeMstQA",
+        "title": "A Must-Try in Vietnam 🇻🇳 | Vietnamese Coffee on the Streets #shorts #vietnamesefood",
+        "description": "Experience authentic Vietnamese street coffee right in the heart of District 1, Ho Chi Minh City (HCMC)! We tried two ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/4t2NH_EGsgg/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/4t2NH_EGsgg/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/4t2NH_EGsgg/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/4t2NH_EGsgg/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/4t2NH_EGsgg/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "90sec",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-12-09T11:51:24Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "HXNrIbFWgC0z2ctg2-kbfGrKN0E",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "cc3gEv9bZ-M"
+      },
+      "snippet": {
+        "publishedAt": "2025-12-04T08:31:20Z",
+        "channelId": "UCfXtspE8usnhhtuFkb_E1jA",
+        "title": "What&#39;s it like DRINKING a softdrink at a Ho Chi Minh City roadside?",
+        "description": "What's it like DRINKING a softdrink at a Ho Chi Minh City roadside? Tags:- Backpacking Food and Drink Adventure, Roadside ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/cc3gEv9bZ-M/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/cc3gEv9bZ-M/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/cc3gEv9bZ-M/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/cc3gEv9bZ-M/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/cc3gEv9bZ-M/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Akhil 2.O",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-12-04T08:31:20Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "8Xu50nJEPH3TYQ8f2T73FiK1l90",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "W89JRd_YU2E"
+      },
+      "snippet": {
+        "publishedAt": "2025-11-30T05:00:44Z",
+        "channelId": "UCPCppjE75gWqMEQdk8_PMqw",
+        "title": "roadside grilling #truewalks #travel #vietnam #hochiminh",
+        "description": "Thanks for walking with me today! Please like this video and subscribe to TrueWalks so we can keep exploring the world ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/W89JRd_YU2E/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/W89JRd_YU2E/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/W89JRd_YU2E/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/W89JRd_YU2E/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/W89JRd_YU2E/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "True Walks",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-11-30T05:00:44Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "Q6h675COllA1OZNA7wljXZXFzAA",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "kVGwG0pcNMQ"
+      },
+      "snippet": {
+        "publishedAt": "2025-10-01T10:01:21Z",
+        "channelId": "UCmM3MbERU8nJy-bWJrO6dYA",
+        "title": "Colorful Fresh Fruit Juice Cups in Korea 🍓🥝🍊 | Street Food Experience #shorts #juice #foryou #feed",
+        "description": "Refreshing and vibrant! Watch as we explore this street stall in Korea serving beautifully stacked fresh fruit juice cups filled ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/kVGwG0pcNMQ/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/kVGwG0pcNMQ/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/kVGwG0pcNMQ/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/kVGwG0pcNMQ/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/kVGwG0pcNMQ/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Food Joy ",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-10-01T10:01:21Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "hD_twTfDa-nU6o9tGxUrUg-mXHY",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "FONQOHJkaJY"
+      },
+      "snippet": {
+        "publishedAt": "2025-10-09T14:32:47Z",
+        "channelId": "UCf40bMyIoisOZpD8G-T_fwA",
+        "title": "VIETNAM 🇻🇳 ($4 For 20 Mins) Local Vietnamese MASSAGE Street Master In SAIGON 🙏 #vietnamtravel",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/FONQOHJkaJY/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/FONQOHJkaJY/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/FONQOHJkaJY/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/FONQOHJkaJY/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/FONQOHJkaJY/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Ricky and Kacey",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-10-09T14:32:47Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "fgCREoLduYajX5zAdzAjq9WerEs",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "rAwF21KiHSw"
+      },
+      "snippet": {
+        "publishedAt": "2025-11-26T02:45:05Z",
+        "channelId": "UCipHWim9P0HEcScbiorqyEA",
+        "title": "Tiệm mì nhỏ ở tp.hcm bất ngờ trở thành hiện tượng mạng | Tin SaigonTV",
+        "description": "Tiệm mì nhỏ ở tp.hcm bất ngờ trở thành hiện tượng mạng |Theo Thanh Niên| Video: tổng hợp Tiệm mì “Trả Thù Đời” – quán nhỏ ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/rAwF21KiHSw/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/rAwF21KiHSw/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/rAwF21KiHSw/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/rAwF21KiHSw/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/rAwF21KiHSw/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "SAIGONTV OFFICIAL",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-11-26T02:45:05Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "UbjNaD9ERcqTFwPSIauIHE_438g",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "vAXWYNcGmxA"
+      },
+      "snippet": {
+        "publishedAt": "2025-12-18T01:40:23Z",
+        "channelId": "UCJdbZmEU-NidacLZG9PZPTA",
+        "title": "Street food in Sài Gòn.",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/vAXWYNcGmxA/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/vAXWYNcGmxA/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/vAXWYNcGmxA/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/vAXWYNcGmxA/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/vAXWYNcGmxA/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "VCLH Team",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-12-18T01:40:23Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "qDIZvBRH3tH0TZqrtm3hCGqxaEo",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "HcysOvklPtY"
+      },
+      "snippet": {
+        "publishedAt": "2025-11-21T02:25:04Z",
+        "channelId": "UCPCppjE75gWqMEQdk8_PMqw",
+        "title": "selling coconuts on the roadside #truewalks #travel #saigonwalkingstreet #vietnam",
+        "description": "Thanks for walking with me today! Please like this video and subscribe to TrueWalks so we can keep exploring the world ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/HcysOvklPtY/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/HcysOvklPtY/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/HcysOvklPtY/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/HcysOvklPtY/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/HcysOvklPtY/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "True Walks",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-11-21T02:25:04Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "-ukLZZuAHNAU3ClSZLjMbF27qn0",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "NTXt7KI9cqs"
+      },
+      "snippet": {
+        "publishedAt": "2025-10-08T11:56:53Z",
+        "channelId": "UCMILtlebIQLAYsMriGsO7-g",
+        "title": "Just a Morning Coffee in Vietnam (and it’s perfect)",
+        "description": "Sitting roadside in Saigon with a cà phê đen đá and trà đá is a simple daily pleasure that never gets old for me. There's something ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/NTXt7KI9cqs/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/NTXt7KI9cqs/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/NTXt7KI9cqs/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/NTXt7KI9cqs/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/NTXt7KI9cqs/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "JHPLiving",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-10-08T11:56:53Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "ZMufwI3OtAN6EeX9XKXIkToD8xo",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "Fipd9Xp2Yy0"
+      },
+      "snippet": {
+        "publishedAt": "2025-11-13T05:08:22Z",
+        "channelId": "UCPCppjE75gWqMEQdk8_PMqw",
+        "title": "Roadside barbershop #truewalks #travel #vietnam #hochiminh",
+        "description": "Thanks for walking with me today! Please like this video and subscribe to TrueWalks so we can keep exploring the world ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/Fipd9Xp2Yy0/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/Fipd9Xp2Yy0/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/Fipd9Xp2Yy0/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/Fipd9Xp2Yy0/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/Fipd9Xp2Yy0/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "True Walks",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-11-13T05:08:22Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "xMSV00wVcYC2Tt4Dye2GNimD--Y",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "Rt2uChHZSEo"
+      },
+      "snippet": {
+        "publishedAt": "2025-12-23T14:03:07Z",
+        "channelId": "UCzSL4GG6pgIx4aCSNryTB9g",
+        "title": "🇻🇳越南路邊水果攤車，蘸料為啥又鹹又辣？！",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/Rt2uChHZSEo/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/Rt2uChHZSEo/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/Rt2uChHZSEo/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/Rt2uChHZSEo/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/Rt2uChHZSEo/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "阿妞瘋胡志明 NiuNiu in Ho Chi Minh",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-12-23T14:03:07Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "dQpQSttRNBqN5bbBzJUh3tRmXVw",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "BEdpVRf8JO4"
+      },
+      "snippet": {
+        "publishedAt": "2025-10-14T07:06:00Z",
+        "channelId": "UCmGBEsyaCxulo56RkSxuhyQ",
+        "title": "Smart business idea #shortvideo",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/BEdpVRf8JO4/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/BEdpVRf8JO4/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/BEdpVRf8JO4/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/BEdpVRf8JO4/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/BEdpVRf8JO4/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Mr mogloo",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-10-14T07:06:00Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "FH5mt9mGLlqSbYgkF-QNcv25WTo",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "4OkpLj8yllk"
+      },
+      "snippet": {
+        "publishedAt": "2025-10-30T13:20:54Z",
+        "channelId": "UCPCppjE75gWqMEQdk8_PMqw",
+        "title": "old lady selling water on the roadside #travel #vietnam",
+        "description": "Thanks for walking with me today! Please like this video and subscribe to TrueWalks so we can keep exploring the world ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/4OkpLj8yllk/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/4OkpLj8yllk/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/4OkpLj8yllk/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/4OkpLj8yllk/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/4OkpLj8yllk/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "True Walks",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-10-30T13:20:54Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "6jY9glZZalg0NNmiO6d2RQViMq8",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "ZN_1UDLmKdE"
+      },
+      "snippet": {
+        "publishedAt": "2025-10-24T04:26:47Z",
+        "channelId": "UCIQgy6Rnao92PffG2ERtI3Q",
+        "title": "Ho Chi Minh City at Night 🌃 Neon Lights &amp; Chaos — You Won’t Believe This Energy!",
+        "description": "This is Ho Chi Minh City after dark — where neon signs blaze, motorbikes flood the streets, and the city pulses with raw, electric ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/ZN_1UDLmKdE/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/ZN_1UDLmKdE/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/ZN_1UDLmKdE/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/ZN_1UDLmKdE/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/ZN_1UDLmKdE/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Vietnam Moment",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-10-24T04:26:47Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "CbOmltfTSGfAsJawmHyWqbIVx5A",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "ZqMxSkGNfuo"
+      },
+      "snippet": {
+        "publishedAt": "2025-10-16T13:02:33Z",
+        "channelId": "UCpkTcsz7izJHa79fdTcYk5A",
+        "title": "Vietnam’s Genius Roadside Hammock Cafés 🇻🇳☕ | Rest Stop Like No Other!",
+        "description": "Ever seen a coffee shop where you can nap in a hammock? Vietnam's roadside hammock cafés are the perfect stop for long ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/ZqMxSkGNfuo/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/ZqMxSkGNfuo/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/ZqMxSkGNfuo/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          }
+        },
+        "channelTitle": "MM Rides by Mahesh Maruthil",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-10-16T13:02:33Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "74WrtXP9NyMq4c_fi9p8B0krZyo",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "C4pyxfpSPsM"
+      },
+      "snippet": {
+        "publishedAt": "2025-10-18T16:58:47Z",
+        "channelId": "UCAMlkvLesEsVD1mraSLKohA",
+        "title": "Nightlife In China | Chinese Girl | ep2 #nightlife #beautiful #china",
+        "description": "Enjoyed today's journey? Don't forget to subscribe and turn on the notification bell. Next time, we'll venture into an AI fantasy forest ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/C4pyxfpSPsM/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/C4pyxfpSPsM/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/C4pyxfpSPsM/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/C4pyxfpSPsM/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/C4pyxfpSPsM/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Roaming Beauty ",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-10-18T16:58:47Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "dfFxlWhA1oMEL3n316w8j1DGgBQ",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "50TvnmaNwM8"
+      },
+      "snippet": {
+        "publishedAt": "2025-10-22T18:20:23Z",
+        "channelId": "UCJFnDf5fx7Um76oO7pgp54w",
+        "title": "This bakery came up with a genius business idea that’s attracting hundreds of customers every day",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/50TvnmaNwM8/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/50TvnmaNwM8/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/50TvnmaNwM8/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/50TvnmaNwM8/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/50TvnmaNwM8/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "NewGen",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-10-22T18:20:23Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "hp0o5T0ULZshkfF9mtZnKzzvUF8",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "AqEjYVV2nvM"
+      },
+      "snippet": {
+        "publishedAt": "2025-10-12T02:00:09Z",
+        "channelId": "UCfvirg3MV5WIDH_Gt-Ctcbg",
+        "title": "The Most Famous Flying Noodles in Malaysia!",
+        "description": "The Most Famous Flying Noodles in Malaysia! Location Yong Hua Restaurant - Taman United Price USD 9 / MYR 38 / KRW ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/AqEjYVV2nvM/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/AqEjYVV2nvM/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/AqEjYVV2nvM/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/AqEjYVV2nvM/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/AqEjYVV2nvM/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "TRAVELICIOUS",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-10-12T02:00:09Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "zArj2bu2SPfUfhIfTvxGuSX-a9g",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "b3oLsNdAz44"
+      },
+      "snippet": {
+        "publishedAt": "2025-10-01T00:18:48Z",
+        "channelId": "UCLp2ai-zwHOZtJ0cd4lkZFQ",
+        "title": "The Vietnamese Heartbeat - Vietnam travel guide #vietnam #viral",
+        "description": "Ever wondered what it's really like to travel through Vietnam? Join us on an unforgettable journey as we explore the vibrant streets ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/b3oLsNdAz44/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/b3oLsNdAz44/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/b3oLsNdAz44/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/b3oLsNdAz44/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/b3oLsNdAz44/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Peaceful Garden Life ",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-10-01T00:18:48Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "FtbFK24lGvNM6fgqzTaNtwYDbEM",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "vxeE1Iuo4Xw"
+      },
+      "snippet": {
+        "publishedAt": "2025-12-15T05:01:12Z",
+        "channelId": "UCxbYfHlxhwsC95xoP07uvog",
+        "title": "Đừng vội nhổ cà gai leo nữa – giã cùng gừng và tiêu cho ra hỗn hợp quý ít người biết 🌿🔥",
+        "description": "Cà gai leo thường bị xem là cây mọc hoang ven đường và bị nhổ bỏ không thương tiếc . Nhưng trong kinh nghiệm dân gian, cà ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/vxeE1Iuo4Xw/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/vxeE1Iuo4Xw/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/vxeE1Iuo4Xw/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/vxeE1Iuo4Xw/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/vxeE1Iuo4Xw/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Đông Y An Dược",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-12-15T05:01:12Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "gQqqPvlzW_BY0qLuyJ9-j-L4l_Y",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "xR-wcJOzqO8"
+      },
+      "snippet": {
+        "publishedAt": "2025-12-21T03:50:02Z",
+        "channelId": "UCRbFY7yI7zEsG7JPNS7I1rA",
+        "title": "Vietnam sans filtre 🇻🇳 | Ouvrier au Vietnam",
+        "description": "Vlogs de voyage au Vietnam et en Asie Je partage des vlogs immersifs à Saïgon et ailleurs : street life, pluie tropicale, food ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/xR-wcJOzqO8/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/xR-wcJOzqO8/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/xR-wcJOzqO8/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          }
+        },
+        "channelTitle": "TONTON LA PINCE ",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-12-21T03:50:02Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "KHJujx83-qmHTzKtb-GcKSpL0zw",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "-ss2be4F_Bo"
+      },
+      "snippet": {
+        "publishedAt": "2025-11-26T03:07:38Z",
+        "channelId": "UCgZDXDvGYdz9EkffEenFekQ",
+        "title": "Tiệm mì nhỏ ở tp.HCM bất ngờ trở thành hiện tượng mạng | Tin tức short",
+        "description": "Tiệm mì nhỏ ở tp.HCM bất ngờ trở thành hiện tượng mạng |Theo Thanh Niên| Video: tổng hợp Tiệm mì “Trả Thù Đời” – quán nhỏ ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/-ss2be4F_Bo/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/-ss2be4F_Bo/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/-ss2be4F_Bo/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/-ss2be4F_Bo/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/-ss2be4F_Bo/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "SaigonTV Lite",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-11-26T03:07:38Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "vFk-GV1EhaUsZkUbFg1jAtP1o5I",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "flxTu5CmIZI"
+      },
+      "snippet": {
+        "publishedAt": "2025-12-17T00:24:35Z",
+        "channelId": "UCHtuRKPbt6v66shLYEK4xCA",
+        "title": "Hết Tê bì đau đầu âm ỉ chỉ nhờ 1 loại Thảo Mộc ven đường",
+        "description": "Số điện thoại tư vấn: 090.884.9669 Liên hệ ZALO: https://zalo.me/0908849669 Thông tin chi tiết: ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/flxTu5CmIZI/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/flxTu5CmIZI/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/flxTu5CmIZI/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/flxTu5CmIZI/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/flxTu5CmIZI/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "An Cốt Nam",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-12-17T00:24:35Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "IRoakRRn3Fevpbc8g5EgVAAB-3c",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "D_Oq6YJIXIU"
+      },
+      "snippet": {
+        "publishedAt": "2025-10-01T15:59:03Z",
+        "channelId": "UCp6nlKj9ETQmf2J48Kq-c5g",
+        "title": "Banh Mi Que: Vietnam’s Pate Stick Sandwich",
+        "description": "This is without question the best Banh Mi Que that I've ever had. The bread was fresh and crispy, the pate was delish and it was ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/D_Oq6YJIXIU/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/D_Oq6YJIXIU/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/D_Oq6YJIXIU/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/D_Oq6YJIXIU/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/D_Oq6YJIXIU/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Curious About Vietnam",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-10-01T15:59:03Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "eexd_z97oQUY1zSVYVGxHQgLQl4",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "kA57v6f7vk0"
+      },
+      "snippet": {
+        "publishedAt": "2025-11-27T13:44:21Z",
+        "channelId": "UCD1W4f3UwplGCP9ZloATMGA",
+        "title": "Veg roll street style",
+        "description": "street food food indian street food food vlogs best street food street food india indian food asian street food delhi street food food ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/kA57v6f7vk0/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/kA57v6f7vk0/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/kA57v6f7vk0/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/kA57v6f7vk0/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/kA57v6f7vk0/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Punjabville Shorts ",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-11-27T13:44:21Z"
+      }
+    }
+  ]
+}

@@ -1,0 +1,1119 @@
+{
+  "resource": "search",
+  "params": {
+    "part": "snippet",
+    "type": "video",
+    "order": "relevance",
+    "regionCode": "VN",
+    "safeSearch": "moderate",
+    "maxResults": 25,
+    "q": "Ho Chi Minh City food stall",
+    "relevanceLanguage": "en",
+    "videoDuration": "short",
+    "publishedAfter": "2025-01-01T00:00:00Z",
+    "publishedBefore": "2025-03-31T23:59:59Z"
+  },
+  "retrieved_utc": "2026-12-06T05:28:56.019665+00:00",
+  "items": [
+    {
+      "kind": "youtube#searchResult",
+      "etag": "e8Fo6dMFt9L7Xv3-GOWI3r7e5E8",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "vB6mbRdv82Y"
+      },
+      "snippet": {
+        "publishedAt": "2025-03-21T12:30:57Z",
+        "channelId": "UCMILtlebIQLAYsMriGsO7-g",
+        "title": "Ho Chi Minh City’s Famous Food Street - Was It Worth It?",
+        "description": "This is everything I tried on this night at Ho Thi Ky Food Street in Ho Chi Minh City! This street food night market street is the best ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/vB6mbRdv82Y/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/vB6mbRdv82Y/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/vB6mbRdv82Y/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/vB6mbRdv82Y/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/vB6mbRdv82Y/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "JHPLiving",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-03-21T12:30:57Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "JCT3myjWOsnOR1D3W6Id233DLBo",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "RTi_8O7RMR0"
+      },
+      "snippet": {
+        "publishedAt": "2025-01-26T21:03:37Z",
+        "channelId": "UCXl0-8s9FM6zNXlE_bcP0qg",
+        "title": "Ho Chi Minh City District 4 delicious and affordable #travel #vietnam #shorts #short #food",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/RTi_8O7RMR0/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/RTi_8O7RMR0/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/RTi_8O7RMR0/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/RTi_8O7RMR0/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/RTi_8O7RMR0/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Randy O Travels",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-01-26T21:03:37Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "CmiF5qX7A90dh0VUlN9DIJrC5Jw",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "NkcRhPdAanM"
+      },
+      "snippet": {
+        "publishedAt": "2025-02-18T23:00:29Z",
+        "channelId": "UC8KnIOQ8f5LLrPGZ3FXWi3g",
+        "title": "Locals Said NEVER Go Here… Were They Right? 🇻🇳 #travel #vietnamtravel #hochiminh #asiantravel #short",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/NkcRhPdAanM/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/NkcRhPdAanM/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/NkcRhPdAanM/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/NkcRhPdAanM/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/NkcRhPdAanM/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Find Out Why",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-02-18T23:00:29Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "sV59oqMOSg5fKeUurw7RViDHpJ8",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "xPN3XK32Omo"
+      },
+      "snippet": {
+        "publishedAt": "2025-03-02T05:42:10Z",
+        "channelId": "UC_-ynTe1OQaonvCB5aimgBg",
+        "title": "Vietnam Travel | Saigon Eats District 3 | Gastronomic Delight  | Thịt Bò Lá Lốt Street Food #shorts",
+        "description": "We found this restaurant on Shoppe Food App. Of course we can order to the hotel. But why not eat there directly ? It's more fun ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/xPN3XK32Omo/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/xPN3XK32Omo/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/xPN3XK32Omo/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/xPN3XK32Omo/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/xPN3XK32Omo/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Curiosity Talk",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-03-02T05:42:10Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "HMG-xGKc224BawDijN_wVd2e9Us",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "ANQikchZQlw"
+      },
+      "snippet": {
+        "publishedAt": "2025-01-10T23:30:04Z",
+        "channelId": "UC8KnIOQ8f5LLrPGZ3FXWi3g",
+        "title": "Everything I Ate in Ho Chi Minh City Vietnam! 🇻🇳#saigon #pho #hochiminhcity #vietnamfoodtour",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/ANQikchZQlw/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/ANQikchZQlw/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/ANQikchZQlw/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/ANQikchZQlw/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/ANQikchZQlw/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Find Out Why",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-01-10T23:30:04Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "-uQEXWZo7zW9CpOUiKEdFyTfj2c",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "vqucqkw19WY"
+      },
+      "snippet": {
+        "publishedAt": "2025-03-24T07:30:30Z",
+        "channelId": "UCSVGN_quunOpfKVXFWqYPMQ",
+        "title": "🍜 Locals Swear By this dish in Vietnam 🇻🇳",
+        "description": "Vietnam is famous for its pho, but with so many options in Saigon (Ho Chi Minh City), how do you know which one is truly the best ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/vqucqkw19WY/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/vqucqkw19WY/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/vqucqkw19WY/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/vqucqkw19WY/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/vqucqkw19WY/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Foodie Travel Moments",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-03-24T07:30:30Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "ExqDzFnSwMsfXyNo603AqDCUgNk",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "R3BsClZbGkU"
+      },
+      "snippet": {
+        "publishedAt": "2025-01-02T12:24:47Z",
+        "channelId": "UC53VIAkOb6rzooP0FWJolbA",
+        "title": "UNDERGROUND FOOD COURT &amp; CENTRAL MARKET । Ho Chi Minhcity Vietnam | #food #entertainment  #vietnam",
+        "description": "UNDERGROUND FOOD COURT & CENTRAL MARKET । Ho Chi Minhcity Vietnam | #food #entertainment #vietnam ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/R3BsClZbGkU/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/R3BsClZbGkU/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/R3BsClZbGkU/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/R3BsClZbGkU/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/R3BsClZbGkU/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Sifat Vlog",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-01-02T12:24:47Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "kXGR4_mIW1Ge3_X_TP7JX40JSRo",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "lj7wjyYtrDk"
+      },
+      "snippet": {
+        "publishedAt": "2025-03-10T14:30:28Z",
+        "channelId": "UCp6nlKj9ETQmf2J48Kq-c5g",
+        "title": "Saigon’s Most Expensive Bánh Xèo an Anthony Bourdain Favorite Street Food Restaurant",
+        "description": "This spot was made famous by the late, great Anthony Bourdain. He visited in 2005 for the very first episode of No Reservations ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/lj7wjyYtrDk/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/lj7wjyYtrDk/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/lj7wjyYtrDk/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/lj7wjyYtrDk/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/lj7wjyYtrDk/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Curious About Vietnam",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-03-10T14:30:28Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "HGeRYpMqU-tAaAKyROsmiJnsSBg",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "KPCkqb5s5aU"
+      },
+      "snippet": {
+        "publishedAt": "2025-02-12T08:40:25Z",
+        "channelId": "UCyBsrWlyGm6TJtZvubCSYNQ",
+        "title": "Vegetarian or Vegan food in Ho Chi Minh City Airport. #vietnamtravelguide #veganfood #hochiminhcity",
+        "description": "Vietnam travel tips for vegetarian or vegan travellers. I experienced it myself that in Ho Chi Minh City Airport, there are lot of stalls ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/KPCkqb5s5aU/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/KPCkqb5s5aU/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/KPCkqb5s5aU/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/KPCkqb5s5aU/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/KPCkqb5s5aU/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Travel360.explore",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-02-12T08:40:25Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "SgQy8_0EL_wUYXfb0oOGEcflqjc",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "igLGQURyv0k"
+      },
+      "snippet": {
+        "publishedAt": "2025-01-27T04:31:30Z",
+        "channelId": "UCvH4FESoV7-w2YUIdpt4_iQ",
+        "title": "Best Vietnamese seafood in Saigon, Vietnam #vietnamesefood #streetfood #saigonbeer #vietnamtravel",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/igLGQURyv0k/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/igLGQURyv0k/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/igLGQURyv0k/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/igLGQURyv0k/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/igLGQURyv0k/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Asian Happy Hour",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-01-27T04:31:30Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "r6ZjBB7JLndHMvk3fQa0XCfUSMg",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "c1hMa9xHndM"
+      },
+      "snippet": {
+        "publishedAt": "2025-02-27T17:00:53Z",
+        "channelId": "UCahmMiAQHLqAGvloFB1WY4w",
+        "title": "Top 5 Local Markets to Visit in Ho Chi Minh City",
+        "description": "Explore the best local markets in Ho Chi Minh City! From Ben Thanh's bustling food stalls to the peaceful blooms at Ho Thi Ky ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/c1hMa9xHndM/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/c1hMa9xHndM/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/c1hMa9xHndM/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/c1hMa9xHndM/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/c1hMa9xHndM/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Vietnam Charm",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-02-27T17:00:53Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "St1zy4ep2XfHhWe3hZhAuxvDtjQ",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "2_7w1JR9Nss"
+      },
+      "snippet": {
+        "publishedAt": "2025-03-17T15:59:52Z",
+        "channelId": "UCp6nlKj9ETQmf2J48Kq-c5g",
+        "title": "Unknown Yet Super Popular Breakfast Food in Vietnam – A Fantastic Find in Saigon - HCMC",
+        "description": "FYI, I DO NOT get paid every time I say “Sticky Rice.” Xôi is truly one of those dishes you have to try in Saigon. It's the perfect ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/2_7w1JR9Nss/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/2_7w1JR9Nss/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/2_7w1JR9Nss/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/2_7w1JR9Nss/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/2_7w1JR9Nss/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Curious About Vietnam",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-03-17T15:59:52Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "LoAGoNL2dtQ8XuV11ZE3Nb5elec",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "Wrn1l-jnYmg"
+      },
+      "snippet": {
+        "publishedAt": "2025-02-27T21:20:30Z",
+        "channelId": "UCA69_rmk79TkkWLCdGnbMLg",
+        "title": "Most magical Cafe in Vietnam 🇻🇳 📍King Koi Coffee , Ho Chi Minh City #travel #cafe #saigon",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/Wrn1l-jnYmg/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/Wrn1l-jnYmg/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/Wrn1l-jnYmg/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/Wrn1l-jnYmg/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/Wrn1l-jnYmg/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "The Passport Pulse",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-02-27T21:20:30Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "Y4ca6i5viRBnJu350Rn_EC9GH7o",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "2NSm2a3CGGg"
+      },
+      "snippet": {
+        "publishedAt": "2025-03-01T22:51:53Z",
+        "channelId": "UCAtCSMGRGZJkI3Y93sUbxdQ",
+        "title": "Pizza street cart in Ho Chi Minh #Vietnam #pizzastreetfood #hochiminh",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/2NSm2a3CGGg/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/2NSm2a3CGGg/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/2NSm2a3CGGg/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/2NSm2a3CGGg/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/2NSm2a3CGGg/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "M Ashfa",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-03-01T22:51:53Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "vrHVsM1Iic8_Ly0LhJUggmB_54k",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "9lP7x2g4HhA"
+      },
+      "snippet": {
+        "publishedAt": "2025-03-09T06:23:08Z",
+        "channelId": "UC4aBuTSIaKCdqqNDumxCNDg",
+        "title": "The King of Banana Street Food is in Vietnam!",
+        "description": "Ho Chi Minh City! The king of banana street food is chuoi chien – crispy, sweet, and double-fried to perfection. Fresh ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/9lP7x2g4HhA/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/9lP7x2g4HhA/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/9lP7x2g4HhA/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/9lP7x2g4HhA/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/9lP7x2g4HhA/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Esq Unltd Daily",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-03-09T06:23:08Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "6N3cZyHLaPfVEYCBRAENgOaF0zs",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "BPyg4n2ca2o"
+      },
+      "snippet": {
+        "publishedAt": "2025-01-31T13:41:25Z",
+        "channelId": "UCp6nlKj9ETQmf2J48Kq-c5g",
+        "title": "Food Poisoning Hack in Saigon | Vietnam Travel Eating Tips",
+        "description": "One of the main differences between the food in Hanoi and Saigon is that in Saigon, you will almost always find fresh veggies and ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/BPyg4n2ca2o/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/BPyg4n2ca2o/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/BPyg4n2ca2o/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/BPyg4n2ca2o/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/BPyg4n2ca2o/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Curious About Vietnam",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-01-31T13:41:25Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "Rn9MTc_69eijN5cGJikAzKB336Q",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "HznStd5G62Q"
+      },
+      "snippet": {
+        "publishedAt": "2025-03-01T16:23:55Z",
+        "channelId": "UCdNNzZcCOf8YjkfdzQzuqTw",
+        "title": "A day in Ho Chi Minh",
+        "description": "Vietnam already has my heart, I spent the entire day eating in Ho Chi Minh City, savouring every moment! #hochiminh ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/HznStd5G62Q/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/HznStd5G62Q/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/HznStd5G62Q/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/HznStd5G62Q/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/HznStd5G62Q/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Kiki’s Passport",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-03-01T16:23:55Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "iW0qZSaT8WJv4QfFZS0GX095334",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "MzAyWvX_6pA"
+      },
+      "snippet": {
+        "publishedAt": "2025-01-26T08:12:16Z",
+        "channelId": "UCSxfZGH7aGLKE_oCcQQf9fg",
+        "title": "🍜✨ Craving a taste of Vietnam’s vibrant street food scene?",
+        "description": "Let @amandrieu take you on a mouthwatering journey through the bustling streets of Vietnam! Watch sizzling pans whip up crispy ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/MzAyWvX_6pA/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/MzAyWvX_6pA/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/MzAyWvX_6pA/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/MzAyWvX_6pA/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/MzAyWvX_6pA/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Redtea Mobile",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-01-26T08:12:16Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "Pjhg8QWM2v8kFGNt7pOHB6_0844",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "-kcmq5o3U4E"
+      },
+      "snippet": {
+        "publishedAt": "2025-02-17T01:11:44Z",
+        "channelId": "UCh7U56b_81isowkBZOHzKKg",
+        "title": "Vietnam Street Food, Ho Chi Minh City",
+        "description": "Ho Chi Minh, Vietnam, Amazing Street Food market well worth a visit for anyone who just likes good food at really good prices.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/-kcmq5o3U4E/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/-kcmq5o3U4E/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/-kcmq5o3U4E/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/-kcmq5o3U4E/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/-kcmq5o3U4E/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "G'pa's world",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-02-17T01:11:44Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "a3WdfaRQgnRpWi2Aa5Qx3xN5FuI",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "AJ-l1BVrBH0"
+      },
+      "snippet": {
+        "publishedAt": "2025-01-15T04:00:05Z",
+        "channelId": "UCaPuAugCYVVwpfiRgr1O2Fg",
+        "title": "A stall that sells over 100kg of fruits a day! #sunshinetours #fyp #fruit",
+        "description": "Discover Saigon like a Local Message us for Fun & Exciting Tours Private car service WhatsApp: +84 76 5622268 ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/AJ-l1BVrBH0/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/AJ-l1BVrBH0/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/AJ-l1BVrBH0/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/AJ-l1BVrBH0/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/AJ-l1BVrBH0/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Sunshine Tours",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-01-15T04:00:05Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "NdIyeDOUFFIEe_w1_K-b7CNBDDY",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "NL0rkXkrEPg"
+      },
+      "snippet": {
+        "publishedAt": "2025-01-19T14:41:54Z",
+        "channelId": "UCG8SDk40yRJ8UZPCi9Gp0ow",
+        "title": "Bánh mì and Steamed Bun - Breakfast in Ho Chi Minh City",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/NL0rkXkrEPg/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/NL0rkXkrEPg/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/NL0rkXkrEPg/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/NL0rkXkrEPg/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/NL0rkXkrEPg/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Niko Kookies",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-01-19T14:41:54Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "w4b83zx-taYTV_5RlG4qW9qu7A0",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "dgeLY_CbOoM"
+      },
+      "snippet": {
+        "publishedAt": "2025-03-26T15:39:26Z",
+        "channelId": "UCp6nlKj9ETQmf2J48Kq-c5g",
+        "title": "Saigon’s Incredible G.O.A.T. Curry in Chinatown | Vietnam Travel Eating Tips",
+        "description": "This stuff is the GOAT in Saigon! I've only had goat curry a few times in Vietnam, but I've never been disappointed. Who knew?",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/dgeLY_CbOoM/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/dgeLY_CbOoM/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/dgeLY_CbOoM/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/dgeLY_CbOoM/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/dgeLY_CbOoM/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Curious About Vietnam",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-03-26T15:39:26Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "5yJv1FIjmj5ODuq1fzHN0arExtc",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "fdOkI0B3PXs"
+      },
+      "snippet": {
+        "publishedAt": "2025-01-29T03:27:51Z",
+        "channelId": "UCXl0-8s9FM6zNXlE_bcP0qg",
+        "title": "BEST pizza in Vietnam 🇻🇳 #vietnam #pizza #food #shorts #tips",
+        "description": "The best pizza in all of Vietnam Self taught chef making the best pizza in ho chi minh city just because he was board during covid.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/fdOkI0B3PXs/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/fdOkI0B3PXs/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/fdOkI0B3PXs/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/fdOkI0B3PXs/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/fdOkI0B3PXs/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Randy O Travels",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-01-29T03:27:51Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "IraKXVgUwPR87CLoRaV3FvlH8Ng",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "orJUUO8Wa2M"
+      },
+      "snippet": {
+        "publishedAt": "2025-03-01T12:04:01Z",
+        "channelId": "UCaNVAdYnoMYj3jYIr4Fc_lQ",
+        "title": "Seafood in Ho Chi Minh City",
+        "description": "Seafood in Ho Chi Minh City is an essential part of the local cuisine, with fresh catches from the coast being enjoyed at bustling ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/orJUUO8Wa2M/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/orJUUO8Wa2M/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/orJUUO8Wa2M/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/orJUUO8Wa2M/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/orJUUO8Wa2M/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Wanderlust Diaries",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-03-01T12:04:01Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "pRwJWI3C65vVIsiExtYiOuFWjCU",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "-b5_CaVJZxY"
+      },
+      "snippet": {
+        "publishedAt": "2025-02-03T23:09:02Z",
+        "channelId": "UCHA9M7UpxQS9FoZSb9djZLQ",
+        "title": "Day 1 in Vietnam 🇻🇳 #vietnam #vietnamesefood #vietnamtravel #hochiminh #saigon",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/-b5_CaVJZxY/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/-b5_CaVJZxY/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/-b5_CaVJZxY/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/-b5_CaVJZxY/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/-b5_CaVJZxY/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Lara Severino",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-02-03T23:09:02Z"
+      }
+    }
+  ]
+}

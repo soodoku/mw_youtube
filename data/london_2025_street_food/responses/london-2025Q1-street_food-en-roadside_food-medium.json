@@ -1,0 +1,1124 @@
+{
+  "resource": "search",
+  "params": {
+    "part": "snippet",
+    "type": "video",
+    "order": "relevance",
+    "regionCode": "GB",
+    "safeSearch": "moderate",
+    "maxResults": 25,
+    "q": "London roadside food",
+    "relevanceLanguage": "en",
+    "videoDuration": "medium",
+    "publishedAfter": "2025-01-01T00:00:00Z",
+    "publishedBefore": "2025-03-31T23:59:59Z"
+  },
+  "retrieved_utc": "2026-12-06T05:29:35.877968+00:00",
+  "items": [
+    {
+      "kind": "youtube#searchResult",
+      "etag": "C7OMAxXrEW-SrfvJiQqkWr053do",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "pb_JsRRyiMA"
+      },
+      "snippet": {
+        "publishedAt": "2025-03-17T03:00:50Z",
+        "channelId": "UCTP2_Bz93MBU3HdQwXQXtQA",
+        "title": "Paneer Masala Dosa | Thali Box | Samosa Chaat | Indian Street Food in London | by &quot;Bombay Chaat Box&quot;",
+        "description": "This stall reminds me of the reason that I go out onto the streets - it's in the eager anticipation and hope that I'll perhaps come ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/pb_JsRRyiMA/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/pb_JsRRyiMA/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/pb_JsRRyiMA/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/pb_JsRRyiMA/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/pb_JsRRyiMA/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Travels in India, London & the UK",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-03-17T03:00:50Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "xgbtck2j-oGnQDHmOkcV6SZ1Db8",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "s5d7fixs3sU"
+      },
+      "snippet": {
+        "publishedAt": "2025-03-17T03:26:51Z",
+        "channelId": "UC-p_YEaF3-cLUAmYuUOpgqA",
+        "title": "15 INSANELY Good Restaurants in London (on a Budget!)",
+        "description": "Looking for the best budget-friendly restaurants in London? From hidden gems to street food hotspots, we've rounded up 15 ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/s5d7fixs3sU/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/s5d7fixs3sU/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/s5d7fixs3sU/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/s5d7fixs3sU/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/s5d7fixs3sU/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Travels Unfiltered",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-03-17T03:26:51Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "L1WKf1xzmcrT2IkYXovad9SMvgU",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "0LN3A3CjCOo"
+      },
+      "snippet": {
+        "publishedAt": "2025-02-26T11:30:00Z",
+        "channelId": "UCA8DJgOQSLT9DqW2DSr_Nfg",
+        "title": "London Food Tour: Maltby Street Market vs. Portobello Road Market Which One Is Better? | 4K HDR",
+        "description": "maltby #portobello #londonstreetfood Join us on an unforgettable London food tour as we explore two of the city's most iconic ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/0LN3A3CjCOo/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/0LN3A3CjCOo/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/0LN3A3CjCOo/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/0LN3A3CjCOo/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/0LN3A3CjCOo/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Mez Walks",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-02-26T11:30:00Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "WXgkmWA7GM_h2MKoaMjG2tEo3gg",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "Wpi0vhidMYA"
+      },
+      "snippet": {
+        "publishedAt": "2025-01-11T14:00:28Z",
+        "channelId": "UCTT5eiQiZLUd0mt7VuZ1bxA",
+        "title": "Unforgettable Day Trips from London by Train - Beautiful places to visit from London",
+        "description": "Unforgettable Day Trips from London by Train We are frequently asked what are the most beautiful places to visit in a day from ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/Wpi0vhidMYA/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/Wpi0vhidMYA/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/Wpi0vhidMYA/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/Wpi0vhidMYA/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/Wpi0vhidMYA/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "MemorySeekers",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-01-11T14:00:28Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "URDRrqsUbh7qZ_KNjhbFkHWCIxU",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "tt8MLfYrg7Q"
+      },
+      "snippet": {
+        "publishedAt": "2025-01-26T12:30:55Z",
+        "channelId": "UC0o_-L6nm_z6VACLP-iXgCg",
+        "title": "4 Days in The Cotswolds | What to See, Eat and Do in 2026",
+        "description": "Check out the Cotswolds day trips with GetYourGuide here https://gyg.me/Lr9MPLxC | AD Sponsor If you love the idea of ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/tt8MLfYrg7Q/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/tt8MLfYrg7Q/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/tt8MLfYrg7Q/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/tt8MLfYrg7Q/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/tt8MLfYrg7Q/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Jess Ellis",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-01-26T12:30:55Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "nUbPXt1zxTpVxZbmmgcsmQ0qY_Y",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "DHpZS-wPcXI"
+      },
+      "snippet": {
+        "publishedAt": "2025-01-24T16:00:21Z",
+        "channelId": "UCOgGAfSUy5LvEyVS_LF5kdw",
+        "title": "We Tried Gordon Ramsay&#39;s 3 Michelin star restaurant",
+        "description": "We had the privilege of visiting Restaurant Gordon Ramsay, the legendary chef's first-ever restaurant! (He opened it in 1998) ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/DHpZS-wPcXI/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/DHpZS-wPcXI/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/DHpZS-wPcXI/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/DHpZS-wPcXI/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/DHpZS-wPcXI/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "JOLLY",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-01-24T16:00:21Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "sfxM1FX8U8DyS2k60C1MFOfxyw4",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "14uRcf6VK3I"
+      },
+      "snippet": {
+        "publishedAt": "2025-03-21T16:13:44Z",
+        "channelId": "UCOgGAfSUy5LvEyVS_LF5kdw",
+        "title": "British Grandad tries Texas BBQ for the first time!",
+        "description": "Today we were joined by Ollie's Dad to introduce him to some proper Texas BBQ! Check out our latest JOLLY merch at ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/14uRcf6VK3I/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/14uRcf6VK3I/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/14uRcf6VK3I/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/14uRcf6VK3I/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/14uRcf6VK3I/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "JOLLY",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-03-21T16:13:44Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "cZK1rWq-YaJrik0apGNbkGVOpE4",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "o7yJX4dKVfg"
+      },
+      "snippet": {
+        "publishedAt": "2025-03-18T21:09:42Z",
+        "channelId": "UCfNWN9s_s8kRTCadk04WWJA",
+        "title": "TOBI &amp; LEAH HALTON TRY VIRAL TIKTOK FOOD",
+        "description": "Part 2 of the series - today we're with @LeahHalton!!! Check out Part 1 of this series: ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/o7yJX4dKVfg/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/o7yJX4dKVfg/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/o7yJX4dKVfg/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/o7yJX4dKVfg/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/o7yJX4dKVfg/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "TBJZL",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-03-18T21:09:42Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "ghFCIw_ElFajGnPo3PqZrD4Hjx0",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "BsYZ4lc3sqA"
+      },
+      "snippet": {
+        "publishedAt": "2025-01-04T17:00:09Z",
+        "channelId": "UCG92QtWGA_5fVbkDZB-rUaQ",
+        "title": "BACK WITH A FOOD REVIEW! Kegworth Roadside Cafe Bacon &amp; Cheese Burger",
+        "description": "Back with food review. Bacon & Cheese Burger from this little roadside cafe.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/BsYZ4lc3sqA/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/BsYZ4lc3sqA/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/BsYZ4lc3sqA/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/BsYZ4lc3sqA/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/BsYZ4lc3sqA/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Blue Van Man",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-01-04T17:00:09Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "Wfrso6C-Id33T9olXON-SoYtfV4",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "62qQNho-cL4"
+      },
+      "snippet": {
+        "publishedAt": "2025-01-08T16:50:34Z",
+        "channelId": "UCOpA8lkWhQFdkfgi-o_oOOQ",
+        "title": "First Time in London? 14 Things You Need to Do 🇬🇧",
+        "description": "Feeling overwhelmed trying to figure out what you should do on your first time in London? Here are 14 of the things you can't miss ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/62qQNho-cL4/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/62qQNho-cL4/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/62qQNho-cL4/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/62qQNho-cL4/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/62qQNho-cL4/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Destination Well Known",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-01-08T16:50:34Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "pdNCQaSfME99Worof4pWH_UTtQw",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "fFWlAg7so9I"
+      },
+      "snippet": {
+        "publishedAt": "2025-02-09T17:30:07Z",
+        "channelId": "UCGnRHwykOr1JZ_mmMuOQHiw",
+        "title": "Nigerian Food In London - A Horrid Experience at ENISH Finchley Road",
+        "description": "Took Onyi, ​to lunch and this happened. The situation could have been mitigated appropriately. We parked in the Sainsbury's car ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/fFWlAg7so9I/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/fFWlAg7so9I/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/fFWlAg7so9I/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/fFWlAg7so9I/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/fFWlAg7so9I/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Metrogypsie ",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-02-09T17:30:07Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "8awLzFcmOtSoE9G4xYErI-VHNUY",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "EocrQ-eClgo"
+      },
+      "snippet": {
+        "publishedAt": "2025-01-08T13:08:36Z",
+        "channelId": "UCg-p3lQIqmhh7gHpyaOmOiQ",
+        "title": "British Footballers try real Korean BBQ for the first time!!",
+        "description": "If you're struggling, consider therapy with BetterHelp #ad. Click https://betterhelp.com/koreanenglishman for a 10% discount on ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/EocrQ-eClgo/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/EocrQ-eClgo/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/EocrQ-eClgo/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/EocrQ-eClgo/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/EocrQ-eClgo/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "영국남자 Korean Englishman",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-01-08T13:08:36Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "HuB_BC-KbG6dw61WqlXFJIdVT5g",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "-xLpsFvCUak"
+      },
+      "snippet": {
+        "publishedAt": "2025-01-10T13:12:50Z",
+        "channelId": "UCZE_XnY_UazcRILVru7znDw",
+        "title": "I Tried The Best Shawarma In Dubai",
+        "description": "Shawarma's = https://instagram.com/khalidalameri https://facebook.com/khalidalameri.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/-xLpsFvCUak/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/-xLpsFvCUak/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/-xLpsFvCUak/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/-xLpsFvCUak/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/-xLpsFvCUak/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Khalid Al Ameri",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-01-10T13:12:50Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "_iUoBjknXhOwzXmlSIzH67ASsjU",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "otaeHEzEnGE"
+      },
+      "snippet": {
+        "publishedAt": "2025-01-29T16:00:59Z",
+        "channelId": "UCCpSgnO8aTRquhhOHnFdxUg",
+        "title": "IDRIS ELBA - PINT SHOPPING at London’s Best Pubs",
+        "description": "Idris Elba needs no introduction. Actor, Rapper, DJ, Philanthropist and all-around icon, Idris is best known for Luther, The Wire, ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/otaeHEzEnGE/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/otaeHEzEnGE/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/otaeHEzEnGE/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/otaeHEzEnGE/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/otaeHEzEnGE/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "TOPJAW",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-01-29T16:00:59Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "HZUMnwt4uWYBSnFtAeynLTAjdjw",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "z0e7_Nt7qUA"
+      },
+      "snippet": {
+        "publishedAt": "2025-03-03T17:01:14Z",
+        "channelId": "UCPs2_fXu_zZIQYI5lslUISg",
+        "title": "I Tried the MOST EXPENSIVE MICHELIN STAR Street Food",
+        "description": "In this video I will take you to the famous Michelin Star street food restaurant, Jay Fai. She's an iconic sight here in Bangkok.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/z0e7_Nt7qUA/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/z0e7_Nt7qUA/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/z0e7_Nt7qUA/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/z0e7_Nt7qUA/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/z0e7_Nt7qUA/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Alexander The Guest",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-03-03T17:01:14Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "-_6KzwyOJMW9Y96aee_tW02pO1Y",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "DJ8vnsGOt2Y"
+      },
+      "snippet": {
+        "publishedAt": "2025-03-08T13:00:13Z",
+        "channelId": "UCnCfxzaeQ9eKJq4ZoePFo_w",
+        "title": "Where to Stay in London | Our 6 Favorite Neighborhoods in London to Stay",
+        "description": "Now that you know your neighborhood, book that hotel! Here are 27 great hotels in London in the neighborhoods that I love: ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/DJ8vnsGOt2Y/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/DJ8vnsGOt2Y/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/DJ8vnsGOt2Y/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/DJ8vnsGOt2Y/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/DJ8vnsGOt2Y/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Your Guides Abroad",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-03-08T13:00:13Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "Cqtm7ic4AWMad2gAPynI1Y2GQyQ",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "hYJVbQxZCsU"
+      },
+      "snippet": {
+        "publishedAt": "2025-01-31T11:30:45Z",
+        "channelId": "UCg-p3lQIqmhh7gHpyaOmOiQ",
+        "title": "Top British Chefs turn Korean 7-Eleven into Gourmet Dishes!!",
+        "description": "Get Exclusive NordVPN deal + 4 months extra here: https://nordvpn.com/keman It's risk-free with Nord's 30-day money-back ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/hYJVbQxZCsU/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/hYJVbQxZCsU/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/hYJVbQxZCsU/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/hYJVbQxZCsU/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/hYJVbQxZCsU/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "영국남자 Korean Englishman",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-01-31T11:30:45Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "kzE3e94o-unLMZf3R3R80wENGww",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "cvltcv9vMeU"
+      },
+      "snippet": {
+        "publishedAt": "2025-01-31T14:59:55Z",
+        "channelId": "UClPzMXh4d5baHqR_tSeiagw",
+        "title": "The Louds&#39; Hunt for the World’s Best Pizza 😋🍕 | “Nonna Your Business” Full Scene | The Loud House",
+        "description": "Join the Loud family as they embark on an exciting adventure to gather special ingredients for Nonna's legendary pizza. Will they ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/cvltcv9vMeU/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/cvltcv9vMeU/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/cvltcv9vMeU/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/cvltcv9vMeU/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/cvltcv9vMeU/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "The Loud House",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-01-31T14:59:55Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "pLXtfhZ-Qcn2ItSwEDy4OU9XkBQ",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "MuwFcnSGiHE"
+      },
+      "snippet": {
+        "publishedAt": "2025-03-04T23:00:19Z",
+        "channelId": "UCJUAqHnkDX15IvFoXIGTm2A",
+        "title": "Exploring Cajun Cuisine with Alzina Toups | Bizarre Foods with Andrew Zimmern | Travel Channel",
+        "description": "Andrew heads down to southern Louisiana to dive deep into the heart of Cajun food culture on the bayou. He starts the day on the ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/MuwFcnSGiHE/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/MuwFcnSGiHE/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/MuwFcnSGiHE/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/MuwFcnSGiHE/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/MuwFcnSGiHE/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Travel Channel",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-03-04T23:00:19Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "ErFfMShWU2cNvVi1ZEQmKVX7DLk",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "2dHwXsDWRxQ"
+      },
+      "snippet": {
+        "publishedAt": "2025-01-28T11:27:08Z",
+        "channelId": "UC1NB2uPfRcaun2jcTR1RSxg",
+        "title": "Jamie Oliver: “They hated me, then became me” | The Louis Theroux Podcast",
+        "description": "Hold on to your spatulas. It's only Jamie Flipping Oliver on the pod. The biggest cook in the world. Author, style icon, family man, ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/2dHwXsDWRxQ/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/2dHwXsDWRxQ/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/2dHwXsDWRxQ/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/2dHwXsDWRxQ/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/2dHwXsDWRxQ/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "uhd": {
+            "url": "https://i.ytimg.com/vi/2dHwXsDWRxQ/uhddefault.jpg",
+            "width": 3840,
+            "height": 2160
+          }
+        },
+        "channelTitle": "Louis Theroux",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-01-28T11:27:08Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "MthzWAXgIDSPs53vpLsAoJWEsM4",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "eXZ1y0mm9SE"
+      },
+      "snippet": {
+        "publishedAt": "2025-02-05T17:00:03Z",
+        "channelId": "UCbpMy0Fg74eXXkvxJrtEn3w",
+        "title": "A Day at Brooklyn’s Legendary 100-Year-Old Diner | On The Line | Bon Appétit",
+        "description": "Working in a restaurant that never closes is a little bit different…the hoods are always going, the lights are always on, the people ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/eXZ1y0mm9SE/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/eXZ1y0mm9SE/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/eXZ1y0mm9SE/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/eXZ1y0mm9SE/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/eXZ1y0mm9SE/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Bon Appétit",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-02-05T17:00:03Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "u-qTj6YiksStIw0h3Io4jXcco78",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "xJmCpqfDq1U"
+      },
+      "snippet": {
+        "publishedAt": "2025-01-07T20:00:26Z",
+        "channelId": "UCTvYEid8tmg0jqGPDkehc_Q",
+        "title": "Easy Rocky Road Cookies",
+        "description": "Fudgy, chewy Rocky Road cookies are a chocolate lover's dream that will always disappear in a flash! These chocolate cookies ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/xJmCpqfDq1U/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/xJmCpqfDq1U/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/xJmCpqfDq1U/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/xJmCpqfDq1U/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/xJmCpqfDq1U/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Preppy Kitchen",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-01-07T20:00:26Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "2Iy1URkxVFDNc4I7cGfBwjDDPcE",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "XFbBjSeIhQ0"
+      },
+      "snippet": {
+        "publishedAt": "2025-01-10T11:00:43Z",
+        "channelId": "UCxkF42nqXoZ0sZP-GqU-Cww",
+        "title": "I Tried the Highest Rated FILIPINO FOOD in New Zealand!! 🇳🇿",
+        "description": "New Zealand's Best Burger: https://youtu.be/EJ7uQsujJv0 SUBSCRIBE for more: ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/XFbBjSeIhQ0/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/XFbBjSeIhQ0/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/XFbBjSeIhQ0/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/XFbBjSeIhQ0/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/XFbBjSeIhQ0/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Mark Wiens Abroad",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-01-10T11:00:43Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "WEWsGxIQTvfKIKFC2Rc0OzJZfLY",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "echLdbjKWFI"
+      },
+      "snippet": {
+        "publishedAt": "2025-02-11T13:51:58Z",
+        "channelId": "UCzO7cuvy9TmGIT7sDric4zA",
+        "title": "Authentic Chicken Shawarma Recipe at home,New Shawarma Recipe by Samina Food Story",
+        "description": "chickenshawarma ,#shawarmarecipe ,#ramzanrecipes ,#iftarrecipe ,#recipe ,#saminafoodstory ,#food ,#cooking ,#easyrecipe ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/echLdbjKWFI/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/echLdbjKWFI/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/echLdbjKWFI/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/echLdbjKWFI/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/echLdbjKWFI/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Samina Food Story",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-02-11T13:51:58Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "E-jLTL5HiUlPDWI9UQQkc_QgCAY",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "9y0y7PcuPoM"
+      },
+      "snippet": {
+        "publishedAt": "2025-03-14T07:35:00Z",
+        "channelId": "UCMtFAi84ehTSYSE9XoHefig",
+        "title": "Gary Oldman Lists His Favorite On-Screen Death Scenes And Dies Again At The Hands Of Stephen Colbert",
+        "description": "In the final segment of Stephen Colbert's career-spanning conversation with actor Gary Oldman, they discuss his famous death ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/9y0y7PcuPoM/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/9y0y7PcuPoM/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/9y0y7PcuPoM/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/9y0y7PcuPoM/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/9y0y7PcuPoM/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "The Late Show with Stephen Colbert",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-03-14T07:35:00Z"
+      }
+    }
+  ]
+}

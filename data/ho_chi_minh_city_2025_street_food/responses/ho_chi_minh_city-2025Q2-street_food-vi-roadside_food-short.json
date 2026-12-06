@@ -1,0 +1,1119 @@
+{
+  "resource": "search",
+  "params": {
+    "part": "snippet",
+    "type": "video",
+    "order": "relevance",
+    "regionCode": "VN",
+    "safeSearch": "moderate",
+    "maxResults": 25,
+    "q": "quán ăn vỉa hè Sài Gòn",
+    "relevanceLanguage": "vi",
+    "videoDuration": "short",
+    "publishedAfter": "2025-04-01T00:00:00Z",
+    "publishedBefore": "2025-06-30T23:59:59Z"
+  },
+  "retrieved_utc": "2026-12-06T05:29:08.626066+00:00",
+  "items": [
+    {
+      "kind": "youtube#searchResult",
+      "etag": "M_sIdZbp3iEp2r854m-UckxmxeI",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "Z8VJHkZkGJ4"
+      },
+      "snippet": {
+        "publishedAt": "2025-04-07T06:29:56Z",
+        "channelId": "UCpEjPx5RAMEZinCGdb_k6BA",
+        "title": "ĐI ĐÂY ĐI ĐÓ | Xe ăn sáng vỉa hè ngon rẻ hơn 12 năm ở Quận 1 #didausaigon #didaydido",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/Z8VJHkZkGJ4/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/Z8VJHkZkGJ4/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/Z8VJHkZkGJ4/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/Z8VJHkZkGJ4/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/Z8VJHkZkGJ4/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Đi Đây Đi Đó",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-04-07T06:29:56Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "xtz59A41xdKog6lMdRBKf4uqxn4",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "RByY_Oqc4P4"
+      },
+      "snippet": {
+        "publishedAt": "2025-06-06T08:29:43Z",
+        "channelId": "UC7bj5lkGqbpOwfoKpLAImuw",
+        "title": "Quán ăn Hàn Quốc ngon rẻ ít người biết ở Sài Gòn 😘 #shorts #saigon #dianthoi",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/RByY_Oqc4P4/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/RByY_Oqc4P4/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/RByY_Oqc4P4/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/RByY_Oqc4P4/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/RByY_Oqc4P4/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Đi Ăn Thôi Official",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-06-06T08:29:43Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "n0vugpbSuwE_VkpUogIrk6ka2kE",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "KV6C02-UhIU"
+      },
+      "snippet": {
+        "publishedAt": "2025-05-01T01:10:00Z",
+        "channelId": "UCcIuXChxVndBFfl9YY2V5Zw",
+        "title": "Hủ tiếu truyền đời, gần 80 năm bán vỉa hè vẫn hút khách",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/KV6C02-UhIU/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/KV6C02-UhIU/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/KV6C02-UhIU/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/KV6C02-UhIU/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/KV6C02-UhIU/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Thổ Địa Sài Gòn",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-05-01T01:10:00Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "kiPXToz6SIcFMWB1CAzRf1t8_aI",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "EQNxzcFcm1Q"
+      },
+      "snippet": {
+        "publishedAt": "2025-06-12T16:42:30Z",
+        "channelId": "UCEOWFEkjSJEO1_KMtUf39eA",
+        "title": "Quán Nhậu Vỉa Hè Sài Gòn Đêm",
+        "description": "Quán Nhậu Vỉa Hè Sài Gòn Đêm.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/EQNxzcFcm1Q/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/EQNxzcFcm1Q/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/EQNxzcFcm1Q/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/EQNxzcFcm1Q/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/EQNxzcFcm1Q/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Tu Oanh Phan Thuy Thien",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-06-12T16:42:30Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "l3BKWhIbcG2M55GRFAsPuM78w6s",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "R8bP-pCTfok"
+      },
+      "snippet": {
+        "publishedAt": "2025-06-17T10:41:30Z",
+        "channelId": "UC51B5GgK282nIa3UmlgXVgA",
+        "title": "Bún riêu cua ngon thơm hấp dẫn nhất Sài Gòn #shorts",
+        "description": "locvobtr #bunrieucuadong.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/R8bP-pCTfok/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/R8bP-pCTfok/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/R8bP-pCTfok/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/R8bP-pCTfok/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/R8bP-pCTfok/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Lộc Vo BTr",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-06-17T10:41:30Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "6pAKvvHry_nmbxAHdBJC7It_O-E",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "ed2s98a5qJ0"
+      },
+      "snippet": {
+        "publishedAt": "2025-04-21T12:57:49Z",
+        "channelId": "UCVso5jEGkxZ_8HFEUrPG5_A",
+        "title": "Những quán ăn ngon &quot; must try &quot; ở Sài Gòn - Ngon, giá phù hợp túi tiền, dân local ăn mê luôn",
+        "description": "Đây là những quán ăn mình rất thích và đông khách ở Hồ Chí Minh, các bạn nên thử.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/ed2s98a5qJ0/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/ed2s98a5qJ0/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/ed2s98a5qJ0/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/ed2s98a5qJ0/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/ed2s98a5qJ0/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "HẢI VI VU ( Ước Mơ Vòng Quanh Thế Gian )",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-04-21T12:57:49Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "iEgB9f2P7cHqRVtqA8VpZ-0GE1g",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "H_gOnI30TLE"
+      },
+      "snippet": {
+        "publishedAt": "2025-06-12T11:03:42Z",
+        "channelId": "UCzj6WD3h3pf4XX0Cimy9yCg",
+        "title": "Quán ăn của &quot;Tiktoker nổi tiếng&quot; có thực sự tốt?...🥹 #food #reviewanngon #viralshorts #shorts",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/H_gOnI30TLE/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/H_gOnI30TLE/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/H_gOnI30TLE/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/H_gOnI30TLE/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/H_gOnI30TLE/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Duyệt Ăn Dặm",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-06-12T11:03:42Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "_4Ec1wLP6ydv5mbS9eVIBX0O2xw",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "wJpjarmyMfo"
+      },
+      "snippet": {
+        "publishedAt": "2025-04-10T07:59:28Z",
+        "channelId": "UC7bj5lkGqbpOwfoKpLAImuw",
+        "title": "Không ngờ Sài Gòn cũng có ramen vỉa hè độc lạ giống ở Nhật nèee 🍜😝 #shorts #saigon #dianthoi",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/wJpjarmyMfo/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/wJpjarmyMfo/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/wJpjarmyMfo/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/wJpjarmyMfo/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/wJpjarmyMfo/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Đi Ăn Thôi Official",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-04-10T07:59:28Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "bf7eQkx-9qIfL0MPRWPPvzm_48c",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "J0GkTzSOMHA"
+      },
+      "snippet": {
+        "publishedAt": "2025-05-20T11:36:38Z",
+        "channelId": "UCzj6WD3h3pf4XX0Cimy9yCg",
+        "title": "Liệu đây có phải quán ốc &quot; tệ nhất của họ&quot; #food #reviewanngon #viralshorts #shorts",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/J0GkTzSOMHA/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/J0GkTzSOMHA/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/J0GkTzSOMHA/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/J0GkTzSOMHA/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/J0GkTzSOMHA/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Duyệt Ăn Dặm",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-05-20T11:36:38Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "9hGkpiY-1CsVWr7Tr7MWs5jzgNA",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "9iN2Duhr9O8"
+      },
+      "snippet": {
+        "publishedAt": "2025-06-13T04:00:16Z",
+        "channelId": "UCdf3-6tNc1P8xTeIjsKCyFw",
+        "title": "Phở Chồm Hổm hút khách trên vỉa hè quận 1 có nồi nước dùng mỡ nổi siêu hấp dẫn",
+        "description": "Phở Chồm Hổm hút khách trên vỉa hè quận 1 có nồi nước dùng mỡ nổi siêu hấp dẫn #shortsvideo #vietnamesestreetfood #pho.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/9iN2Duhr9O8/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/9iN2Duhr9O8/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/9iN2Duhr9O8/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/9iN2Duhr9O8/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/9iN2Duhr9O8/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Vietnam Local Food",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-06-13T04:00:16Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "YAoP0lMUm7hcGKEs8dDBNaRAXQ4",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "xMmv3fc3rAs"
+      },
+      "snippet": {
+        "publishedAt": "2025-05-01T02:25:01Z",
+        "channelId": "UCcmQw_3sz5oXxDPy3xcampA",
+        "title": "Tổng hợp các quán phá lấu ngon tại Sài Gòn #tieusanhdaily #foodreview #amthuc #anngon #fyp #xuhuong",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/xMmv3fc3rAs/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/xMmv3fc3rAs/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/xMmv3fc3rAs/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/xMmv3fc3rAs/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/xMmv3fc3rAs/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Tiểu Sanh Phàm Ăn",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-05-01T02:25:01Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "FmLDh1qw6mTbEo3SyexCxGOnBlI",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "QaG1QA1OQ2E"
+      },
+      "snippet": {
+        "publishedAt": "2025-02-17T06:37:40Z",
+        "channelId": "UC53a3A3t4imWkr8nPYlo9gg",
+        "title": "Team Ghiền Ốc Không Thể Bỏ Qua Quán Ốc Vỉa Hè Gò Vấp - Ngon, Rẻ, Đông Khách!",
+        "description": "ỐC VỈA HÈ - THIÊN ĐƯỜNG ỐC BÌNH DÂN NGON RẺ Ở GÒ VẤP! Nếu bạn là tín đồ của những món ốc bình dân nhưng ngon ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/QaG1QA1OQ2E/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/QaG1QA1OQ2E/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/QaG1QA1OQ2E/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/QaG1QA1OQ2E/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/QaG1QA1OQ2E/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Thanh Bình Hoàng",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-02-17T06:37:40Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "aXMLZ2jOjCKN4CTvxzY2p2jlC8M",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "yrRtBoq0FfE"
+      },
+      "snippet": {
+        "publishedAt": "2025-06-19T00:12:37Z",
+        "channelId": "UC51B5GgK282nIa3UmlgXVgA",
+        "title": "Bún riêu cua nổi tiếng Sài Gòn ai cũng biết đến thơm ngon rẻ #shorts",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/yrRtBoq0FfE/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/yrRtBoq0FfE/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/yrRtBoq0FfE/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/yrRtBoq0FfE/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/yrRtBoq0FfE/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Lộc Vo BTr",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-06-19T00:12:37Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "GhFvuxCq9B66F1He4nt-V1ZXKr4",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "tQAcITIXhVU"
+      },
+      "snippet": {
+        "publishedAt": "2025-04-07T11:37:07Z",
+        "channelId": "UC_WjRqo22gjDofE2t5f_egQ",
+        "title": "ĂN VẶT SÀI GÒN 5K 10K BAO LA MÓN",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/tQAcITIXhVU/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/tQAcITIXhVU/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/tQAcITIXhVU/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/tQAcITIXhVU/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/tQAcITIXhVU/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Nguyễn Diễm Vlog",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-04-07T11:37:07Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "0UI6NxCTvxrTN1OuuAOGHQpL-yE",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "CoBN7jcR5TU"
+      },
+      "snippet": {
+        "publishedAt": "2025-04-29T12:00:21Z",
+        "channelId": "UC6FSDmeMr5hZRVHMGwEEsmw",
+        "title": "Quán cơm bình dân tại Q1#shorts",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/CoBN7jcR5TU/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/CoBN7jcR5TU/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/CoBN7jcR5TU/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/CoBN7jcR5TU/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/CoBN7jcR5TU/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Như Vũ PY-TV",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-04-29T12:00:21Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "OHGvHAlftpsaTLJDHiLRwQLfVxs",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "pnn99YlvqWs"
+      },
+      "snippet": {
+        "publishedAt": "2025-04-17T12:46:09Z",
+        "channelId": "UC7bj5lkGqbpOwfoKpLAImuw",
+        "title": "Gà rán Hàn Quốc ngon nhất mình từng ăn ở Sài Gòn, còn rẻ nữa chứ 😙🤌 #shorts #saigon #dianthoi",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/pnn99YlvqWs/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/pnn99YlvqWs/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/pnn99YlvqWs/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/pnn99YlvqWs/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/pnn99YlvqWs/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Đi Ăn Thôi Official",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-04-17T12:46:09Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "w4I6_M9GFf6Jarr8ZHFZXloY8Qw",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "0UkD_UeaTv0"
+      },
+      "snippet": {
+        "publishedAt": "2025-05-28T00:11:53Z",
+        "channelId": "UCGZ_Z_GcPTDX-9VKHcfxKvA",
+        "title": "Quán Hủ Tiếu Vỉa Hè, Số Lượng Thịt Bán Ra Mỗi Ngày Thật Kinh Khủng #amthuc #food #short",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/0UkD_UeaTv0/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/0UkD_UeaTv0/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/0UkD_UeaTv0/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/0UkD_UeaTv0/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/0UkD_UeaTv0/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Tý Vlog 67 AG",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-05-28T00:11:53Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "sJF4FatVvYyKYSCbF-k_e2baEm8",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "HeN3jn6JnQ0"
+      },
+      "snippet": {
+        "publishedAt": "2025-06-19T11:58:22Z",
+        "channelId": "UC51B5GgK282nIa3UmlgXVgA",
+        "title": "Bún riêu cua nổi tiếng quận 6 ngon nhất Sài Gòn #shorts",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/HeN3jn6JnQ0/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/HeN3jn6JnQ0/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/HeN3jn6JnQ0/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/HeN3jn6JnQ0/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/HeN3jn6JnQ0/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Lộc Vo BTr",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-06-19T11:58:22Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "B1HzQSIxjeaa7wFTxgmdeUl5tKs",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "ewOSbPf00zQ"
+      },
+      "snippet": {
+        "publishedAt": "2025-06-16T11:30:37Z",
+        "channelId": "UCZbulG3uC-DIZogvCrqRasA",
+        "title": "Quán gỏi cuốn bán hơn 10 năm siu ngon. #shorts #streetfood #food #foodie #foodreview #review #saigon",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/ewOSbPf00zQ/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/ewOSbPf00zQ/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/ewOSbPf00zQ/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/ewOSbPf00zQ/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/ewOSbPf00zQ/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Sài Gòn Ăn Gì",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-06-16T11:30:37Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "K68EnAHE22uz2Lg_ta6kJWb-VLg",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "FQL6cA_ZaEo"
+      },
+      "snippet": {
+        "publishedAt": "2025-04-25T05:53:45Z",
+        "channelId": "UCpEjPx5RAMEZinCGdb_k6BA",
+        "title": "ĐI ĐÂY ĐI ĐÓ | Quán phở mở khuya cho cú đêm Sài Gòn #didausaigon #didaydido",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/FQL6cA_ZaEo/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/FQL6cA_ZaEo/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/FQL6cA_ZaEo/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/FQL6cA_ZaEo/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/FQL6cA_ZaEo/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Đi Đây Đi Đó",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-04-25T05:53:45Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "jj8BlG57H38g7pVEyQI8L5RrASI",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "yfVX1wE0nYI"
+      },
+      "snippet": {
+        "publishedAt": "2025-04-26T03:49:11Z",
+        "channelId": "UCK1hszVbZvNf5DAVxNkrdXQ",
+        "title": "MUKBANG Bánh Mì Sài Gòn – Vỏ Giòn Nhân Ngon Bá Cháy!",
+        "description": "MUKBANG BÁNH MÌ SÀI GÒN – VỎ GIÒN RỤM, NHÂN THƠM LỪNG KHÓ CƯỠNG! Chào mọi ngườiee! Hôm nay mình sẽ ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/yfVX1wE0nYI/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/yfVX1wE0nYI/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/yfVX1wE0nYI/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/yfVX1wE0nYI/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/yfVX1wE0nYI/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Quynh Truong",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-04-26T03:49:11Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "PjosEzCaMyy2K0xoGasrpoyAU_4",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "0MwiA0Q2XQo"
+      },
+      "snippet": {
+        "publishedAt": "2025-06-05T07:26:42Z",
+        "channelId": "UCcmQw_3sz5oXxDPy3xcampA",
+        "title": "Bún riêu nổi tiếng Quận 10 đông nghẹt khách #tieusanhdaily #foodreview #amthuc #anngon #foodie #fyp",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/0MwiA0Q2XQo/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/0MwiA0Q2XQo/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/0MwiA0Q2XQo/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/0MwiA0Q2XQo/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/0MwiA0Q2XQo/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Tiểu Sanh Phàm Ăn",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-06-05T07:26:42Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "JYAKj9T2kLGWkK51I3Mc16vgczM",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "pVSQ4vhikkU"
+      },
+      "snippet": {
+        "publishedAt": "2025-06-14T10:01:12Z",
+        "channelId": "UCix7KLFto0teL4A3jeauf4g",
+        "title": "Hột vịt lộn mắc nhất Sài Gòn. #shorts #streetfood #food #foodie #foodreview #review #saigon #amthuc",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/pVSQ4vhikkU/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/pVSQ4vhikkU/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/pVSQ4vhikkU/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/pVSQ4vhikkU/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/pVSQ4vhikkU/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Ẩm Thực Sài Gòn",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-06-14T10:01:12Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "B1vXESMRGoaLNGSoHEEsgcnk1uw",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "s3YMRpzMgoM"
+      },
+      "snippet": {
+        "publishedAt": "2025-05-21T12:27:17Z",
+        "channelId": "UC5wIXexTJS-sZp0ALjtkPkQ",
+        "title": "Hương vị bia hơi Hà Nội đúng là làm mình không thể quên được 🍻",
+        "description": "Tham gia làm hội viên của kênh này giúp ủng hộ mình phần nào chứ không có đặc quyền gì mấy haha: ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/s3YMRpzMgoM/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/s3YMRpzMgoM/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/s3YMRpzMgoM/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/s3YMRpzMgoM/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/s3YMRpzMgoM/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Nguyên Hí Mắt To",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-05-21T12:27:17Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "zS1MRfpJxZjyYNLWco4cweJIEXQ",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "qi19d28YrNs"
+      },
+      "snippet": {
+        "publishedAt": "2025-06-15T02:00:58Z",
+        "channelId": "UCHAitW8u-FvrojIzQMhHu1A",
+        "title": "CAO MINH TIẾN | Quẩy tung food tour ẩm thực vỉa hè, &#39;chén&#39; đã đời chân gà cánh gà nướng Sài Gòn",
+        "description": "CAO MINH TIẾN | Quẩy tung food tour ẩm thực vỉa hè, chén đã đời chân gà cánh gà Sài Gòn Cao Minh Tiến lại \"lên sóng\" với một ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/qi19d28YrNs/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/qi19d28YrNs/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/qi19d28YrNs/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/qi19d28YrNs/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/qi19d28YrNs/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Cao Minh Tiến Official",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-06-15T02:00:58Z"
+      }
+    }
+  ]
+}

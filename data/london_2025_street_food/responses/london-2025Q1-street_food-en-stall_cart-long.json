@@ -1,0 +1,1129 @@
+{
+  "resource": "search",
+  "params": {
+    "part": "snippet",
+    "type": "video",
+    "order": "relevance",
+    "regionCode": "GB",
+    "safeSearch": "moderate",
+    "maxResults": 25,
+    "q": "London food stall",
+    "relevanceLanguage": "en",
+    "videoDuration": "long",
+    "publishedAfter": "2025-01-01T00:00:00Z",
+    "publishedBefore": "2025-03-31T23:59:59Z"
+  },
+  "retrieved_utc": "2026-12-06T05:29:35.186589+00:00",
+  "items": [
+    {
+      "kind": "youtube#searchResult",
+      "etag": "3VNICpS8a6xdNe9LY2pEFvqGyPs",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "A9kqpLt5-tI"
+      },
+      "snippet": {
+        "publishedAt": "2025-01-06T08:00:08Z",
+        "channelId": "UCRRZ8-EpgTApAd_A23XgFRA",
+        "title": "🇬🇧 LONDON&#39;S BEST STREET FOOD IN CAMDEN MARKET, LONDON&#39;S ULTIMATE STREET FOOD EXPERIENCE, VERY BUSY",
+        "description": "LONDON'S BEST STREET FOOD, CAMDEN MARKET, LONDON WALK, STREET FOOD, CROWDED, 4K HDR, Camden Market ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/A9kqpLt5-tI/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/A9kqpLt5-tI/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/A9kqpLt5-tI/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/A9kqpLt5-tI/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/A9kqpLt5-tI/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "LONDON WALK",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-01-06T08:00:08Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "zoj6cBE0gz2d3jggSfbw7oX2ISg",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "ztj2h0Fcs6k"
+      },
+      "snippet": {
+        "publishedAt": "2025-01-10T17:45:46Z",
+        "channelId": "UC40tCi6qlNr-WS37JQSrSUQ",
+        "title": "Unbelievable Street Food in London’s Borough Market 🇬🇧",
+        "description": "Unbelievable Street Food in London's Borough Market! In this video we will be visiting London's most famous market, Borough ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/ztj2h0Fcs6k/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/ztj2h0Fcs6k/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/ztj2h0Fcs6k/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/ztj2h0Fcs6k/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/ztj2h0Fcs6k/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Travelwithchris",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-01-10T17:45:46Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "1leKvdsm3ZdESYAgikIiq5r_CK8",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "OCDxI1dRTzk"
+      },
+      "snippet": {
+        "publishedAt": "2025-01-25T08:00:18Z",
+        "channelId": "UCRRZ8-EpgTApAd_A23XgFRA",
+        "title": "🇬🇧 BEST LONDON STREET FOOD, BOROUGH MARKET: PAELLA, SALT BEEF SANDWICH, SLOW ROAST PORK AND MORE, 4K",
+        "description": "BEST LONDON STREET FOOD, BOROUGH MARKET, LONDON WALK, PAELLA, SALT BEEF SANDWICH, SLOW ROAST PORK ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/OCDxI1dRTzk/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/OCDxI1dRTzk/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/OCDxI1dRTzk/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/OCDxI1dRTzk/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/OCDxI1dRTzk/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "LONDON WALK",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-01-25T08:00:18Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "ztYxzRMsDCnIIjTRgbG38MeE950",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "bPQh0DoMUiQ"
+      },
+      "snippet": {
+        "publishedAt": "2025-03-24T17:30:07Z",
+        "channelId": "UC-MTBuDGBnBcOIUCTNfV_zA",
+        "title": "Camden Market London | The Most Delicious Street Food Stalls in Camden Market - London!",
+        "description": "Have you been to Camden Market in London? In this video with @exploreplenty you're going to discover the best and most ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/bPQh0DoMUiQ/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/bPQh0DoMUiQ/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/bPQh0DoMUiQ/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/bPQh0DoMUiQ/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/bPQh0DoMUiQ/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Explore Plenty",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-03-24T17:30:07Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "Yr-Ea6YgK8qEAkbqcUQgFn_L7NY",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "mdJPO6rdrTo"
+      },
+      "snippet": {
+        "publishedAt": "2025-02-09T13:30:24Z",
+        "channelId": "UCDFwzav9y6jSFwZDr5EPHuA",
+        "title": "I Tried London&#39;s Most Expensive Supermarket",
+        "description": "Can't decide where to eat? I've got you - https://harrisonwebb.co.uk/products/london-food-map 🛍️ Merch: ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/mdJPO6rdrTo/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/mdJPO6rdrTo/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/mdJPO6rdrTo/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/mdJPO6rdrTo/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/mdJPO6rdrTo/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Harrison Webb",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-02-09T13:30:24Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "AzeZ7rsAWIFSU7_8HDkUz-UcABs",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "nMohwd0ymto"
+      },
+      "snippet": {
+        "publishedAt": "2025-01-19T08:00:43Z",
+        "channelId": "UCRRZ8-EpgTApAd_A23XgFRA",
+        "title": "🇬🇧 BEST LONDON STREET FOOD, MUST-TRY STREET FOOD AT GREENWICH MARKET, LONDON WALK, 4K HDR",
+        "description": "London Walking Tour. BEST LONDON STREET FOOD Join me on an unforgettable walk through Greenwich Market, one of ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/nMohwd0ymto/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/nMohwd0ymto/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/nMohwd0ymto/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/nMohwd0ymto/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/nMohwd0ymto/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "LONDON WALK",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-01-19T08:00:43Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "v6qrG0-Fj7bi3xFUh7FUvSBGbuw",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "WStfkBTNr4U"
+      },
+      "snippet": {
+        "publishedAt": "2025-03-27T10:23:39Z",
+        "channelId": "UCjLQpS9mu5Kn9V9fI7GYxUA",
+        "title": "POV: Another Day in My Food Truck Cooking, Hustling &amp; Serving BURGERS AND FRIES 🍔🍟FOOD TRUCK COOKING",
+        "description": "burger #food #burgerfoodtruck #burgers #cheeseburger #dailyvlogs #grilled #grilling #kitchen #restaurant #foodtruck.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/WStfkBTNr4U/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/WStfkBTNr4U/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/WStfkBTNr4U/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/WStfkBTNr4U/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/WStfkBTNr4U/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Safal Burger POV",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-03-27T10:23:39Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "el46luRHd98RvFDfzEIaf6UA1do",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "tMH31NQLET4"
+      },
+      "snippet": {
+        "publishedAt": "2025-01-30T20:05:40Z",
+        "channelId": "UC9-3c4LzdzT_HvW3Xuti9wg",
+        "title": "I Tested 24 Restaurants In 24 Hours...",
+        "description": "Here's my link for 50% off 12 months Yazio PRO! - https://yazio.me/calfreezy : Subscribe & click that notification bell so you don't ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/tMH31NQLET4/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/tMH31NQLET4/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/tMH31NQLET4/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/tMH31NQLET4/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/tMH31NQLET4/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Calfreezy",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-01-30T20:05:40Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "bbp5kxads5aXzZfClWMz6I4tP5o",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "ReuOPo_s10I"
+      },
+      "snippet": {
+        "publishedAt": "2025-01-17T14:00:25Z",
+        "channelId": "UC40tCi6qlNr-WS37JQSrSUQ",
+        "title": "The Best Food in London is NOT English 🇬🇧",
+        "description": "The Whole World Lives in London! In this video we will try food from many different parts of the world! Here in London you can find ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/ReuOPo_s10I/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/ReuOPo_s10I/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/ReuOPo_s10I/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/ReuOPo_s10I/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/ReuOPo_s10I/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Travelwithchris",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-01-17T14:00:25Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "VPbF-9aFSTaI8TdI0yxemFZ_0Pw",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "gdIf2n2YdRU"
+      },
+      "snippet": {
+        "publishedAt": "2025-03-16T18:08:51Z",
+        "channelId": "UCd03Ksc7VNypelv_TM3SjSg",
+        "title": "Taking KALANI to try our Food Court!",
+        "description": "Danny and the cameraman are at the Rate My Takeaway Kitchen in Huddersfield today where they meet @KalaniandSav from ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/gdIf2n2YdRU/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/gdIf2n2YdRU/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/gdIf2n2YdRU/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/gdIf2n2YdRU/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/gdIf2n2YdRU/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Rate My Takeaway",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-03-16T18:08:51Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "ViR3ZJpN5qPgwUvCi-mmLpJIYhE",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "9auu9FfOOV4"
+      },
+      "snippet": {
+        "publishedAt": "2025-03-16T17:00:09Z",
+        "channelId": "UC5h2ZMon85yeDNeOezTIlXA",
+        "title": "i visited the most expensive grocery store in london",
+        "description": "lucy moon's channel - https://youtube.com/@UCEJjmNf24-N1U9HXmr-2nYw ☀️ my things ╰ my filming equipment ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/9auu9FfOOV4/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/9auu9FfOOV4/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/9auu9FfOOV4/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/9auu9FfOOV4/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/9auu9FfOOV4/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "ClickForTaz",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-03-16T17:00:09Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "Ovqo09bmaUvQDawPslwbwBPi4Fw",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "3D8fGeDnb4M"
+      },
+      "snippet": {
+        "publishedAt": "2025-03-24T17:00:05Z",
+        "channelId": "UChFahjDeMBV67DSXiF5pwBA",
+        "title": "Forget Food Trucks (This is So Much Better)",
+        "description": "Download the CFO's Guide to AI and Machine Learning for FREE at https://NetSuite.com/UpFlip After nearly two decades selling ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/3D8fGeDnb4M/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/3D8fGeDnb4M/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/3D8fGeDnb4M/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/3D8fGeDnb4M/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/3D8fGeDnb4M/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "UpFlip",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-03-24T17:00:05Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "eeM_ys0LUVypyUdijdIEUSdy_S0",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "lZrQEjscBSs"
+      },
+      "snippet": {
+        "publishedAt": "2025-01-11T16:00:43Z",
+        "channelId": "UC0kuRZ_YXP_dW0LtrDxzBxg",
+        "title": "Turkish Street Food Secrets: From Vendors to Your Plate",
+        "description": "Welcome to a delicious street food tour. In this video we will watch how to cook döner, kebab and other foods that are among the ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/lZrQEjscBSs/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/lZrQEjscBSs/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/lZrQEjscBSs/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/lZrQEjscBSs/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/lZrQEjscBSs/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "qhd": {
+            "url": "https://i.ytimg.com/vi/lZrQEjscBSs/qhddefault.jpg",
+            "width": 2560,
+            "height": 1440
+          }
+        },
+        "channelTitle": "Brothers Kitchen",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-01-11T16:00:43Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "DmlxyYu8J9vcrkAryrBMSYIDcDg",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "-2HZDyvMv5o"
+      },
+      "snippet": {
+        "publishedAt": "2025-01-07T12:30:00Z",
+        "channelId": "UCLYbP4QpYiwcnIqm_cgAtJg",
+        "title": "FOOD VLOG UNTO a LONDRA",
+        "description": "INSTAGRAM: https://www.instagram.com/giuliacrossbow/ Ragazzuoli belli, buongiorno!! Eccoci tornati in quello che sarebbe ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/-2HZDyvMv5o/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/-2HZDyvMv5o/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/-2HZDyvMv5o/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/-2HZDyvMv5o/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/-2HZDyvMv5o/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Giuliacrossbow",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-01-07T12:30:00Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "wMtA8ENN9F__XWmTD1Annc_K8kQ",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "CMxb-jgYnD4"
+      },
+      "snippet": {
+        "publishedAt": "2025-02-20T12:10:04Z",
+        "channelId": "UCg7z8EubtHbsI3RM8aYfPEA",
+        "title": "WORLD&#39;S POPULAR STREET FOOD VIDEOS COMPILATION - Special Foods Collection from Best of Best Foods",
+        "description": "WORLD'S POPULAR STREET FOOD VIDEOS COMPILATION - Special Foods Collection from Best of Best Foods ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/CMxb-jgYnD4/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/CMxb-jgYnD4/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/CMxb-jgYnD4/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/CMxb-jgYnD4/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/CMxb-jgYnD4/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Street Food AF",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-02-20T12:10:04Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "xJvcFEs6lUY1Rr29TZHswrUylbI",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "H_TK4ObpQnA"
+      },
+      "snippet": {
+        "publishedAt": "2025-03-18T11:00:18Z",
+        "channelId": "UCyEd6QBSgat5kkC6svyjudA",
+        "title": "$1 Egyptian STREET FOOD!! Cairo is Food Paradise!! 🇪🇬",
+        "description": "Egypt Street Food Tour in Cairo: https://youtu.be/pIwCc7RuaQU SUBSCRIBE for more: https://www.youtube.com/@MarkWiens ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/H_TK4ObpQnA/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/H_TK4ObpQnA/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/H_TK4ObpQnA/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/H_TK4ObpQnA/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/H_TK4ObpQnA/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Mark Wiens",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-03-18T11:00:18Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "7S5Na5zzPXDT8C3zlFlD3DdmNDM",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "4XJy0POCzYc"
+      },
+      "snippet": {
+        "publishedAt": "2025-01-01T12:30:07Z",
+        "channelId": "UC2LxkEsKAr_Qrm_IKESnOnQ",
+        "title": "UK Uttarakhand Food Festival in Mussoorie 2024 I चाँदी की थाली और चाँदी की चम्मच में पहाड़ी भोजन",
+        "description": "The Uttrakhand Food Festival at Mussoorie Winterline Carnival 2024, offered a vibrant celebration of Uttarakhand's culinary ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/4XJy0POCzYc/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/4XJy0POCzYc/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/4XJy0POCzYc/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/4XJy0POCzYc/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/4XJy0POCzYc/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Delhi Food Walks",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-01-01T12:30:07Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "FxEYNdEyErh0QaDt8mVA53Lt4KI",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "xjNKDiA5vBI"
+      },
+      "snippet": {
+        "publishedAt": "2025-02-28T07:57:59Z",
+        "channelId": "UCoxPghkIDTPxtgZV4Zx8tMw",
+        "title": "Indian Street Food in New York, USA 🇺🇸",
+        "description": "Klook - 10% discount anywhere around the globe! Use code: DOCTORYATRI ,Click this link to save code now!",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/xjNKDiA5vBI/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/xjNKDiA5vBI/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/xjNKDiA5vBI/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/xjNKDiA5vBI/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/xjNKDiA5vBI/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "yatri doctor",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-02-28T07:57:59Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "6kG5b0HiY1SLamghneAr8_z3vlY",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "YJKuvQAJ8QA"
+      },
+      "snippet": {
+        "publishedAt": "2025-02-19T22:00:23Z",
+        "channelId": "UCqsI0UV1gWt9ZuZeWR6zMvQ",
+        "title": "London Nightlife Guide: TOP 30 Bars &amp; Clubs (Soho, Shoreditch &amp; Camden)",
+        "description": "Discover the best London nightlife in this complete guide to 30 of the best bars, nightclubs, rooftop bars, speakeasies, pubs and ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/YJKuvQAJ8QA/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/YJKuvQAJ8QA/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/YJKuvQAJ8QA/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/YJKuvQAJ8QA/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/YJKuvQAJ8QA/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "fhd": {
+            "url": "https://i.ytimg.com/vi/YJKuvQAJ8QA/fhddefault.jpg",
+            "width": 1920,
+            "height": 1080
+          }
+        },
+        "channelTitle": "Reformatt Travel Show",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-02-19T22:00:23Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "hdv9auSgHk9odsXSjZ5RaIuaiRI",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "VAIK6-gDPtA"
+      },
+      "snippet": {
+        "publishedAt": "2025-02-28T11:16:21Z",
+        "channelId": "UC6iVHOmENK6Jv-pujyaNGHg",
+        "title": "ROME&#39;S BEST STREET FOOD MARKETS IN 24 HOURS 2025!",
+        "description": "Please Subscribe: https://www.youtube.com/channel/UC6iVHOmENK6Jv-pujyaNGHg ✨ Support My Channel – Book & Buy ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/VAIK6-gDPtA/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/VAIK6-gDPtA/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/VAIK6-gDPtA/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/VAIK6-gDPtA/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/VAIK6-gDPtA/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Food Tour",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-02-28T11:16:21Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "TPTH0ftpJPiSOWy2H_6zlawV_nM",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "44hh9dhkpjU"
+      },
+      "snippet": {
+        "publishedAt": "2025-02-12T22:46:00Z",
+        "channelId": "UCamdvUq4-BoneYsHZt0Agrw",
+        "title": "I Only Ate Street Food for 24 Hours in Seoul, South Korea!",
+        "description": "Take your personal data back with Incogni! Use code KARISSA at the link below and get 60% off an annual plan: ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/44hh9dhkpjU/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/44hh9dhkpjU/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/44hh9dhkpjU/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/44hh9dhkpjU/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/44hh9dhkpjU/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "KarissaEats",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-02-12T22:46:00Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "HOV48eJ0Pfqnd0xKnWx8Ycr9dXE",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "90N9n8u0Ko4"
+      },
+      "snippet": {
+        "publishedAt": "2025-02-14T00:00:06Z",
+        "channelId": "UCCTzG8l8ps6l-6IDnN3KKRA",
+        "title": "&quot;Bricklane Vibes: A Sunday Walk Exploring Food Stalls, Vintage Finds, and Urban Art in 4K Glory!",
+        "description": "VirtualWalk Sunday #bricklane Market - From Up Market to Up #marketing Like and Subscribe \"Bricklane Vibes: Exploring Food ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/90N9n8u0Ko4/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/90N9n8u0Ko4/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/90N9n8u0Ko4/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/90N9n8u0Ko4/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/90N9n8u0Ko4/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Steve Stories",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-02-14T00:00:06Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "wwQTplCcjy2qveVfkVxLha6VkdY",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "RNCVYfJl4rw"
+      },
+      "snippet": {
+        "publishedAt": "2025-03-26T20:22:24Z",
+        "channelId": "UCXOKEdfOFxsHO_-Su3K8SHg",
+        "title": "24 Hours Eating at the BEST FOOD TRUCKS in Seattle",
+        "description": "Join me as I spend 24 hours eating around the best food trucks in Seattle from savory birria tacos, to burritos that's almost the size ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/RNCVYfJl4rw/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/RNCVYfJl4rw/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/RNCVYfJl4rw/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/RNCVYfJl4rw/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/RNCVYfJl4rw/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Strictly Dumpling",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-03-26T20:22:24Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "CnlJuB19jZ8tBRERoc3kp8G2zbs",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "_GxP_qr75pw"
+      },
+      "snippet": {
+        "publishedAt": "2025-02-22T11:00:45Z",
+        "channelId": "UCyEd6QBSgat5kkC6svyjudA",
+        "title": "Best CHINESE Street Food!! 27 Meals - Ultimate China Food Tour!! 🇨🇳 [Full Documentary]",
+        "description": "Chinese Street Food Tour in Xi'an: https://youtu.be/R4x9QJBfhXg SUBSCRIBE for more: ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/_GxP_qr75pw/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/_GxP_qr75pw/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/_GxP_qr75pw/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/_GxP_qr75pw/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/_GxP_qr75pw/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Mark Wiens",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-02-22T11:00:45Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "kfACTUzINoVsws7_IfllXpVrI5c",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "eljduo1uqHY"
+      },
+      "snippet": {
+        "publishedAt": "2025-01-10T12:00:53Z",
+        "channelId": "UCoPfGo4MaptZWK_sQFvIc_Q",
+        "title": "Cafe Vlog Mini Coffee Shop Truck Bar Dream Vintage Mobile Barista Kopi Small Business Relax Mood 4K",
+        "description": "Thailand , Phuket Inspiration for everyone Minimal Take-away Coffee Concepts Inspire You Dream come to a coffee shop How ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/eljduo1uqHY/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/eljduo1uqHY/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/eljduo1uqHY/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/eljduo1uqHY/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/eljduo1uqHY/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Tasty Inside",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-01-10T12:00:53Z"
+      }
+    }
+  ]
+}

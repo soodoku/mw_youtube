@@ -1,0 +1,1119 @@
+{
+  "resource": "search",
+  "params": {
+    "part": "snippet",
+    "type": "video",
+    "order": "relevance",
+    "regionCode": "BD",
+    "safeSearch": "moderate",
+    "maxResults": 25,
+    "q": "Dhaka street food",
+    "relevanceLanguage": "en",
+    "videoDuration": "short",
+    "publishedAfter": "2025-01-01T00:00:00Z",
+    "publishedBefore": "2025-03-31T23:59:59Z"
+  },
+  "retrieved_utc": "2026-12-06T05:30:39.506445+00:00",
+  "items": [
+    {
+      "kind": "youtube#searchResult",
+      "etag": "Vp0bSiiglsAb9Z7V0afsn9AU8Og",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "Qv6QnN3DaeQ"
+      },
+      "snippet": {
+        "publishedAt": "2025-02-24T12:38:03Z",
+        "channelId": "UCnpTAOPN5jPvAmVxwCwgGlQ",
+        "title": "মাত্র ৩ ঘণ্টায় শেষ হয়ে যায় এমদাদের ফুটপাতের বিলাসী খাবার! Street Food Of Dhaka | Sonali News",
+        "description": "মাত্র ৩ ঘণ্টায় শেষ হয়ে যায় এমদাদের ফুটপাতের বিলাসী খাবার! Street Food ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/Qv6QnN3DaeQ/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/Qv6QnN3DaeQ/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/Qv6QnN3DaeQ/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/Qv6QnN3DaeQ/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/Qv6QnN3DaeQ/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Sonali News",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-02-24T12:38:03Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "DrnUlLzLsZE0_xBt0oL-a2Ojrkc",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "qImifrNG7Qc"
+      },
+      "snippet": {
+        "publishedAt": "2025-02-18T05:30:30Z",
+        "channelId": "UCK19wHeGEBVAEcR4aX-7BxA",
+        "title": "Large Size Fish Sweets Selling. #bdfood #viralfood #streetfood #fishsweets #viral",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/qImifrNG7Qc/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/qImifrNG7Qc/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/qImifrNG7Qc/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/qImifrNG7Qc/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/qImifrNG7Qc/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "SM Food Vlog",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-02-18T05:30:30Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "2CRFBkO14LWkciZ24ye13lgXSYA",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "7vHYtolzcVk"
+      },
+      "snippet": {
+        "publishedAt": "2025-02-16T11:55:58Z",
+        "channelId": "UCia3ELvU4oe708Ri4W93fFw",
+        "title": "Old Dhaka Famous Chana Masala Chaat Wala - Bangladeshi Street Food #shorts",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/7vHYtolzcVk/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/7vHYtolzcVk/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/7vHYtolzcVk/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/7vHYtolzcVk/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/7vHYtolzcVk/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Food Test ",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-02-16T11:55:58Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "n-sdm_WC73jBovA9ICfiFxKpG6A",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "FOf3o450Za8"
+      },
+      "snippet": {
+        "publishedAt": "2025-03-17T04:00:15Z",
+        "channelId": "UCNToIvOU3bZ-SGuksj5iDIw",
+        "title": "Best Street Food in Bangladesh! #foodie #viral #shorts #streetfood",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/FOf3o450Za8/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/FOf3o450Za8/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/FOf3o450Za8/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/FOf3o450Za8/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/FOf3o450Za8/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "StreetFood Shorts ",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-03-17T04:00:15Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "da-WcxyaykLGJiFgRQX77Z4rMd4",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "p9fZCCx5z5M"
+      },
+      "snippet": {
+        "publishedAt": "2025-01-24T15:44:24Z",
+        "channelId": "UCjGGJqmIwvuo7GoLd2XgVdg",
+        "title": "Authentic Pakistani Halim at Lalbagh Kella Mor | Puran Dhaka Street Food #streetfood #purandhaka",
+        "description": "Pakistani Halim Lalbag Kella Mor - Puran Dhaka Street Food #streetfood #purandhakastreetfood #food Description Indulge in the ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/p9fZCCx5z5M/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/p9fZCCx5z5M/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/p9fZCCx5z5M/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/p9fZCCx5z5M/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/p9fZCCx5z5M/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Rayan46official ",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-01-24T15:44:24Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "dIuQBwG-tA4pQZs-F133Upeiv4A",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "aQjMkRwSpgM"
+      },
+      "snippet": {
+        "publishedAt": "2025-03-08T09:15:37Z",
+        "channelId": "UCia3ELvU4oe708Ri4W93fFw",
+        "title": "Groom Food Full Chicken Biryani at Old Dhaka 300Tk only #shorta",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/aQjMkRwSpgM/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/aQjMkRwSpgM/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/aQjMkRwSpgM/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/aQjMkRwSpgM/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/aQjMkRwSpgM/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Food Test ",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-03-08T09:15:37Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "ZRutkF2KukxS9TQIxORg0vzC9ss",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "JnKUQhJxBEs"
+      },
+      "snippet": {
+        "publishedAt": "2025-01-28T07:39:19Z",
+        "channelId": "UCNToIvOU3bZ-SGuksj5iDIw",
+        "title": "King of Cheapest CHICKEN FRIED RICE!! - Healthy Street Foodb #shorts #streetfood",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/JnKUQhJxBEs/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/JnKUQhJxBEs/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/JnKUQhJxBEs/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/JnKUQhJxBEs/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/JnKUQhJxBEs/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "StreetFood Shorts ",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-01-28T07:39:19Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "MGULnDEkm21xqy6b7Zd9deQIBDA",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "VGTLGm_Ohuk"
+      },
+      "snippet": {
+        "publishedAt": "2025-02-16T03:00:31Z",
+        "channelId": "UCaTCLjbZPF15fKurj8NTFSQ",
+        "title": "Spicy Boiled Egg Craze in Bangladesh! #streetfood #shorts",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/VGTLGm_Ohuk/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/VGTLGm_Ohuk/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/VGTLGm_Ohuk/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/VGTLGm_Ohuk/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/VGTLGm_Ohuk/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Street Food Finder",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-02-16T03:00:31Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "xEpfue-OnEaUAuTeCnlNfDL041M",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "KrbOmaq2-4Q"
+      },
+      "snippet": {
+        "publishedAt": "2025-02-27T12:08:42Z",
+        "channelId": "UC3fbEvMeCulWa6Kfdmwik4Q",
+        "title": "Delicious Egg Chana Chaat – Bangladesh’s Favorite Street Food ❤️ #streetfood #shorts",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/KrbOmaq2-4Q/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/KrbOmaq2-4Q/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/KrbOmaq2-4Q/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/KrbOmaq2-4Q/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/KrbOmaq2-4Q/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Roshna's Kitchen",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-02-27T12:08:42Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "6x4Ou4NVr4qj69DV9zkS5osHyr0",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "wvSnfJWxA7M"
+      },
+      "snippet": {
+        "publishedAt": "2025-03-07T23:14:10Z",
+        "channelId": "UCRGJN1NQt2OD6hLL54srbGw",
+        "title": "Special Iftar item of Puran Dhaka iftar bazar #food #iftarbazar #streetfood #iftarspecial #iftari",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/wvSnfJWxA7M/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/wvSnfJWxA7M/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/wvSnfJWxA7M/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/wvSnfJWxA7M/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/wvSnfJWxA7M/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Fooddi Bhai ",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-03-07T23:14:10Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "ggR8KNmPFYYPjno3vnGygaBVJ94",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "uzJsMZIerzA"
+      },
+      "snippet": {
+        "publishedAt": "2025-01-16T10:57:43Z",
+        "channelId": "UCFRxWDF-ZHgs0X6PckJVC9A",
+        "title": "প্রতিদিন বিক্রি হয় ৪০ কেজি ফুচকা ও ১৬০ কেজি দই | Viral Fuchka | Bangladeshi Street Food | Ittefaq",
+        "description": "Don't forget to Subscribe, Follow, Share, Comment, like, and stay with us. Online News Portal: https://www.ittefaq.com.bd/ ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/uzJsMZIerzA/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/uzJsMZIerzA/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/uzJsMZIerzA/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/uzJsMZIerzA/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/uzJsMZIerzA/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Daily Ittefaq",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-01-16T10:57:43Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "1ozZ6D54EX7Ng_28iezfVvAfZ_A",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "ZZ1aKY8MjzY"
+      },
+      "snippet": {
+        "publishedAt": "2025-01-03T06:28:15Z",
+        "channelId": "UCH9qAtqfTfmf4UljSyt4XTg",
+        "title": "Street Food Noodles in Dhaka || #yakub #shortvideo #streetfood",
+        "description": "Street Food Noodles in Dhaka || #yakub #shortvideo #streetfood.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/ZZ1aKY8MjzY/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/ZZ1aKY8MjzY/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/ZZ1aKY8MjzY/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/ZZ1aKY8MjzY/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/ZZ1aKY8MjzY/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Yakub Visit The World",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-01-03T06:28:15Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "YoPMCpDWI_ssua2oolBQPvhLleQ",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "RXRWhDQq7u8"
+      },
+      "snippet": {
+        "publishedAt": "2025-01-05T07:23:58Z",
+        "channelId": "UCR8j3DVYxtlDHNc68BacFIA",
+        "title": "Street Food Bangladesh #dhaka",
+        "description": "Exploring the Vibrant World of Bangladeshi Street Food Bangladesh is a culinary treasure trove, and its street food scene reflects ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/RXRWhDQq7u8/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/RXRWhDQq7u8/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/RXRWhDQq7u8/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/RXRWhDQq7u8/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/RXRWhDQq7u8/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Fatih Koparan English ",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-01-05T07:23:58Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "TYj4p5HFyB7S7D9DG0kG3bAgjbQ",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "4kHaAMCos9A"
+      },
+      "snippet": {
+        "publishedAt": "2025-03-08T09:47:53Z",
+        "channelId": "UCia3ELvU4oe708Ri4W93fFw",
+        "title": "Most Famous Hanif Biryani at Old Dhaka #shorts",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/4kHaAMCos9A/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/4kHaAMCos9A/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/4kHaAMCos9A/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/4kHaAMCos9A/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/4kHaAMCos9A/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Food Test ",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-03-08T09:47:53Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "xxdxnuVxtLDw8El29JX8WDf79Js",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "UAcY5AChwns"
+      },
+      "snippet": {
+        "publishedAt": "2025-02-10T14:13:20Z",
+        "channelId": "UCpwldPGpqD1iH0NOXLBmI3A",
+        "title": "King of Masala Jhal Muri – Bangla Street Food #shorts",
+        "description": "King of Masala Jhal Muri – Bangla Street Food #shorts #MasalaJhalMuri #BanglaStreetFood #BangladeshCuisine ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/UAcY5AChwns/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/UAcY5AChwns/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/UAcY5AChwns/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/UAcY5AChwns/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/UAcY5AChwns/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "The Food Station ",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-02-10T14:13:20Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "_ZOntqvYXuSK7JBPX7OrbtHYy64",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "Qfn7YNbqzAs"
+      },
+      "snippet": {
+        "publishedAt": "2025-01-31T12:00:38Z",
+        "channelId": "UCUvBSlBG_oY2WTracDeTz7A",
+        "title": "The INSANE Street Food Culture of Dhaka 😱",
+        "description": "Join me on a culinary adventure through the streets of Dhaka, Bangladesh, as we explore the INSANE street food culture that will ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/Qfn7YNbqzAs/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/Qfn7YNbqzAs/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/Qfn7YNbqzAs/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/Qfn7YNbqzAs/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/Qfn7YNbqzAs/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Imran's Creation",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-01-31T12:00:38Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "0Vf9Tf0zDrRuZFR7dMQ-URzFM_s",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "8iL-nuKrf-I"
+      },
+      "snippet": {
+        "publishedAt": "2025-03-09T05:04:31Z",
+        "channelId": "UC3fbEvMeCulWa6Kfdmwik4Q",
+        "title": "Old Dhaka Famous Shahi Chana Chaat Masala - Bengali Street Food #shorts #streetfood",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/8iL-nuKrf-I/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/8iL-nuKrf-I/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/8iL-nuKrf-I/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/8iL-nuKrf-I/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/8iL-nuKrf-I/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Roshna's Kitchen",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-03-09T05:04:31Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "PmIChmPqFRn6v2_64DFNjaVqccs",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "vkKQVURJdPE"
+      },
+      "snippet": {
+        "publishedAt": "2025-03-29T04:49:37Z",
+        "channelId": "UCB_oiz-VzqqJ9iMWGjMp4rQ",
+        "title": "Ramadan special Iftar Bazaar at old Dhaka 😋 #cooking #streetfood #food",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/vkKQVURJdPE/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/vkKQVURJdPE/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/vkKQVURJdPE/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/vkKQVURJdPE/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/vkKQVURJdPE/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Tasty Food Show",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-03-29T04:49:37Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "bfahhbvu0SpC1FuwhUc9CzcfNiw",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "vWAj014sN8o"
+      },
+      "snippet": {
+        "publishedAt": "2025-03-06T06:00:39Z",
+        "channelId": "UCrNeFbuZ88lyBYB4V-xsXxA",
+        "title": "মেলার বাজার, street food , road side food , street food maker  , bd food , bangladesh food",
+        "description": "আমাদের চারপাশের বিভিন্ন প্রকারের সুস্বাদু ,মুখরোচক ও জনপ্রিয় ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/vWAj014sN8o/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/vWAj014sN8o/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/vWAj014sN8o/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/vWAj014sN8o/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/vWAj014sN8o/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "RAJIB CORNER",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-03-06T06:00:39Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "07ZtzeoCj2UhYdcb0XyxiyB41Ww",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "yzbM8zMoDYE"
+      },
+      "snippet": {
+        "publishedAt": "2025-03-25T16:37:45Z",
+        "channelId": "UClpHYtDe9svDu7nIU06C44A",
+        "title": "puran dhaka street food",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/yzbM8zMoDYE/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/yzbM8zMoDYE/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/yzbM8zMoDYE/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/yzbM8zMoDYE/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/yzbM8zMoDYE/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Sadman shamin",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-03-25T16:37:45Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "I70NDi11XR2xNN7-oxpJVUEZY8w",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "39Cp039CT34"
+      },
+      "snippet": {
+        "publishedAt": "2025-01-05T13:00:03Z",
+        "channelId": "UCF9YTReKx7OGNfsxeCNNjUw",
+        "title": "$1.50 Falooda in India 🇮🇳 #streetfood #streetfoodindia #travel",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/39Cp039CT34/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/39Cp039CT34/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/39Cp039CT34/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/39Cp039CT34/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/39Cp039CT34/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Hugh Abroad Shorts",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-01-05T13:00:03Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "ai2R_z2oIu88RbZ45XSX_8JtYYk",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "eXSgyexr5OQ"
+      },
+      "snippet": {
+        "publishedAt": "2025-01-07T08:25:00Z",
+        "channelId": "UCXScA8j4CSiil4wWAUonUnw",
+        "title": "মতিঝিল এ চায়না টাউন?!",
+        "description": "মতিঝিল এ চায়না টাউন?! #food #foodie #eat #metromanvlogs.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/eXSgyexr5OQ/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/eXSgyexr5OQ/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/eXSgyexr5OQ/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/eXSgyexr5OQ/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/eXSgyexr5OQ/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "MetroMan",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-01-07T08:25:00Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "4XHynLrJTm2QqjY0Xaf6HfnL6EQ",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "OmkiwJJN3pY"
+      },
+      "snippet": {
+        "publishedAt": "2025-01-19T14:25:49Z",
+        "channelId": "UCia3ELvU4oe708Ri4W93fFw",
+        "title": "Most Unique Mushroom Chop Making - Healthy Street Food #shorts",
+        "description": "Most Unique Mushroom Chop Making - Healthy Street Food #shorts #food #streetfood #foodvideo #foodshorts #shortsvideo ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/OmkiwJJN3pY/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/OmkiwJJN3pY/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/OmkiwJJN3pY/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/OmkiwJJN3pY/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/OmkiwJJN3pY/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Food Test ",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-01-19T14:25:49Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "gXK1qmI_1YR-zSxBpC5bR8zUEbk",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "r5sNj-OW1GU"
+      },
+      "snippet": {
+        "publishedAt": "2025-01-05T08:22:18Z",
+        "channelId": "UC0J4-iqK0v_vxgOJebfSOyw",
+        "title": "Dhaka street food (1-30) days preview  #shorts #food #streetfood #dhaka",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/r5sNj-OW1GU/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/r5sNj-OW1GU/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/r5sNj-OW1GU/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/r5sNj-OW1GU/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/r5sNj-OW1GU/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Something Food ",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-01-05T08:22:18Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "6jtR26KtiBkNP3pb_Z6tNfMU5QE",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "qN4Eb2nzvyI"
+      },
+      "snippet": {
+        "publishedAt": "2025-02-03T05:00:44Z",
+        "channelId": "UCPREnbhKQP-hsVfsfKP-mCw",
+        "title": "ঢাকায় ৩০ টাকায় বিরিয়ানি | Cheap biryani in Dhaka | News24 Special",
+        "description": "ঢাকায় ৩০ টাকায় বিরিয়ানি | Cheap biryani in Dhaka | News24 Special #30TakaBiryani #DhakaEats ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/qN4Eb2nzvyI/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/qN4Eb2nzvyI/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/qN4Eb2nzvyI/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/qN4Eb2nzvyI/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/qN4Eb2nzvyI/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "NEWS24",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-02-03T05:00:44Z"
+      }
+    }
+  ]
+}

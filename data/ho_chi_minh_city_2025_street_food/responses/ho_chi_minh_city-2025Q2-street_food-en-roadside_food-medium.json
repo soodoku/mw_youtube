@@ -1,0 +1,796 @@
+{
+  "resource": "search",
+  "params": {
+    "part": "snippet",
+    "type": "video",
+    "order": "relevance",
+    "regionCode": "VN",
+    "safeSearch": "moderate",
+    "maxResults": 25,
+    "q": "Ho Chi Minh City roadside food",
+    "relevanceLanguage": "en",
+    "videoDuration": "medium",
+    "publishedAfter": "2025-04-01T00:00:00Z",
+    "publishedBefore": "2025-06-30T23:59:59Z"
+  },
+  "retrieved_utc": "2026-12-06T05:29:05.396590+00:00",
+  "items": [
+    {
+      "kind": "youtube#searchResult",
+      "etag": "Mqryo3N6uy6OkobTNJGq5sY_cFM",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "zBbkj1EeYdY"
+      },
+      "snippet": {
+        "publishedAt": "2025-04-02T12:44:57Z",
+        "channelId": "UCVmERPoLTU18UBODYT8Akig",
+        "title": "ITINERARY HO CHI MINH 1 HARI! 🍜 11 Destinasi Viral, Kulineran &amp; Tips Naik Sleeper Bus ke Da Lat",
+        "description": "Sehari Menjelajahi 11 Tempat Hits di Ho Chi Minh: Phở Michelin Murah hingga naik Sleeper Bus ke kota Da Lat✨ Halo ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/zBbkj1EeYdY/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/zBbkj1EeYdY/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/zBbkj1EeYdY/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/zBbkj1EeYdY/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/zBbkj1EeYdY/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "CeceJalanJalan",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-04-02T12:44:57Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "c8GbA_DGjCK0sDUUp9X622BqDVg",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "WEUqb-Iu0uM"
+      },
+      "snippet": {
+        "publishedAt": "2025-06-18T14:30:18Z",
+        "channelId": "UCEWMpIp0hnOfacghl3Jxdqw",
+        "title": "Tried Vietnamese Food | Ho chi minh | Day-1",
+        "description": "After months of planning, we finally did it – our first ever international trip as the Ghai family, and where better to start than the ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/WEUqb-Iu0uM/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/WEUqb-Iu0uM/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/WEUqb-Iu0uM/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/WEUqb-Iu0uM/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/WEUqb-Iu0uM/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "The Ghai Family",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-06-18T14:30:18Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "2NJSCzursJXHK_jrC3R9tOmrUq8",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "QzegCBrJ83o"
+      },
+      "snippet": {
+        "publishedAt": "2025-01-29T04:00:15Z",
+        "channelId": "UCo7a6riBFJ3tkeHjvkXPn1g",
+        "title": "Discovering hidden gems of Ho Chi Minh City&#39;s food scene",
+        "description": "American chef and content creator Chad Kubanoff moved to Vietnam a decade ago, with the intention of leaving within a year.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/QzegCBrJ83o/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/QzegCBrJ83o/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/QzegCBrJ83o/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/QzegCBrJ83o/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/QzegCBrJ83o/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "CNBC International",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-01-29T04:00:15Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "o08K0vu3dNcI8ryfOw23XyoPo88",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "AnWdB2rZ9Ig"
+      },
+      "snippet": {
+        "publishedAt": "2025-06-26T10:55:03Z",
+        "channelId": "UC51AO1HmB8dVFdTuj-1jnwA",
+        "title": "Bargaining in Vietnam! Street Shopping &amp; Food Tour in Ho Chi Minh City | Vietnam Ep-1",
+        "description": "Join us as we explore the vibrant streets of Ho Chi Minh City! From shopping at the famous Bến Thành Market and Saigon Square ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/AnWdB2rZ9Ig/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/AnWdB2rZ9Ig/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/AnWdB2rZ9Ig/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/AnWdB2rZ9Ig/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/AnWdB2rZ9Ig/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "WanderBees",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-06-26T10:55:03Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "lk3T82mzoD7Sbd9YxC9kzMeLkDQ",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "J37LxqObKZo"
+      },
+      "snippet": {
+        "publishedAt": "2025-04-18T12:02:17Z",
+        "channelId": "UCGhgX1fe6n72JGTg0cW3xkA",
+        "title": "Only $1! Dive into Vietnam&#39;s Freshest Street Food Feasts 🍤🥬",
+        "description": "Only $1! Dive into Vietnam's Freshest Street Food Feasts Street food is not just about snacks sold on sidewalks or in small ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/J37LxqObKZo/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/J37LxqObKZo/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/J37LxqObKZo/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/J37LxqObKZo/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/J37LxqObKZo/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Mr Ben",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-04-18T12:02:17Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "MeGNXS8d7mnIq5mKFjfUB2cAVkg",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "UMEcSZ_m9Rg"
+      },
+      "snippet": {
+        "publishedAt": "2025-04-17T06:47:48Z",
+        "channelId": "UCjDkOipZFAyF4TASZdQixjg",
+        "title": "ویتنام منو شگفت زده کردEpic Vietnamese Street Food Tour &amp; Solo Travel Adventure in Vietnam”",
+        "description": "Solo traveling in Vietnam is a rich and rewarding experience, especially for food lovers. From the bustling streets of Hanoi to the ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/UMEcSZ_m9Rg/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/UMEcSZ_m9Rg/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/UMEcSZ_m9Rg/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/UMEcSZ_m9Rg/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/UMEcSZ_m9Rg/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Kuuleposhti",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-04-17T06:47:48Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "VPDghak7FgNg_4qL0cwRPOHTYGw",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "kGIWmXutGNU"
+      },
+      "snippet": {
+        "publishedAt": "2025-05-09T11:01:17Z",
+        "channelId": "UCY6uHBZ0WWWAhjkpwPWdjvw",
+        "title": "Eat: 🇻🇳 Tried The Top 3 Rated Chicken Pho in Hanoi - My Personal Winner Is?",
+        "description": "Join me as I hunt down the top three pho ga (chicken pho) spots in Hanoi's historic Old Quarter. From Michelin-recognized street ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/kGIWmXutGNU/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/kGIWmXutGNU/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/kGIWmXutGNU/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/kGIWmXutGNU/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/kGIWmXutGNU/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "WanderEats",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-05-09T11:01:17Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "Xd6kdVZr9plpfTzb2BoogKYk1Fc",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "uzzz0IQmjRg"
+      },
+      "snippet": {
+        "publishedAt": "2025-05-08T14:01:30Z",
+        "channelId": "UCOivfwjs6pg624R9bGvsYuA",
+        "title": "We Begin the HARDEST Stretch - Ho Chi Minh Road 🇻🇳 SOUTH to NORTH EP. 11 of 16",
+        "description": "After a chill week in Đà Nẵng, we kicked off the first day of our three-day ride to Phong Nha by taking on the legendary Ho Chi ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/uzzz0IQmjRg/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/uzzz0IQmjRg/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/uzzz0IQmjRg/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/uzzz0IQmjRg/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/uzzz0IQmjRg/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Jess and Dave",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-05-08T14:01:30Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "ggNkV6QASjXkxj3ZHXZr4rMGjJ4",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "cQMYbXdrks0"
+      },
+      "snippet": {
+        "publishedAt": "2025-05-14T07:04:32Z",
+        "channelId": "UClwl0Dw_wqfDIhxAAAnfd3w",
+        "title": "Hochiminh City | Vietnam #saigon #vietnam #hochiminh",
+        "description": "Exploring Ho Chi Minh City: Quick Tips for First-Time Visitors Planning a trip to Vietnam's vibrant southern hub? Here are some ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/cQMYbXdrks0/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/cQMYbXdrks0/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/cQMYbXdrks0/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/cQMYbXdrks0/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/cQMYbXdrks0/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "JR ADVENTOUR ",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-05-14T07:04:32Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "FKpjT44ODECaxJqDnKP08odZzAU",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "-BLrQ6r-6dM"
+      },
+      "snippet": {
+        "publishedAt": "2025-06-15T03:30:01Z",
+        "channelId": "UCtO4k9daHw3WRIfeMfdg5kw",
+        "title": "HO CHI MINH CITY: on the way to Vietnam| #travel #minivlog #vietnam #vietnamese #hochiminhcity #vlog",
+        "description": "So, it's time to say good bye to Cambodia. We didn't even realize how two days flew by in the quiet, peaceful town of Siemreap.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/-BLrQ6r-6dM/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/-BLrQ6r-6dM/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/-BLrQ6r-6dM/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/-BLrQ6r-6dM/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/-BLrQ6r-6dM/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Dr Kiranjan Mondal",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-06-15T03:30:01Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "q8bxkS3UBlv5GutKFdwWcnMVEsA",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "COPg71Exj68"
+      },
+      "snippet": {
+        "publishedAt": "2025-05-06T18:03:20Z",
+        "channelId": "UC6zWIdZr5GvAVVS83mJ1aJQ",
+        "title": "Unique Street Food Around the World",
+        "description": "Embark on a mouthwatering journey with our video, \"Street Food Adventure: 10 Must-Try Global Delights!\" Discover iconic street ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/COPg71Exj68/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/COPg71Exj68/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/COPg71Exj68/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/COPg71Exj68/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/COPg71Exj68/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Curiosity Chronicles",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-05-06T18:03:20Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "aUT-UD1noCXTD9jk_R7Fq6pL7II",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "uMVx8m6zbm4"
+      },
+      "snippet": {
+        "publishedAt": "2025-05-28T01:01:01Z",
+        "channelId": "UC8QoRQC-keCqX0_oqg4LarA",
+        "title": "美食：越南馄饨看着就想吃，美女的手速太快了",
+        "description": "美食：越南馄饨看着就想吃，美女的手速太快了.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/uMVx8m6zbm4/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/uMVx8m6zbm4/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/uMVx8m6zbm4/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/uMVx8m6zbm4/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          }
+        },
+        "channelTitle": " 吃货啦 ",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-05-28T01:01:01Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "GBNVO7jU37r3JmgNL7CVd7Gguak",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "vYLhDwXj-dY"
+      },
+      "snippet": {
+        "publishedAt": "2025-04-07T01:55:47Z",
+        "channelId": "UCNkAGWubB4Q4Sq00x_0z2iQ",
+        "title": "Where to Stay in Hoi An: Best Areas Near Ancient Town (2025 Guide!)",
+        "description": "Hoi An is one of Vietnam's most popular destinations. In this video, I'm going to share the best areas to stay near Hoi An's Old ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/vYLhDwXj-dY/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/vYLhDwXj-dY/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/vYLhDwXj-dY/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/vYLhDwXj-dY/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/vYLhDwXj-dY/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Travel Eat Vietnam",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-04-07T01:55:47Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "od9cRfkbAxWvGl9s6apSkhOqEQM",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "5Ss4mq_LOHU"
+      },
+      "snippet": {
+        "publishedAt": "2025-05-26T06:00:04Z",
+        "channelId": "UCMCPYiwI73CGbmiZtuVhUgg",
+        "title": "🇻🇳 🇻🇳 3 Days in Sapa Vietnam 2025 – What to Do in Sapa",
+        "description": "3 Days in Sapa Vietnam 2025 – What to Do in Sapa Sapa is a stunning highland town in northern Vietnam, famous for its terraced ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/5Ss4mq_LOHU/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/5Ss4mq_LOHU/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/5Ss4mq_LOHU/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/5Ss4mq_LOHU/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/5Ss4mq_LOHU/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Vietnam Travel Experience ",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-05-26T06:00:04Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "44ua-8SqPB-AKgoPEimKGaFOitA",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "QqdwzkTNk0U"
+      },
+      "snippet": {
+        "publishedAt": "2025-04-28T23:56:31Z",
+        "channelId": "UCD9rZ4wPyqtxCHi-KErMIyQ",
+        "title": "Eugene Roegiers Memorial Pictorial",
+        "description": "IN LOVING MEMORY Eugene Louis Roegiers, 90, of Eagle, ID, passed away Monday, November 25, 2024, at the Edgewood ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/QqdwzkTNk0U/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/QqdwzkTNk0U/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/QqdwzkTNk0U/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/QqdwzkTNk0U/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          }
+        },
+        "channelTitle": "David Roegiers",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-04-28T23:56:31Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "EPV8uH9nqTFrBc96SQ0-IngYZv8",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "SNA5grNgDdI"
+      },
+      "snippet": {
+        "publishedAt": "2025-04-19T23:00:22Z",
+        "channelId": "UCAJbhu7S67Tu8g2gII12FDQ",
+        "title": "Exploring the Eclectic Land Art Gallery and Bar in Cha-Am",
+        "description": "Join us as we venture into Cha-Am come across, the Land Art Gallery and Bar. Nestled just north of Hua Hin, this roadside ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/SNA5grNgDdI/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/SNA5grNgDdI/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/SNA5grNgDdI/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/SNA5grNgDdI/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          }
+        },
+        "channelTitle": "Eric Living in Hua Hin, Thailand",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-04-19T23:00:22Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "8Bt8CV9HE1Jg0GAQHSOzpdhZcos",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "YriZLEbwowg"
+      },
+      "snippet": {
+        "publishedAt": "2025-06-24T10:00:54Z",
+        "channelId": "UCmwcCskQcXsa2Bhq3GqjaLg",
+        "title": "【東京駅】ビューゴールドラウンジ訪問レビュー！優雅な時間/空間を楽しむための利用条件や混雑状況も【クレカ×グリーン車｜グランクラスなし】",
+        "description": "僕が体感した世界の“今”を、Xでも発信中！→https://x.com/shuna_tabi 【目次】 0:00 東京駅ビューゴールドラウンジをレビューし ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/YriZLEbwowg/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/YriZLEbwowg/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/YriZLEbwowg/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/YriZLEbwowg/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/YriZLEbwowg/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "シュナ旅 / 蓮本俊介",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-06-24T10:00:54Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "_VI4fMC4xgsWNzUz7s9rqkTWv-I",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "qS7A7A9574U"
+      },
+      "snippet": {
+        "publishedAt": "2025-06-12T10:01:32Z",
+        "channelId": "UCmwcCskQcXsa2Bhq3GqjaLg",
+        "title": "【修善寺｜子連れ旅行vlog】家族4人親子で楽しい伊豆観光2泊3日おすすめグルメ＆アクティビティ【めんたいパーク｜道の駅｜サイクルスポーツセンター】",
+        "description": "僕が体感した世界の“今”を、Xでも発信中！→https://x.com/shuna_tabi 【目次】 0:00 かねふく めんたいパーク伊豆 2:36 道の駅 ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/qS7A7A9574U/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/qS7A7A9574U/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/qS7A7A9574U/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/qS7A7A9574U/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/qS7A7A9574U/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "シュナ旅 / 蓮本俊介",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-06-12T10:01:32Z"
+      }
+    }
+  ]
+}

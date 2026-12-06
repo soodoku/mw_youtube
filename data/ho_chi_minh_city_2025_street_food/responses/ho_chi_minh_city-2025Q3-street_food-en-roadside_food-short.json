@@ -1,0 +1,1119 @@
+{
+  "resource": "search",
+  "params": {
+    "part": "snippet",
+    "type": "video",
+    "order": "relevance",
+    "regionCode": "VN",
+    "safeSearch": "moderate",
+    "maxResults": 25,
+    "q": "Ho Chi Minh City roadside food",
+    "relevanceLanguage": "en",
+    "videoDuration": "short",
+    "publishedAfter": "2025-07-01T00:00:00Z",
+    "publishedBefore": "2025-09-30T23:59:59Z"
+  },
+  "retrieved_utc": "2026-12-06T05:29:12.414074+00:00",
+  "items": [
+    {
+      "kind": "youtube#searchResult",
+      "etag": "F88kyG2scKcP94AVgj8CtRPrrxE",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "d7WQba8Ay1Y"
+      },
+      "snippet": {
+        "publishedAt": "2025-09-11T13:38:50Z",
+        "channelId": "UC_SitN9X0C2H_4OVCwm3aHQ",
+        "title": "everything we ate at a street food market in Vietnam 🇻🇳😋 #vietnam #travelvietnam #streetfood",
+        "description": "Ho Thi Ky Food Street, HCMC Tip: Most stalls only accept cash or local QR payments, no cards! We've been using this app ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/d7WQba8Ay1Y/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/d7WQba8Ay1Y/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/d7WQba8Ay1Y/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/d7WQba8Ay1Y/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/d7WQba8Ay1Y/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Liam & Sarah | Life in Vietnam",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-09-11T13:38:50Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "BJB6cZoB0hdIITx9knx1chmLA5Q",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "bJ6PoTnyR3E"
+      },
+      "snippet": {
+        "publishedAt": "2025-07-17T21:26:27Z",
+        "channelId": "UCjkGXhZsu5H64fWuNQNf1Xw",
+        "title": "Street Cooking Vietnamese STEAK &amp; EGGS (Bò Né) in Ho Chi Minh City Vietnam",
+        "description": "Bò Né, the iconic Vietnamese steak and eggs served on a hot plate. #BoNe #VietnameseFood #HoChiMinhCity ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/bJ6PoTnyR3E/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/bJ6PoTnyR3E/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/bJ6PoTnyR3E/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/bJ6PoTnyR3E/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/bJ6PoTnyR3E/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Mike Chen",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-07-17T21:26:27Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "_8DjLmw2u-gD57buMPJvlyl9MFA",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "gVjx5EF6cbY"
+      },
+      "snippet": {
+        "publishedAt": "2025-07-20T12:57:52Z",
+        "channelId": "UCMILtlebIQLAYsMriGsO7-g",
+        "title": "Only Eating Michelin Street Food in Vietnam for 24 Hours! 🇻🇳🍜",
+        "description": "I spent 24 hours eating only at Michelin rated street food spots in Ho Chi Minh City, Vietnam and every meal blew my mind.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/gVjx5EF6cbY/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/gVjx5EF6cbY/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/gVjx5EF6cbY/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/gVjx5EF6cbY/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/gVjx5EF6cbY/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "JHPLiving",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-07-20T12:57:52Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "xHmqWS3bIsQaKpD5dwqJu-BuRx4",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "jWhyXqqoEbo"
+      },
+      "snippet": {
+        "publishedAt": "2025-07-17T13:03:21Z",
+        "channelId": "UC_SitN9X0C2H_4OVCwm3aHQ",
+        "title": "street food tour in HCMC 🔥🏙️ #vietnam #travel #travelvietnam #vietnamtravel #vietnamtour",
+        "description": "Here's the exact tour link from the video! https://viator.tpx.lu/bkbp4gru (the above is an affiliate link, which means we earn a small ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/jWhyXqqoEbo/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/jWhyXqqoEbo/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/jWhyXqqoEbo/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/jWhyXqqoEbo/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/jWhyXqqoEbo/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Liam & Sarah | Life in Vietnam",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-07-17T13:03:21Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "iVI_arnGZ6Hp0AldwNHSzm1VYvk",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "TkTs4BMRz14"
+      },
+      "snippet": {
+        "publishedAt": "2025-08-13T19:33:12Z",
+        "channelId": "UCSnPJXcgzX9yscmZ9UnH_PQ",
+        "title": "Every Michelin Pho in Saigon 2025",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/TkTs4BMRz14/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/TkTs4BMRz14/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/TkTs4BMRz14/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/TkTs4BMRz14/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/TkTs4BMRz14/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Beard Eats World",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-08-13T19:33:12Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "EyLvE0Qli9GQRvZcxIx0cRnr6kk",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "J8iU4_rFHns"
+      },
+      "snippet": {
+        "publishedAt": "2025-07-04T13:30:30Z",
+        "channelId": "UCloATBBgz2xKoH7KISAzFlA",
+        "title": "Ho Chi Minh City Vietnam | 3 Days Itinerary | Things to do in Ho Chi Minh City | Mekong Delta Trip",
+        "description": "Welcome to The Travel Guardian, your ultimate companion for exploring the most vibrant and historic cities across the globe!",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/J8iU4_rFHns/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/J8iU4_rFHns/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/J8iU4_rFHns/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/J8iU4_rFHns/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/J8iU4_rFHns/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "The Travel Guardian",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-07-04T13:30:30Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "Muq0-TIBw-91aBXOW42de3w6FUE",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "mpmuicTUL-0"
+      },
+      "snippet": {
+        "publishedAt": "2025-09-24T11:14:33Z",
+        "channelId": "UCMILtlebIQLAYsMriGsO7-g",
+        "title": "Eating The Best Bún Thịt Nướng for Breakfast in Ho Chi Minh City",
+        "description": "There's nothing quite like starting the morning with a bowl of bún thịt nướng from my local street vendor who sets up on the street ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/mpmuicTUL-0/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/mpmuicTUL-0/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/mpmuicTUL-0/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/mpmuicTUL-0/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/mpmuicTUL-0/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "JHPLiving",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-09-24T11:14:33Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "oiLnrbHYXM2dZc4dBefWICk2kbE",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "fnlEe_YrVAw"
+      },
+      "snippet": {
+        "publishedAt": "2025-08-19T12:35:59Z",
+        "channelId": "UC_SitN9X0C2H_4OVCwm3aHQ",
+        "title": "vietnam&#39;s craziest night market 🤯🇻🇳 #vietnam #travelvietnam #couplestravel #vietnamtravel",
+        "description": "Want a list of the BEST night markets in Vietnam? We made a quick guide on all the best ones here: ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/fnlEe_YrVAw/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/fnlEe_YrVAw/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/fnlEe_YrVAw/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/fnlEe_YrVAw/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/fnlEe_YrVAw/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Liam & Sarah | Life in Vietnam",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-08-19T12:35:59Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "Io3G7qVRKMM7aX46W8RG6TeV-e8",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "wE7UZnt3v9Q"
+      },
+      "snippet": {
+        "publishedAt": "2025-08-22T14:39:35Z",
+        "channelId": "UC-sfuGfCjEsAA4uuQYj1Uxw",
+        "title": "Vietnamese Street Food Tour: Must-Try Dishes in Ho Chi Minh City!",
+        "description": "Dive into a 60-second Vietnamese Street Food Tour in Ho Chi Minh City — fast, flavorful, and full of local stories! Watch quick bites ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/wE7UZnt3v9Q/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/wE7UZnt3v9Q/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/wE7UZnt3v9Q/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/wE7UZnt3v9Q/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/wE7UZnt3v9Q/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Travel Information  Channel",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-08-22T14:39:35Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "ZEI4mv_jGVm0k59_Pvl-3Rj-9T0",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "CMhmzlXs0Mk"
+      },
+      "snippet": {
+        "publishedAt": "2025-07-12T03:57:11Z",
+        "channelId": "UC7yYWfv_qGwdu-JfPsOFToA",
+        "title": "Vietnam’s best shopping secrets #vietnam #shopping",
+        "description": "Best Shopping Spots in Vietnam — Bargain Your Way Through! Vietnam is a shopaholic's paradise — from the buzzing ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/CMhmzlXs0Mk/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/CMhmzlXs0Mk/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/CMhmzlXs0Mk/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/CMhmzlXs0Mk/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/CMhmzlXs0Mk/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Bhumika",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-07-12T03:57:11Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "xS1uQKk2DtH9ZoYPfOUsFaUEN2w",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "rXiyq7JZ9Xo"
+      },
+      "snippet": {
+        "publishedAt": "2025-08-16T17:01:04Z",
+        "channelId": "UC9xrK4iEyISENw4Im3YiLpA",
+        "title": "Lunch THIS Close to a Train?! 🇻🇳🚂🍜#vietnam#vietnamtravel  #vietnamtrip #bucketlisttravel #fyp #viral",
+        "description": "Only in Vietnam! ✨ Imagine enjoying your noodles while a train passes just a few feet away — an experience you'll never ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/rXiyq7JZ9Xo/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/rXiyq7JZ9Xo/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/rXiyq7JZ9Xo/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/rXiyq7JZ9Xo/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/rXiyq7JZ9Xo/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Traveling with Love & Art",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-08-16T17:01:04Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "L1QAp0SWfgMvY1pRt6QeReDEXBw",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "hCWJ37EB74Y"
+      },
+      "snippet": {
+        "publishedAt": "2025-09-18T07:06:28Z",
+        "channelId": "UCMCQ45usD82XeWcaCpfvUIQ",
+        "title": "Fruit Vendor Ladies Ho Chi Minh #yogveerproductions #HoChiMinhCity #SaigonStreetVendors #FruitLadies",
+        "description": "Fruit Vendor Ladies in Ho Chi Minh City: A Vibrant Slice of Saigon Life Ho Chi Minh City (often called Saigon) pulses with the ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/hCWJ37EB74Y/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/hCWJ37EB74Y/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/hCWJ37EB74Y/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/hCWJ37EB74Y/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/hCWJ37EB74Y/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Yog Veer Productions",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-09-18T07:06:28Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "UCsmUKQxXbRwDuI2Zz1KfqTMdo8",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "WRt9fRBnPPE"
+      },
+      "snippet": {
+        "publishedAt": "2025-08-31T01:00:38Z",
+        "channelId": "UCdOnrx64JIgCLBdmFQH3wbw",
+        "title": "will you sit here to eat? #coconut #icecream #roadside #traffic #saigon #hochiminh #vietnam",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/WRt9fRBnPPE/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/WRt9fRBnPPE/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/WRt9fRBnPPE/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/WRt9fRBnPPE/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/WRt9fRBnPPE/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "59Wanders",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-08-31T01:00:38Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "86eM4XDFpCsSDkKwHwF9E8bBEsM",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "HC2MDYv5qsM"
+      },
+      "snippet": {
+        "publishedAt": "2025-08-27T15:00:25Z",
+        "channelId": "UCiHcAktOSNSa8jOhKPT64dw",
+        "title": "SWEET CANDY - roadside store in #saigon #vietnam #asia #travel #vlog",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/HC2MDYv5qsM/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/HC2MDYv5qsM/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/HC2MDYv5qsM/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/HC2MDYv5qsM/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/HC2MDYv5qsM/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Satu Santana",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-08-27T15:00:25Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "tgGVCWzCkqlj17d3nBCSN2Ma6zw",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "9TWOLF_oLSQ"
+      },
+      "snippet": {
+        "publishedAt": "2025-09-09T06:23:22Z",
+        "channelId": "UCl6BQTH-0hsl9CU4kKxugkA",
+        "title": "street food dans le district 1, au calme à midi... Hô Chi Minh 🇻🇳✨",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/9TWOLF_oLSQ/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/9TWOLF_oLSQ/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/9TWOLF_oLSQ/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/9TWOLF_oLSQ/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/9TWOLF_oLSQ/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "La Bulle De Virgi Voyage et gastronomie ",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-09-09T06:23:22Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "ehTJt29fAxfi3hzVU0_-iG-Nyuw",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "KKgdmImM2cs"
+      },
+      "snippet": {
+        "publishedAt": "2025-07-10T19:00:30Z",
+        "channelId": "UCDIVzFUxzI-qFrJZb13wJ8Q",
+        "title": "Must-Try Turkey Street Food! Döner, Simit &amp; Menemen 🇹🇷 #Shorts",
+        "description": "Discover the mouthwatering flavors of Turkish street food! From juicy Döner Kebabs and crispy Simit to spicy Menemen cooked ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/KKgdmImM2cs/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/KKgdmImM2cs/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/KKgdmImM2cs/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/KKgdmImM2cs/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/KKgdmImM2cs/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "WorldBite",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-07-10T19:00:30Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "CSy5zymkX42ktEYG2RP9l_dNIsA",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "zYCsc99QE98"
+      },
+      "snippet": {
+        "publishedAt": "2025-08-31T02:08:57Z",
+        "channelId": "UC2cNxUb61rLPBhKSucYTDuQ",
+        "title": "🥖🇻🇳Vietnam’s Ultimate Street Food Breakfast! 🏍️🛵 Bánh Mì on the Side of the Road 🌏✨",
+        "description": "Join us as we explore the vibrant streets of Vietnam in search of the ultimate street food breakfast. From the bustling streets of ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/zYCsc99QE98/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/zYCsc99QE98/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/zYCsc99QE98/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/zYCsc99QE98/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/zYCsc99QE98/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Steven & Elaine's Adventures",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-08-31T02:08:57Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "_bXqH1-aJKy2tvfX9M2km6L5RJg",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "gRYkxdc2PmU"
+      },
+      "snippet": {
+        "publishedAt": "2025-08-28T16:01:13Z",
+        "channelId": "UCMyOj6fhvKFMjxUCp3b_3gA",
+        "title": "Waterfall Fried Chicken",
+        "description": "vietnam #streetfood #viral.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/gRYkxdc2PmU/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/gRYkxdc2PmU/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/gRYkxdc2PmU/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/gRYkxdc2PmU/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/gRYkxdc2PmU/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Nick DiGiovanni",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-08-28T16:01:13Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "ON8irCrZXR62g-fwLfsYwsy_-Dg",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "GZY9z16q_cI"
+      },
+      "snippet": {
+        "publishedAt": "2025-08-11T06:33:34Z",
+        "channelId": "UCp3Fw7dT1LAxuqTxv-fUYzA",
+        "title": "Random Saigon BBQ on the Roadside",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/GZY9z16q_cI/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/GZY9z16q_cI/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/GZY9z16q_cI/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/GZY9z16q_cI/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/GZY9z16q_cI/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Saigon Cribs",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-08-11T06:33:34Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "Ha2wzEZa3Y7NsS_a7UDkbvlIHz4",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "y9hAdQJimi0"
+      },
+      "snippet": {
+        "publishedAt": "2025-08-18T13:48:17Z",
+        "channelId": "UCp6nlKj9ETQmf2J48Kq-c5g",
+        "title": "Banh Mi Que: Da Nang’s Roadside Snack You Can’t Skip",
+        "description": "It's never a bad time to grab Banh Mi Que when you see it in Vietnam, especially this far south. This nice man sets up on the side ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/y9hAdQJimi0/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/y9hAdQJimi0/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/y9hAdQJimi0/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/y9hAdQJimi0/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/y9hAdQJimi0/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Curious About Vietnam",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-08-18T13:48:17Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "elhEbz7kKK6FYAHCztWhrSMKDo0",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "7FXiFrW74hI"
+      },
+      "snippet": {
+        "publishedAt": "2025-08-11T01:28:13Z",
+        "channelId": "UCk3LpTkJIJZE5hwTlR9GtHw",
+        "title": "Local Food Hunt | Chicken Tass, Bhutan on streets of Sundhara, Kathmandu #localfoodhunt #streetfood",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/7FXiFrW74hI/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/7FXiFrW74hI/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/7FXiFrW74hI/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/7FXiFrW74hI/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/7FXiFrW74hI/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Foodelicious",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-08-11T01:28:13Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "YfseDVqddhgGpolxXKkJ-XIKJmA",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "5ypQ9y0YDvM"
+      },
+      "snippet": {
+        "publishedAt": "2025-08-08T09:00:12Z",
+        "channelId": "UCLoROPBns_HhUBm42Dh6IrQ",
+        "title": "Roadside Noodle Shop - One Bowl of Udon, Pure Bliss!🍜 #japanesefood #streetfood",
+        "description": "Eichan Udon Main Store in Munakata City, Fukuoka Prefecture This popular restaurant is located on the side of the road.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/5ypQ9y0YDvM/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/5ypQ9y0YDvM/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/5ypQ9y0YDvM/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/5ypQ9y0YDvM/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/5ypQ9y0YDvM/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Yum Yum Kitchen Tour",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-08-08T09:00:12Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "VjSPxOT2LbIduOi5tDE8u5IAxmQ",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "8HWB0WSxyaE"
+      },
+      "snippet": {
+        "publishedAt": "2025-08-01T12:47:09Z",
+        "channelId": "UCzSL4GG6pgIx4aCSNryTB9g",
+        "title": "🇻🇳跟著03年越南同事吃午餐，意外解鎖積雪草汁！ #胡志明市 #胡志明 #越南 #美食",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/8HWB0WSxyaE/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/8HWB0WSxyaE/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/8HWB0WSxyaE/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/8HWB0WSxyaE/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/8HWB0WSxyaE/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "阿妞瘋胡志明 NiuNiu in Ho Chi Minh",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-08-01T12:47:09Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "n8t5DwtYaQ33tZ8ha1XfG3Y7VQ8",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "uaCjFbpzR7E"
+      },
+      "snippet": {
+        "publishedAt": "2025-07-24T14:01:20Z",
+        "channelId": "UCrRzZI2l9FR5t3Lt-GdW_vw",
+        "title": "(CRAZY!) Crossing a Zebra Crossing in Vietnam! 😮",
+        "description": "Crossing a zebra crossing in Vietnam is not like anywhere else. Drivers don't stop for you, even on crosswalks. This guy had to ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/uaCjFbpzR7E/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/uaCjFbpzR7E/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/uaCjFbpzR7E/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/uaCjFbpzR7E/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/uaCjFbpzR7E/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Knowledge",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-07-24T14:01:20Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "e8srz9ZxS6Pke7TATl5IeApQRLM",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "1tsHGuM2rlw"
+      },
+      "snippet": {
+        "publishedAt": "2025-07-15T01:08:42Z",
+        "channelId": "UCTbDgVQm1vD9sxfMxZljHaQ",
+        "title": "Laos Morning Market",
+        "description": "luangprabang.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/1tsHGuM2rlw/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/1tsHGuM2rlw/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/1tsHGuM2rlw/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/1tsHGuM2rlw/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/1tsHGuM2rlw/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Pei Adventures",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-07-15T01:08:42Z"
+      }
+    }
+  ]
+}

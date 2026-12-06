@@ -1,0 +1,1114 @@
+{
+  "resource": "search",
+  "params": {
+    "part": "snippet",
+    "type": "video",
+    "order": "relevance",
+    "regionCode": "VN",
+    "safeSearch": "moderate",
+    "maxResults": 25,
+    "q": "Ho Chi Minh City food stall",
+    "relevanceLanguage": "en",
+    "videoDuration": "medium",
+    "publishedAfter": "2025-10-01T00:00:00Z",
+    "publishedBefore": "2025-12-31T23:59:59Z"
+  },
+  "retrieved_utc": "2026-12-06T05:29:18.906237+00:00",
+  "items": [
+    {
+      "kind": "youtube#searchResult",
+      "etag": "7A94xNgvrdQ031ZNyehlELod1QM",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "lgXAeske8vs"
+      },
+      "snippet": {
+        "publishedAt": "2025-12-03T00:10:32Z",
+        "channelId": "UC5NMlQWYzv76r_9vVqP3Srw",
+        "title": "Top 5 Street Food near Ben Thanh Market, Ho Chi Minh, Vietnam",
+        "description": "Today, we are going to take you to check out five must-try street food spots that are all within walking distance of Ben Thanh ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/lgXAeske8vs/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/lgXAeske8vs/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/lgXAeske8vs/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/lgXAeske8vs/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/lgXAeske8vs/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Long ventures Vietnam",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-12-03T00:10:32Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "uSChCqgk7VnS4qKluFg5vwymRGg",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "wsyRtQWFzuI"
+      },
+      "snippet": {
+        "publishedAt": "2025-12-05T23:16:16Z",
+        "channelId": "UCwXkK1Jnpu1en3S77rt6pSA",
+        "title": "Ho Chi Minh District 1: Coffee, Local Food and Ben Thanh Market",
+        "description": "Exploring Ho Chi Minh District 1 is the perfect way to experience Ho Chi Minh City's energy - from Vietnamese coffee and noodle ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/wsyRtQWFzuI/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/wsyRtQWFzuI/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/wsyRtQWFzuI/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/wsyRtQWFzuI/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/wsyRtQWFzuI/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Neek and Kiel",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-12-05T23:16:16Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "2NJSCzursJXHK_jrC3R9tOmrUq8",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "QzegCBrJ83o"
+      },
+      "snippet": {
+        "publishedAt": "2025-01-29T04:00:15Z",
+        "channelId": "UCo7a6riBFJ3tkeHjvkXPn1g",
+        "title": "Discovering hidden gems of Ho Chi Minh City&#39;s food scene",
+        "description": "American chef and content creator Chad Kubanoff moved to Vietnam a decade ago, with the intention of leaving within a year.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/QzegCBrJ83o/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/QzegCBrJ83o/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/QzegCBrJ83o/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/QzegCBrJ83o/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/QzegCBrJ83o/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "CNBC International",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-01-29T04:00:15Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "dnRh_qkp7f9favBgTf57pruqejU",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "vH9h0Kd-_KA"
+      },
+      "snippet": {
+        "publishedAt": "2025-01-17T12:01:21Z",
+        "channelId": "UCb6GaNeS_31flLKeZE2HMXw",
+        "title": "I Try All Of The Fast Food Chain In Ho Chi Minh City (Saigon)Vietnam And Here Is What I Recommend 🇻🇳",
+        "description": "Join me on an exciting fast food adventure through Ho Chi Minh City (Saigon), Vietnam, as I taste my way through the best (and ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/vH9h0Kd-_KA/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/vH9h0Kd-_KA/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/vH9h0Kd-_KA/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/vH9h0Kd-_KA/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/vH9h0Kd-_KA/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Ted Aroi",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-01-17T12:01:21Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "sKgUgD4iqZlgaS43LDnEXAOJAWo",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "v_gyuSbFnyw"
+      },
+      "snippet": {
+        "publishedAt": "2025-01-24T19:55:55Z",
+        "channelId": "UCALRWY5yNtakTL2uJNOCj3A",
+        "title": "Discovering Hidden Gems: Halal Food Tour on Muslim Street, Ho Chi Minh City",
+        "description": "Explore the vibrant flavors of Halal cuisine in Ho Chi Minh City as we take you on an unforgettable food tour through the renowned ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/v_gyuSbFnyw/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/v_gyuSbFnyw/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/v_gyuSbFnyw/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/v_gyuSbFnyw/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/v_gyuSbFnyw/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Rahi Sehab SIGN365",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-01-24T19:55:55Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "QXMUEt9feuyYVFtDPEpqEHK5WYA",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "CY_3UHmdEzg"
+      },
+      "snippet": {
+        "publishedAt": "2025-02-02T17:00:13Z",
+        "channelId": "UC3EHJ8S9i4LV3g2h0NItyBQ",
+        "title": "Ho Chi Minh City Airport -- Where we &#39;discovered&#39;  food and coffee for the first time 😊",
+        "description": "Since I arrived at the airport ample time before my flight, I was walking around then discovered there was an upper floor that ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/CY_3UHmdEzg/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/CY_3UHmdEzg/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/CY_3UHmdEzg/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/CY_3UHmdEzg/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/CY_3UHmdEzg/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Teri Tran",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-02-02T17:00:13Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "a82mM3oErtHEdG5IooyCFSnn_ow",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "tVv4KyVkRYs"
+      },
+      "snippet": {
+        "publishedAt": "2025-02-15T02:00:39Z",
+        "channelId": "UCpLpzqLiGjt0o1RpC7_hxrA",
+        "title": "$1 Seafood in Saigon!? Vĩnh Khánh Ốc Street – Must-Try Cheap Seafood in Vietnam!",
+        "description": "SEAFOOD IN VIETNAM!? Seafood lovers, this one's for you! I recently stumbled upon a hidden gem right off the famous ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/tVv4KyVkRYs/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/tVv4KyVkRYs/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/tVv4KyVkRYs/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/tVv4KyVkRYs/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/tVv4KyVkRYs/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "TravelWithKimC",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-02-15T02:00:39Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "NowYGEmAEp59SbUbikDx_Mb7y3E",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "5EuRdhU03vo"
+      },
+      "snippet": {
+        "publishedAt": "2025-03-22T16:00:05Z",
+        "channelId": "UCwxAw4_8Xo315PCOLUiAzeQ",
+        "title": "STREET FOOD TOUR | Cheap &amp; Delicious Vietnamese Food | SAIGON 4K 2025",
+        "description": "Subscribe to Matilda Tour ➡️ https://www.youtube.com/channel/UCwxA... Saigon Street Food Tour | Exploring Ben Nghe ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/5EuRdhU03vo/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/5EuRdhU03vo/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/5EuRdhU03vo/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/5EuRdhU03vo/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/5EuRdhU03vo/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Matilda Tour",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-03-22T16:00:05Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "qcYdtgbqeC79f-2vr4yFHqt86rY",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "wT6oEDwGog4"
+      },
+      "snippet": {
+        "publishedAt": "2025-11-08T11:01:47Z",
+        "channelId": "UCb6GaNeS_31flLKeZE2HMXw",
+        "title": "I Tried 5 Cơm Tấm in Ho Chi Minh City (Saigon) Vietnam - And This One is Really The Legend!🇻🇳",
+        "description": "Cơm Tấm﻿ (broken rice) is the soul food of Saigon, but with a stall on every corner, where do you find the absolute BEST? I went ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/wT6oEDwGog4/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/wT6oEDwGog4/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/wT6oEDwGog4/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/wT6oEDwGog4/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/wT6oEDwGog4/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Ted Aroi",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-11-08T11:01:47Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "xNEqgtQWMCjph-ap1Yb7kMXEC_o",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "ve9D534USiA"
+      },
+      "snippet": {
+        "publishedAt": "2025-12-26T22:01:04Z",
+        "channelId": "UCx7h8atYLf4BO7J4Tm2n5aQ",
+        "title": "Delicious and popular! Popular food stalls in Ho Chi Minh City || Vietnamese street food",
+        "description": "streetfood #streetfoodvietnam #vietnamstreetfood #market #vietnam #saigon #hochiminhcity #hochiminhtoday ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/ve9D534USiA/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/ve9D534USiA/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/ve9D534USiA/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/ve9D534USiA/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/ve9D534USiA/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Vietnam Street Food TV",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-12-26T22:01:04Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "skJrBzMuGGZcMEhoTl0vv2zKGnY",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "NY-qVtCWjCA"
+      },
+      "snippet": {
+        "publishedAt": "2025-10-05T07:30:20Z",
+        "channelId": "UCh9ttnbZCsGfAqbH2Mi_IRQ",
+        "title": "Night STREET FOOD market in Vietnam | Super CHEAP Street Food in Saigon",
+        "description": "Welcome to Ho Thi Ky Night Street Food Market – one of the most vibrant and delicious night markets in Ho Chi Minh City ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/NY-qVtCWjCA/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/NY-qVtCWjCA/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/NY-qVtCWjCA/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/NY-qVtCWjCA/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/NY-qVtCWjCA/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Sinful Foodie",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-10-05T07:30:20Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "aTBClS8Ye9rgUea7gTow6qnIarA",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "Mvm6G-mtxA0"
+      },
+      "snippet": {
+        "publishedAt": "2025-10-29T12:03:01Z",
+        "channelId": "UCMILtlebIQLAYsMriGsO7-g",
+        "title": "Ultimate Off the Beaten Path Saigon 🇻🇳 | Authentic Ho Chi Minh City Food Tour",
+        "description": "Authentic Ho Chi Minh City food tour Explore hidden Saigon street food, local eats & off-the-beaten-path gems you won't find ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/Mvm6G-mtxA0/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/Mvm6G-mtxA0/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/Mvm6G-mtxA0/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/Mvm6G-mtxA0/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/Mvm6G-mtxA0/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "JHPLiving",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-10-29T12:03:01Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "wFa3xZ7K3ZjstfUsaeFL0SeUeR8",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "KI2R_S4kV2A"
+      },
+      "snippet": {
+        "publishedAt": "2025-11-09T12:52:53Z",
+        "channelId": "UCx7h8atYLf4BO7J4Tm2n5aQ",
+        "title": "Amazing! The middle aged man&#39;s small but very crowded noodle stall | Vietnamese street food",
+        "description": "streetfood #streetfoodvietnam #vietnamstreetfood #market #vietnam #saigon #hochiminhcity #hochiminhtoday ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/KI2R_S4kV2A/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/KI2R_S4kV2A/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/KI2R_S4kV2A/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/KI2R_S4kV2A/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/KI2R_S4kV2A/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Vietnam Street Food TV",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-11-09T12:52:53Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "uvQfGDemJ6dqIKXh25dU32xzjXo",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "J84UrxEVVSo"
+      },
+      "snippet": {
+        "publishedAt": "2025-12-09T05:55:56Z",
+        "channelId": "UCx7h8atYLf4BO7J4Tm2n5aQ",
+        "title": "Must Try! Delicious and Popular Street Food Stalls in Saigon || Vietnamese Street Food",
+        "description": "streetfood #streetfoodvietnam #vietnamstreetfood #market #vietnam #saigon #hochiminhcity #hochiminhtoday ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/J84UrxEVVSo/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/J84UrxEVVSo/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/J84UrxEVVSo/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/J84UrxEVVSo/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/J84UrxEVVSo/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Vietnam Street Food TV",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-12-09T05:55:56Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "VSFYt2xFslly5zDtSB5_5EwvFVY",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "C_XvWfUvK7U"
+      },
+      "snippet": {
+        "publishedAt": "2025-12-11T11:00:20Z",
+        "channelId": "UCx7h8atYLf4BO7J4Tm2n5aQ",
+        "title": "A must try! A street food stall that&#39;s been operating continuously for 42 years || Vietnamese Food",
+        "description": "streetfood #streetfoodvietnam #vietnamstreetfood #market #vietnam #saigon #hochiminhcity #hochiminhtoday ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/C_XvWfUvK7U/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/C_XvWfUvK7U/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/C_XvWfUvK7U/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/C_XvWfUvK7U/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/C_XvWfUvK7U/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Vietnam Street Food TV",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-12-11T11:00:20Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "JEwahbk7-xrKMcT0ENlwLfs7gtI",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "EBLaKDieGXg"
+      },
+      "snippet": {
+        "publishedAt": "2025-11-30T17:00:32Z",
+        "channelId": "UCx7h8atYLf4BO7J4Tm2n5aQ",
+        "title": "Delicious and popular || Small, crowded street food stall || Crab noodle soup $2 || Vietnamese food",
+        "description": "streetfood #streetfoodvietnam #vietnamstreetfood #market #vietnam #saigon #hochiminhcity #hochiminhtoday ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/EBLaKDieGXg/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/EBLaKDieGXg/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/EBLaKDieGXg/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/EBLaKDieGXg/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/EBLaKDieGXg/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Vietnam Street Food TV",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-11-30T17:00:32Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "mwWRhfD75tJmNG3__bJAjg5k0is",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "YzBqaKM2Xio"
+      },
+      "snippet": {
+        "publishedAt": "2025-11-26T10:01:04Z",
+        "channelId": "UCVui8Y-T8iPpdQuEqzZupWQ",
+        "title": "Vietnam Ho Chi Minh City Food Review Vlog: Lunch at Pepper Lunch",
+        "description": "Welcome to my latest food review featuring Pepper Lunch in the heart of Ho Chi Minh City, Vietnam! In this video, I explore the ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/YzBqaKM2Xio/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/YzBqaKM2Xio/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/YzBqaKM2Xio/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/YzBqaKM2Xio/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/YzBqaKM2Xio/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Bali by Gary",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-11-26T10:01:04Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "WGMp8wPwOlmhlsb1MEvkSVapeFg",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "KWE2c18_3zw"
+      },
+      "snippet": {
+        "publishedAt": "2025-12-29T13:41:53Z",
+        "channelId": "UCUyidfHqf1OGd8RJTs-NCLg",
+        "title": "XE XÔI KHÁCH CHỜ ĐÔNG ĐEN , CÓ SỐ THỨ TỰ LUÔN | Street Food Sai Gon",
+        "description": "ẩmthựcđườngphố #vietnamesefood #streetfoodsaigon #xôi #xôigà #hottrend2025 #hotfoods #streetfood #vietnamesetaste ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/KWE2c18_3zw/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/KWE2c18_3zw/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/KWE2c18_3zw/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/KWE2c18_3zw/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          }
+        },
+        "channelTitle": "Street Food Sai Gon",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-12-29T13:41:53Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "XLHSYsPFAXFErvG9sqd-vFJ3eRQ",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "3kSRKP-ahCY"
+      },
+      "snippet": {
+        "publishedAt": "2025-11-24T11:00:11Z",
+        "channelId": "UCsLVt3Ibb56GQRDkKSOshUA",
+        "title": "Visit this FOOD COURT in Saigon Vietnam 🇻🇳",
+        "description": "Join me as I EXPLORE the Saigon Centre Food Court for the first time in Saigon, Vietnam!!! Location: 65 Le Loi Street, Ben Nghe ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/3kSRKP-ahCY/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/3kSRKP-ahCY/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/3kSRKP-ahCY/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/3kSRKP-ahCY/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/3kSRKP-ahCY/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "I travel with G",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-11-24T11:00:11Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "h01hsOQIc_K-F9F3sY8iX4PPD_E",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "jG0rT67Addw"
+      },
+      "snippet": {
+        "publishedAt": "2025-11-13T00:01:01Z",
+        "channelId": "UCx7h8atYLf4BO7J4Tm2n5aQ",
+        "title": "Amazing! Delicious street food, handmade and eaten on the spot, super crowded // Vietnamese food!",
+        "description": "streetfood #streetfoodvietnam #vietnamstreetfood #market #vietnam #saigon #hochiminhcity #hochiminhtoday ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/jG0rT67Addw/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/jG0rT67Addw/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/jG0rT67Addw/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/jG0rT67Addw/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/jG0rT67Addw/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Vietnam Street Food TV",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-11-13T00:01:01Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "J9QwjguxhNQvDn4Yd2us-jmStmc",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "2XEBL9uTFK4"
+      },
+      "snippet": {
+        "publishedAt": "2025-11-16T17:00:04Z",
+        "channelId": "UCx7h8atYLf4BO7J4Tm2n5aQ",
+        "title": "Must try! Handsome guy&#39;s delicious street food cart is loved by many customers// Vietnamese Food",
+        "description": "streetfood #streetfoodvietnam #vietnamstreetfood #market #vietnam #saigon #hochiminhcity #hochiminhtoday ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/2XEBL9uTFK4/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/2XEBL9uTFK4/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/2XEBL9uTFK4/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/2XEBL9uTFK4/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/2XEBL9uTFK4/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Vietnam Street Food TV",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-11-16T17:00:04Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "h63UGG3LgSUOPCNuiGbzLskPp4Y",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "ZTHz7LkPB1k"
+      },
+      "snippet": {
+        "publishedAt": "2025-12-12T00:30:34Z",
+        "channelId": "UCqBHUxkCYY0Yp5rk1k6BL1Q",
+        "title": "24 Hours Eating In Ho Chi Minh City 🇻🇳 Vietnam Food Tour",
+        "description": "We found the cheap and delicious Banh Cuon place for breakfast. If you like rice roll then this spot is the place you do not want to ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/ZTHz7LkPB1k/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/ZTHz7LkPB1k/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/ZTHz7LkPB1k/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/ZTHz7LkPB1k/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/ZTHz7LkPB1k/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Truong Family Adventures",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-12-12T00:30:34Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "YcCT92Plp_7tFgAZc-WwS_J4DiM",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "0ZkDXBtT9BI"
+      },
+      "snippet": {
+        "publishedAt": "2025-12-18T09:40:06Z",
+        "channelId": "UC-_qEvEZE5ftTqWFoSDNNhw",
+        "title": "📍VIETNAM: The 24-hour Saigon Food Crawl Challenge",
+        "description": "With only 24 hours in SGN, we crawled our way into HCMC's best-rated food! #24hrSGNfoodcrawlchallenge Phở Dậu - serving ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/0ZkDXBtT9BI/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/0ZkDXBtT9BI/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/0ZkDXBtT9BI/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/0ZkDXBtT9BI/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/0ZkDXBtT9BI/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Ney Ongpauco",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-12-18T09:40:06Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "2j4kf46mwRBJC6f9FC1S1YPOpqE",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "qVZHT7lpxvU"
+      },
+      "snippet": {
+        "publishedAt": "2025-10-21T11:01:37Z",
+        "channelId": "UCb6GaNeS_31flLKeZE2HMXw",
+        "title": "This is the REAL Saigon District 1 🇻🇳| An Authentic Saigon Food &amp; Cafe Tour",
+        "description": "Everyone knows Ho Chi Minh City's District 1 as the tourist center, but what do the locals really do here? In this video, I'm skipping ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/qVZHT7lpxvU/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/qVZHT7lpxvU/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/qVZHT7lpxvU/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/qVZHT7lpxvU/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/qVZHT7lpxvU/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Ted Aroi",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-10-21T11:01:37Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "ppDqYndMiEzPlv-_JNKKgz5WiJQ",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "fWPMkYjLnNU"
+      },
+      "snippet": {
+        "publishedAt": "2025-12-14T04:34:12Z",
+        "channelId": "UC-wFYRrJc-tM30lGuG257rg",
+        "title": "Saigon Centre Food Court Walk 4K | Level 5 | Christmas Morning Vibes | 13 Dec 2025",
+        "description": "Enjoy a calm 4K walk through the Level 5 food court at Saigon Centre, filmed on 13 December 2025 at 10:11 AM. This upper-level ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/fWPMkYjLnNU/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/fWPMkYjLnNU/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/fWPMkYjLnNU/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/fWPMkYjLnNU/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/fWPMkYjLnNU/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "timestamp walk",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-12-14T04:34:12Z"
+      }
+    }
+  ]
+}

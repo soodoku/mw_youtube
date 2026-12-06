@@ -36,8 +36,15 @@ def snapshot(folder, name, resource, params):
         with urlopen(req, timeout=45) as resp:
             data = json.load(resp)
     except HTTPError as exc:
+        try:
+            error = json.loads(exc.read()).get("error", {})
+            reasons = [item.get("reason", "") for item in error.get("errors", [])]
+            detail = error.get("message", "")[:400]
+            detail = " ".join([*reasons, detail]).replace(key, "[redacted]")
+        except (ValueError, AttributeError):
+            detail = ""
         raise SystemExit(
-            f"{name}: YouTube HTTP {exc.code}; saved requests can be resumed."
+            f"{name}: YouTube HTTP {exc.code} {detail}; saved requests can be resumed."
         ) from None
     if not isinstance(data.get("items"), list):
         raise ValueError(f"Invalid response for {name}; no checkpoint written")

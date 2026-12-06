@@ -1,0 +1,1109 @@
+{
+  "resource": "search",
+  "params": {
+    "part": "snippet",
+    "type": "video",
+    "order": "relevance",
+    "regionCode": "GB",
+    "safeSearch": "moderate",
+    "maxResults": 25,
+    "q": "London food stall",
+    "relevanceLanguage": "en",
+    "videoDuration": "medium",
+    "publishedAfter": "2025-01-01T00:00:00Z",
+    "publishedBefore": "2025-03-31T23:59:59Z"
+  },
+  "retrieved_utc": "2026-12-06T05:29:34.835655+00:00",
+  "items": [
+    {
+      "kind": "youtube#searchResult",
+      "etag": "xgbtck2j-oGnQDHmOkcV6SZ1Db8",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "s5d7fixs3sU"
+      },
+      "snippet": {
+        "publishedAt": "2025-03-17T03:26:51Z",
+        "channelId": "UC-p_YEaF3-cLUAmYuUOpgqA",
+        "title": "15 INSANELY Good Restaurants in London (on a Budget!)",
+        "description": "Looking for the best budget-friendly restaurants in London? From hidden gems to street food hotspots, we've rounded up 15 ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/s5d7fixs3sU/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/s5d7fixs3sU/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/s5d7fixs3sU/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/s5d7fixs3sU/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/s5d7fixs3sU/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Travels Unfiltered",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-03-17T03:26:51Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "C7OMAxXrEW-SrfvJiQqkWr053do",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "pb_JsRRyiMA"
+      },
+      "snippet": {
+        "publishedAt": "2025-03-17T03:00:50Z",
+        "channelId": "UCTP2_Bz93MBU3HdQwXQXtQA",
+        "title": "Paneer Masala Dosa | Thali Box | Samosa Chaat | Indian Street Food in London | by &quot;Bombay Chaat Box&quot;",
+        "description": "This stall reminds me of the reason that I go out onto the streets - it's in the eager anticipation and hope that I'll perhaps come ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/pb_JsRRyiMA/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/pb_JsRRyiMA/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/pb_JsRRyiMA/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/pb_JsRRyiMA/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/pb_JsRRyiMA/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Travels in India, London & the UK",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-03-17T03:00:50Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "vUIjAMd0yr7lbV7-rksWgpTThZg",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "heFuVJ7O4_Q"
+      },
+      "snippet": {
+        "publishedAt": "2025-01-12T05:30:16Z",
+        "channelId": "UC6iLyY1mEkw4zyeaHRvu3fw",
+        "title": "I Tried the Food from EVERY Stall at Broadway Market | London Walk",
+        "description": "Broadway Market: https://maps.app.goo.gl/T1v9nq8A58onDecv6 Join me on a gastronomic journey as I embark on a culinary ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/heFuVJ7O4_Q/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/heFuVJ7O4_Q/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/heFuVJ7O4_Q/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/heFuVJ7O4_Q/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/heFuVJ7O4_Q/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Travelling Munchies",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-01-12T05:30:16Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "BHva_ZC5wOywy--zCfyezKSP5Zk",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "bHlizeOo0LU"
+      },
+      "snippet": {
+        "publishedAt": "2025-03-26T03:29:26Z",
+        "channelId": "UCAhrnLhcjoowmO9qmCJuLIg",
+        "title": "Ramadan - East London Mosque Whitechapel Street food - Market Stall Roza Iftar Haleem - Sylheti",
+        "description": "Ramadan - East London Mosque Whitechapel Street food - Market Stall Roza Iftar Haleem - Sylheti DinewithWahid Fasting ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/bHlizeOo0LU/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/bHlizeOo0LU/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/bHlizeOo0LU/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/bHlizeOo0LU/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          }
+        },
+        "channelTitle": "Dinewith-Wahid",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-03-26T03:29:26Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "UwDMZdsMI7cUbn9M2Cc5nmY_810",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "L7w68oMqvk8"
+      },
+      "snippet": {
+        "publishedAt": "2025-03-25T09:59:26Z",
+        "channelId": "UCHlyAg6cE1n8nHdAAmar0zg",
+        "title": "THE FOOD IN BIRMINGHAM IS ACTUALLY INSANE",
+        "description": "Scran Away Episode #3 - Birmingham City If you enjoy this video, please give it a like, comment where I should go next, and ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/L7w68oMqvk8/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/L7w68oMqvk8/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/L7w68oMqvk8/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/L7w68oMqvk8/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/L7w68oMqvk8/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Only Scrans",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-03-25T09:59:26Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "RmmoPOuDueHO9xhAdg3iS_BxUQE",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "VNJcOvIngPQ"
+      },
+      "snippet": {
+        "publishedAt": "2025-03-15T13:00:45Z",
+        "channelId": "UCp__zVFfebnYljawVbZQhqQ",
+        "title": "Inside The 1 Man Pizza Shop Making 150 Pizzas A Night",
+        "description": "Thanks for watching! In this video we explore the story of Edge Pizza in Plymouth, MA. Where the company is designed to have 1 ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/VNJcOvIngPQ/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/VNJcOvIngPQ/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/VNJcOvIngPQ/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/VNJcOvIngPQ/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/VNJcOvIngPQ/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Shane Uriot",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-03-15T13:00:45Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "4I7x7aT0W4xdR5MXd8Vgez9y6no",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "LJhTBMxWQtY"
+      },
+      "snippet": {
+        "publishedAt": "2025-02-24T18:10:05Z",
+        "channelId": "UC0NBsFubVfkZNnj37i-8dBA",
+        "title": "I Review LONDON&#39;S MOST EXPENSIVE PUB - This Was UNBELIEVABLE!",
+        "description": "I'm in Chelsea today and I've taken a visit to the Cadogan Arms which is a pub on the edge of some of the UK's most expensive ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/LJhTBMxWQtY/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/LJhTBMxWQtY/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/LJhTBMxWQtY/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/LJhTBMxWQtY/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/LJhTBMxWQtY/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Gary Eats ",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-02-24T18:10:05Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "1QtrUVaOLfV8dd1Ndjd4yHIZFTY",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "W0BCzKM_eBY"
+      },
+      "snippet": {
+        "publishedAt": "2025-01-27T00:30:14Z",
+        "channelId": "UCy-Ik5yZcqYxFKnLL_qyYsA",
+        "title": "Exploring the Ultimate Food Experience at Westfield London Food Court! (Telugu Vlog)",
+        "description": "Join me as I dive into the vibrant and diverse food scene at the Westfield Food Court in London! Whether you're craving ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/W0BCzKM_eBY/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/W0BCzKM_eBY/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/W0BCzKM_eBY/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/W0BCzKM_eBY/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/W0BCzKM_eBY/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Vibrant Vasavi",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-01-27T00:30:14Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "SzqceaMolZPUqWIgPQ_rqywhAng",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "njOwB9bKNq0"
+      },
+      "snippet": {
+        "publishedAt": "2025-02-12T17:01:06Z",
+        "channelId": "UC6qg_3i2166WHtWDC4YB0UA",
+        "title": "14 HUGE mistakes tourists always make in London",
+        "description": "DON'T do this in 2025! RECOMMENDED PLACES TO STAY 07:40 - The Ritz: https://go.stay22.com/ifTLPDnk60 08:15 ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/njOwB9bKNq0/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/njOwB9bKNq0/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/njOwB9bKNq0/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/njOwB9bKNq0/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/njOwB9bKNq0/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Claire's Footsteps",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-02-12T17:01:06Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "hyI3GtUOGUHjrzvJOpfWC2lY7vI",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "3tEsnya_uZs"
+      },
+      "snippet": {
+        "publishedAt": "2025-03-03T21:17:09Z",
+        "channelId": "UCxH12tSiXAE8d5qB0vOT7yA",
+        "title": "What $100 In NYC&#39;s Chinatown Gets You!",
+        "description": "Come along with Jack's Dining Room to try the Top-5 best restaurants in NYC's Chinatown! Shop the new merch: ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/3tEsnya_uZs/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/3tEsnya_uZs/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/3tEsnya_uZs/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/3tEsnya_uZs/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/3tEsnya_uZs/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "fhd": {
+            "url": "https://i.ytimg.com/vi/3tEsnya_uZs/fhddefault.jpg",
+            "width": 1920,
+            "height": 1080
+          }
+        },
+        "channelTitle": "Jack's Dining Room ",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-03-03T21:17:09Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "1ksz4lbit8dgZD6lg-h6t5GKQ2Q",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "Ee8NvI_zOfs"
+      },
+      "snippet": {
+        "publishedAt": "2025-03-05T17:20:00Z",
+        "channelId": "UCY4KO2xXlgIwOD2DRf25lkA",
+        "title": "THE WORST GOOGLE REVIEW RESTAURANT In Brighton!",
+        "description": "In today's video I am still in Brighton - and find the worst Google review restaurant in the city I can find. It's on the pier, and might be ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/Ee8NvI_zOfs/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/Ee8NvI_zOfs/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/Ee8NvI_zOfs/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/Ee8NvI_zOfs/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/Ee8NvI_zOfs/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Greeno Eats",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-03-05T17:20:00Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "JgIpfhpKPqZBrr_jChVLrDcqbgA",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "qpz31pHf_uI"
+      },
+      "snippet": {
+        "publishedAt": "2025-03-25T16:00:12Z",
+        "channelId": "UCbpMy0Fg74eXXkvxJrtEn3w",
+        "title": "Chefs Try the Top 7 Foods at Taiwan’s Busiest Night Market | Street Eats | Bon Appétit",
+        "description": "Today, Bon Appétit joins chefs Lucas Sin and Eric Sze in Keelung as they eat their way through an iconic Taiwanese night market ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/qpz31pHf_uI/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/qpz31pHf_uI/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/qpz31pHf_uI/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/qpz31pHf_uI/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/qpz31pHf_uI/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Bon Appétit",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-03-25T16:00:12Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "LuKHqlZYLStYpFbgHM3pRItjraw",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "Bo17z5eNbR0"
+      },
+      "snippet": {
+        "publishedAt": "2025-02-11T06:02:53Z",
+        "channelId": "UChVlIL_bI6_HOkIp37e9ICQ",
+        "title": "KAIN TAYO at London Bang Bang Oriental Food Court",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/Bo17z5eNbR0/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/Bo17z5eNbR0/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/Bo17z5eNbR0/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/Bo17z5eNbR0/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/Bo17z5eNbR0/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Bibi Carms",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-02-11T06:02:53Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "CeWeJr_8DNxvmRPsoj8oiJCv_O0",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "EUhHpvZC8-M"
+      },
+      "snippet": {
+        "publishedAt": "2025-03-24T20:09:16Z",
+        "channelId": "UCXIcSysyD3eL5VSHLSnbjsA",
+        "title": "the food court...trafford centre. manchester",
+        "description": "a look inside the trafford centre manchester . at the food court.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/EUhHpvZC8-M/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/EUhHpvZC8-M/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/EUhHpvZC8-M/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/EUhHpvZC8-M/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          }
+        },
+        "channelTitle": "urban streets uk",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-03-24T20:09:16Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "seCmAbLiLSjvXsqZx6i67M8cQ8Y",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "fboTnYeQZn0"
+      },
+      "snippet": {
+        "publishedAt": "2025-01-05T12:00:49Z",
+        "channelId": "UCm3uwvJw2KHp4aWRjj_IWTQ",
+        "title": "Secret Late Night Food Spots You Won&#39;t Believe! 😱",
+        "description": "whats cookin, good lookin I post reviews of new products in the food industry and also do fun and quircky challenges. Press the ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/fboTnYeQZn0/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/fboTnYeQZn0/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/fboTnYeQZn0/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/fboTnYeQZn0/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/fboTnYeQZn0/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "So Saute",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-01-05T12:00:49Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "vs5nF5q-KqFRpxRSUlX24uosuJg",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "AWwJfQwBn7c"
+      },
+      "snippet": {
+        "publishedAt": "2025-01-20T08:55:10Z",
+        "channelId": "UCtp2qN_rVR_kmCgzO9CnUmw",
+        "title": "How to Start a Business, Shop, or Food Stall in UK as an International Student | Step-by-Step Guide!",
+        "description": "How to Start a Business, Shop, or Food Stall in UK as an International Student | Step-by-Step Guide! Register For a Personalized ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/AWwJfQwBn7c/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/AWwJfQwBn7c/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/AWwJfQwBn7c/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/AWwJfQwBn7c/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          }
+        },
+        "channelTitle": "Yash Dua",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-01-20T08:55:10Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "HuB_BC-KbG6dw61WqlXFJIdVT5g",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "-xLpsFvCUak"
+      },
+      "snippet": {
+        "publishedAt": "2025-01-10T13:12:50Z",
+        "channelId": "UCZE_XnY_UazcRILVru7znDw",
+        "title": "I Tried The Best Shawarma In Dubai",
+        "description": "Shawarma's = https://instagram.com/khalidalameri https://facebook.com/khalidalameri.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/-xLpsFvCUak/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/-xLpsFvCUak/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/-xLpsFvCUak/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/-xLpsFvCUak/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/-xLpsFvCUak/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Khalid Al Ameri",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-01-10T13:12:50Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "S6RTvxCZhPWx_JAZ_tCvPaOT3B0",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "7WB2qpTV404"
+      },
+      "snippet": {
+        "publishedAt": "2025-03-15T14:00:16Z",
+        "channelId": "UCH5_L3ytGbBziX0CLuYdQ1Q",
+        "title": "How This NYC Dosa Pop-Up Brings in $15K/Month | On The Side",
+        "description": "Husband and wife team Swetha and Venkat Raju started a South Indian dosa pop-up in Brooklyn, New York while juggling ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/7WB2qpTV404/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/7WB2qpTV404/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/7WB2qpTV404/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/7WB2qpTV404/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/7WB2qpTV404/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "CNBC Make It",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-03-15T14:00:16Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "-0VZK3Q6iihEiQyj8fGliUAarWY",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "GUSRCIDQaYY"
+      },
+      "snippet": {
+        "publishedAt": "2025-02-24T14:00:29Z",
+        "channelId": "UCRzPUBhXUZHclB7B5bURFXw",
+        "title": "How Magnus McKellar Created a Jerk Chicken Empire in NYC — The Experts",
+        "description": "Jamrock Jerk in NYC goes through over 9000 pounds of chicken each week to create its famous Jerked Chicken dish. Owned by ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/GUSRCIDQaYY/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/GUSRCIDQaYY/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/GUSRCIDQaYY/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/GUSRCIDQaYY/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/GUSRCIDQaYY/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Eater",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-02-24T14:00:29Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "uMNB0p2jxiuVleWxt7mgG8vqjxI",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "kQ--T5Z3W64"
+      },
+      "snippet": {
+        "publishedAt": "2025-02-18T18:10:03Z",
+        "channelId": "UC0NBsFubVfkZNnj37i-8dBA",
+        "title": "I Review BURGER KING - Is It A MAJOR RIP OFF?",
+        "description": "Not another fast food review Gary!? Yes, I'm at Burger King today. It's been a long while since I've had Burger King and taking a ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/kQ--T5Z3W64/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/kQ--T5Z3W64/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/kQ--T5Z3W64/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/kQ--T5Z3W64/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/kQ--T5Z3W64/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Gary Eats ",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-02-18T18:10:03Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "LvRmj33KAub7_ecIEIHPKAQPmMo",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "CX30nlWGeeU"
+      },
+      "snippet": {
+        "publishedAt": "2025-01-13T13:35:28Z",
+        "channelId": "UCbMfP2sWn7WFGnwq5JyNKww",
+        "title": "Bakery life- 24hrs in my little bakery",
+        "description": "Hi! My name's Kitty I'm a 20 yr old completely self taught baker (who doesn't really know what she's doing most of the time) but just ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/CX30nlWGeeU/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/CX30nlWGeeU/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/CX30nlWGeeU/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/CX30nlWGeeU/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/CX30nlWGeeU/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "kittytaitbaker",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-01-13T13:35:28Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "I193nTiQWyly4vMbJi5DqspY_ec",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "ANUuUlyJc-Y"
+      },
+      "snippet": {
+        "publishedAt": "2025-01-19T14:15:00Z",
+        "channelId": "UCw8_bi1G4duPevdfktipGOA",
+        "title": "Inside London Heathrow Airport (LHR) Terminal 5",
+        "description": "A tour of London Heathrow Airport Terminal 5. Terminal 5 is the primary hub for British Airways. Whether you're a frequent traveler ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/ANUuUlyJc-Y/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/ANUuUlyJc-Y/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/ANUuUlyJc-Y/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/ANUuUlyJc-Y/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/ANUuUlyJc-Y/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Yellow Productions",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-01-19T14:15:00Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "OCHK-LzBd0EtXhmGKyafKgiPlGI",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "Z7WTcS0yRRw"
+      },
+      "snippet": {
+        "publishedAt": "2025-02-22T14:00:41Z",
+        "channelId": "UC93iVjVDI3-XvHmtpNslMrw",
+        "title": "Come with us on a street food tour through Europe! | Part 2",
+        "description": "Are you a street food lover? Europe offers you a wide range of special treats for a quick bite. Crispy fries? Best in Belgium!",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/Z7WTcS0yRRw/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/Z7WTcS0yRRw/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/Z7WTcS0yRRw/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/Z7WTcS0yRRw/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/Z7WTcS0yRRw/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "DW Food",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-02-22T14:00:41Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "94bj_OOKjdjrZHSxCW_zc48a5lI",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "YgHrdC6ciAk"
+      },
+      "snippet": {
+        "publishedAt": "2025-02-13T18:10:07Z",
+        "channelId": "UC0NBsFubVfkZNnj37i-8dBA",
+        "title": "I Review The CHEAPEST FISH &amp; CHIPS In The SOUTH! £6.50!",
+        "description": "I'm in Molesey today and I've found which could be the cheapest fish and chips in the south of the country. £6.50 is excellent value ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/YgHrdC6ciAk/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/YgHrdC6ciAk/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/YgHrdC6ciAk/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/YgHrdC6ciAk/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/YgHrdC6ciAk/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Gary Eats ",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-02-13T18:10:07Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "HnvfI_Xvsd7DdB263tHKqB7ns34",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "a8GFAgljWRc"
+      },
+      "snippet": {
+        "publishedAt": "2025-03-02T02:27:27Z",
+        "channelId": "UCVSx3y-fbFMatAwJYYSNA5g",
+        "title": "WE&#39;RE OPEN!! | Starting a Cafe at 19",
+        "description": "Hope ya'll enjoy :) More content on my insta and tiktok @homeboy.co #coffeeshop #cafe #smallbusiness #entrepreneurship.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/a8GFAgljWRc/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/a8GFAgljWRc/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/a8GFAgljWRc/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/a8GFAgljWRc/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/a8GFAgljWRc/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "tommy oswald",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-03-02T02:27:27Z"
+      }
+    }
+  ]
+}

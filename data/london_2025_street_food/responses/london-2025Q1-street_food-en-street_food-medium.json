@@ -1,0 +1,1119 @@
+{
+  "resource": "search",
+  "params": {
+    "part": "snippet",
+    "type": "video",
+    "order": "relevance",
+    "regionCode": "GB",
+    "safeSearch": "moderate",
+    "maxResults": 25,
+    "q": "London street food",
+    "relevanceLanguage": "en",
+    "videoDuration": "medium",
+    "publishedAfter": "2025-01-01T00:00:00Z",
+    "publishedBefore": "2025-03-31T23:59:59Z"
+  },
+  "retrieved_utc": "2026-12-06T05:29:33.605593+00:00",
+  "items": [
+    {
+      "kind": "youtube#searchResult",
+      "etag": "LaVvdSUQTcAMFcA8kgm7VDmtXe0",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "feDaYCOrnWI"
+      },
+      "snippet": {
+        "publishedAt": "2025-01-27T13:56:47Z",
+        "channelId": "UCx2dN6eNQNNjA8aJ6TElW5A",
+        "title": "I Found London&#39;s Cheapest Indian Restaurant (only has 1 table!)",
+        "description": "In today's episode we explore some of the best cheap eats in Shoreditch, East London, including some secret gems not seen on ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/feDaYCOrnWI/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/feDaYCOrnWI/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/feDaYCOrnWI/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/feDaYCOrnWI/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/feDaYCOrnWI/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Robbie Thompson",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-01-27T13:56:47Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "pUm56SOrM5zZ3ztm5fJDoEz8aB0",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "zi-UK4hPJgc"
+      },
+      "snippet": {
+        "publishedAt": "2025-02-17T15:00:48Z",
+        "channelId": "UCx2dN6eNQNNjA8aJ6TElW5A",
+        "title": "The Cheapest Kebab in London! TOOTING Hidden Spots",
+        "description": "In today's episode we find the cheapest lamb kebab wrap in London, explore Tooting Broadway Market PLUS find one of the best ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/zi-UK4hPJgc/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/zi-UK4hPJgc/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/zi-UK4hPJgc/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/zi-UK4hPJgc/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/zi-UK4hPJgc/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Robbie Thompson",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-02-17T15:00:48Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "C7OMAxXrEW-SrfvJiQqkWr053do",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "pb_JsRRyiMA"
+      },
+      "snippet": {
+        "publishedAt": "2025-03-17T03:00:50Z",
+        "channelId": "UCTP2_Bz93MBU3HdQwXQXtQA",
+        "title": "Paneer Masala Dosa | Thali Box | Samosa Chaat | Indian Street Food in London | by &quot;Bombay Chaat Box&quot;",
+        "description": "This stall reminds me of the reason that I go out onto the streets - it's in the eager anticipation and hope that I'll perhaps come ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/pb_JsRRyiMA/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/pb_JsRRyiMA/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/pb_JsRRyiMA/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/pb_JsRRyiMA/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/pb_JsRRyiMA/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Travels in India, London & the UK",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-03-17T03:00:50Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "s_n6zOa3YO-_BqLMY1m2z2Dm0D0",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "ozWDi_7fEao"
+      },
+      "snippet": {
+        "publishedAt": "2025-01-13T19:00:36Z",
+        "channelId": "UCx2dN6eNQNNjA8aJ6TElW5A",
+        "title": "5 Biblical British Street Foods | 8hrs in London",
+        "description": "In today's episode we look to disprove some negative global connotations that the UK doesn't own any great British street foods.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/ozWDi_7fEao/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/ozWDi_7fEao/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/ozWDi_7fEao/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/ozWDi_7fEao/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/ozWDi_7fEao/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Robbie Thompson",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-01-13T19:00:36Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "sswuaDKBtFRfTPlKPkD-1rCqI8E",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "uOcSkytH5ZU"
+      },
+      "snippet": {
+        "publishedAt": "2025-02-04T12:32:28Z",
+        "channelId": "UCx2dN6eNQNNjA8aJ6TElW5A",
+        "title": "Hidden Bakeries &amp; Hole-in-Wall Spots | DALSTON, London",
+        "description": "In today's episode we explore some of the best cheap eats, secret spots and hidden gems in DALSTON, East London, including ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/uOcSkytH5ZU/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/uOcSkytH5ZU/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/uOcSkytH5ZU/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/uOcSkytH5ZU/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/uOcSkytH5ZU/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Robbie Thompson",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-02-04T12:32:28Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "jxGAFpjM7NzBAZAVqEMhHSEz41I",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "2LXwUb7bT0I"
+      },
+      "snippet": {
+        "publishedAt": "2025-01-30T19:15:00Z",
+        "channelId": "UC6-9G8E9ZSE9t99iFBXvCYA",
+        "title": "London City Vlog 🇬🇧☕️ get some *STREET FOOD!* / Camden market, borough market, jelly cat, harrods ✨",
+        "description": "I'm back with a new London vlog! ☕️ Look forward to an episode full of shopping, taste tests, food, city vibes, London tea ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/2LXwUb7bT0I/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/2LXwUb7bT0I/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/2LXwUb7bT0I/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/2LXwUb7bT0I/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/2LXwUb7bT0I/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Jacky Sparks",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-01-30T19:15:00Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "sj4EN75hTZ5ZTLTPSpWGRr3SxaA",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "D5IrW80PWcs"
+      },
+      "snippet": {
+        "publishedAt": "2025-01-06T19:00:12Z",
+        "channelId": "UCx2dN6eNQNNjA8aJ6TElW5A",
+        "title": "5 London Street Foods for Under £4 | Part 2: Rapid Tour of Finsbury Park",
+        "description": "In today's episode I think I might just have found the cheapest meal in London, as well as the best meal for under £4. Join me on ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/D5IrW80PWcs/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/D5IrW80PWcs/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/D5IrW80PWcs/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/D5IrW80PWcs/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/D5IrW80PWcs/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Robbie Thompson",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-01-06T19:00:12Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "2vPB8DctaTKBL5P17Y53A9mEn0A",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "XI7Ay1seCWY"
+      },
+      "snippet": {
+        "publishedAt": "2025-01-19T16:00:29Z",
+        "channelId": "UCkyKxRgeTHBx80XY3-KFJ5A",
+        "title": "Afro BRAZILIAN Street Food in London | AKARA Restaurant Review",
+        "description": "Join me as I visit Akara, a unique Nigerian-Brazilian fusion restaurant that's taking traditional flavors to a whole new level!",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/XI7Ay1seCWY/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/XI7Ay1seCWY/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/XI7Ay1seCWY/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/XI7Ay1seCWY/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/XI7Ay1seCWY/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "This Food Bangz",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-01-19T16:00:29Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "xgbtck2j-oGnQDHmOkcV6SZ1Db8",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "s5d7fixs3sU"
+      },
+      "snippet": {
+        "publishedAt": "2025-03-17T03:26:51Z",
+        "channelId": "UC-p_YEaF3-cLUAmYuUOpgqA",
+        "title": "15 INSANELY Good Restaurants in London (on a Budget!)",
+        "description": "Looking for the best budget-friendly restaurants in London? From hidden gems to street food hotspots, we've rounded up 15 ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/s5d7fixs3sU/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/s5d7fixs3sU/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/s5d7fixs3sU/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/s5d7fixs3sU/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/s5d7fixs3sU/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Travels Unfiltered",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-03-17T03:26:51Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "Cj0hv9JVWt3K9PtnpDuzKIsD_WQ",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "EjGXAumgAgk"
+      },
+      "snippet": {
+        "publishedAt": "2025-01-28T16:00:06Z",
+        "channelId": "UC_9fQaxR7lCcfzcmQy7GjfQ",
+        "title": "London’s Most Popular Pub: How The Devonshire Serves 500+ DAILY with a Former 3-MICHELIN STAR Chef",
+        "description": "Join a Former Michelin-star chef Ashley Palmer-Watts at The Devonshire, one of London's most popular pubs, for an exclusive ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/EjGXAumgAgk/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/EjGXAumgAgk/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/EjGXAumgAgk/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/EjGXAumgAgk/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/EjGXAumgAgk/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "The Staff Canteen",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-01-28T16:00:06Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "MIMKw2q91ILsRwhMGw-KVqmXj3o",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "DeQ0oEtaQM0"
+      },
+      "snippet": {
+        "publishedAt": "2025-01-08T03:37:03Z",
+        "channelId": "UCoc6QtnbBC58eOSe6riOk0Q",
+        "title": "Uxbridge Street Food 🍔 | London Food Vlog 2025",
+        "description": "Exploring Uxbridge Street Food — fresh flavours, live cooking, snacks, desserts & real London food vibes! LIKE ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/DeQ0oEtaQM0/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/DeQ0oEtaQM0/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/DeQ0oEtaQM0/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/DeQ0oEtaQM0/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/DeQ0oEtaQM0/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Jawad Vlogs",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-01-08T03:37:03Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "jwsEFGSFRQEgxxUY_IU8OL7m9ks",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "wok7_kkdL0s"
+      },
+      "snippet": {
+        "publishedAt": "2025-02-12T18:08:39Z",
+        "channelId": "UCUo0n8E9syq7T9PkQJ0j5Cg",
+        "title": "a week in london | best food spots, afternoon tea, borough market, sight-seeing",
+        "description": "hi friends, we have made it to london!! it's my first time in the UK and i'm finally here to celebrate my friend's birthday. we're ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/wok7_kkdL0s/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/wok7_kkdL0s/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/wok7_kkdL0s/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/wok7_kkdL0s/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/wok7_kkdL0s/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "carrieln",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-02-12T18:08:39Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "J6kB8NMh2iiukZh7dkp2omfzfbk",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "Ez6QJvOn1Es"
+      },
+      "snippet": {
+        "publishedAt": "2025-02-06T18:10:07Z",
+        "channelId": "UC0NBsFubVfkZNnj37i-8dBA",
+        "title": "I Review LONDON&#39;S BEST SPICEBAG!",
+        "description": "I'm back in London today and in particular, Tower Hill. I'm here to try a famous Irish fast food 'dish' and it's known as the Spicebag.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/Ez6QJvOn1Es/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/Ez6QJvOn1Es/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/Ez6QJvOn1Es/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/Ez6QJvOn1Es/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/Ez6QJvOn1Es/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Gary Eats ",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-02-06T18:10:07Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "VikAjoRAOZvrFtUxa9GFclXYhpc",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "d3QC9yT3Wc0"
+      },
+      "snippet": {
+        "publishedAt": "2025-02-27T11:30:19Z",
+        "channelId": "UChWdr4j-TOfgkie4DqgdG9A",
+        "title": "Is This the Best Halal Buffet in London? | Royal Nawab Review 2025",
+        "description": "We visited Royal Nawab in London and shared our experience with you in this vlog.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/d3QC9yT3Wc0/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/d3QC9yT3Wc0/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/d3QC9yT3Wc0/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/d3QC9yT3Wc0/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/d3QC9yT3Wc0/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Eshaal's Life Adventures",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-02-27T11:30:19Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "g91CONxHRWgTrUdANBj65Y8SDDE",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "t93DcJYuwrA"
+      },
+      "snippet": {
+        "publishedAt": "2025-03-04T15:52:52Z",
+        "channelId": "UCxZYu7EIBV48Z9zz67NUiIQ",
+        "title": "Authentic Uzbek Street Food in London???",
+        "description": "I head to Oshpaz in London for authentic Uzbek street food and delve into the traditional Uzbek rice dish Plov as well as Lag-man, ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/t93DcJYuwrA/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/t93DcJYuwrA/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/t93DcJYuwrA/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/t93DcJYuwrA/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/t93DcJYuwrA/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "TravelDog | Food and Travel",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-03-04T15:52:52Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "vUsY40ChNKlgoQKyoXBJusU6SSU",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "kLaUef-jLr8"
+      },
+      "snippet": {
+        "publishedAt": "2025-03-06T15:15:05Z",
+        "channelId": "UCnB5HTIi44wDBD56KeT2hNA",
+        "title": "I thought British Food Was Boring, Boy was I wrong!",
+        "description": "They said British food was boring, but I discovered the truth! Join me as I unlock the hidden gems of UK cuisine, and learn to cook ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/kLaUef-jLr8/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/kLaUef-jLr8/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/kLaUef-jLr8/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/kLaUef-jLr8/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/kLaUef-jLr8/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Guga",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-03-06T15:15:05Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "xoL4HtfeBvZyRT9Ieug9vHY7tJk",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "c5V8AB4KZaA"
+      },
+      "snippet": {
+        "publishedAt": "2025-02-15T13:15:07Z",
+        "channelId": "UCwshLGzqZO9p3vm4ODyWCbA",
+        "title": "[4K] Locals Secret: London’s BUSIEST EAT STREET 🍔 🇬🇧  | London UK",
+        "description": "Filmed in January 2025. Temperature: 6.5C | 52F Fully shot in 4K HDR Leather Lane, Near Holborn, London ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/c5V8AB4KZaA/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/c5V8AB4KZaA/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/c5V8AB4KZaA/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/c5V8AB4KZaA/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/c5V8AB4KZaA/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "London Street Walk Tours",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-02-15T13:15:07Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "YkA3wogxOhEUuL-D9Q0W_c7QzFY",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "uYEAFVPFu-o"
+      },
+      "snippet": {
+        "publishedAt": "2025-03-10T11:51:04Z",
+        "channelId": "UCzkbYgunawxhY1DjxBqTgVQ",
+        "title": "All london Street food leather Lane",
+        "description": "Buying street food in Camden variety and choices Shop my Amazon store: https://www.amazon.co.uk/shop/teeali.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/uYEAFVPFu-o/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/uYEAFVPFu-o/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/uYEAFVPFu-o/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/uYEAFVPFu-o/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/uYEAFVPFu-o/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Tee Ali",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-03-10T11:51:04Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "rl09JQWFyU087EAGi3fVzU4zdEQ",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "j2qrGdcApr8"
+      },
+      "snippet": {
+        "publishedAt": "2025-01-28T10:35:00Z",
+        "channelId": "UC907ZQxZbx9zYr22u-Nw7ZA",
+        "title": "🇬🇧London Street Food 😋| The most Popular BOROUGH MARKET in UK | #boroughmarket #streetfood",
+        "description": "London Street Food | The most Popular BOROUGH MARKET in UK | #boroughmarket #streetfood . . . street food,london street ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/j2qrGdcApr8/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/j2qrGdcApr8/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/j2qrGdcApr8/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/j2qrGdcApr8/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/j2qrGdcApr8/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Foodie Maabeta ",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-01-28T10:35:00Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "7VLMEtZfPXdKuO5aCbIRjXhOg20",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "jMQkPYgs4IU"
+      },
+      "snippet": {
+        "publishedAt": "2025-02-16T03:31:29Z",
+        "channelId": "UCafJV2dgvIHYxjKb4GJpV7w",
+        "title": "Tasting London’s Best Street Foods",
+        "description": "Borough Market, London – One of the best food destinations in the world! In this video, we take you on a complete tour of ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/jMQkPYgs4IU/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/jMQkPYgs4IU/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/jMQkPYgs4IU/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/jMQkPYgs4IU/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/jMQkPYgs4IU/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "The Traveller Eye",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-02-16T03:31:29Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "SzqceaMolZPUqWIgPQ_rqywhAng",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "njOwB9bKNq0"
+      },
+      "snippet": {
+        "publishedAt": "2025-02-12T17:01:06Z",
+        "channelId": "UC6qg_3i2166WHtWDC4YB0UA",
+        "title": "14 HUGE mistakes tourists always make in London",
+        "description": "DON'T do this in 2025! RECOMMENDED PLACES TO STAY 07:40 - The Ritz: https://go.stay22.com/ifTLPDnk60 08:15 ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/njOwB9bKNq0/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/njOwB9bKNq0/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/njOwB9bKNq0/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/njOwB9bKNq0/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/njOwB9bKNq0/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Claire's Footsteps",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-02-12T17:01:06Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "opdmiLNk86GcegINDmzT4wbsTNg",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "XM2jhJVz7ys"
+      },
+      "snippet": {
+        "publishedAt": "2025-03-30T17:00:27Z",
+        "channelId": "UCgs1d1DNlexrzXxsV6M2U5A",
+        "title": "I Just Ate the BEST Street Food in London! (My First EVER 10/10!) | Poor Boys, Kingston Upon Thames",
+        "description": "Ever had a brisket donut? Neither had I until today—and my life might never be the same again! Join me on a flavour-packed ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/XM2jhJVz7ys/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/XM2jhJVz7ys/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/XM2jhJVz7ys/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/XM2jhJVz7ys/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/XM2jhJVz7ys/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Vanlife Eats",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-03-30T17:00:27Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "G93hkHFlxAu0-jSg5r_PNKsMYPk",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "-KP9vRUaTJ8"
+      },
+      "snippet": {
+        "publishedAt": "2025-01-26T18:00:00Z",
+        "channelId": "UCov0eMiyMj37dVVMnb79CDg",
+        "title": "Top Street Markets in London for Foodies",
+        "description": "Dive into the vibrant world of London's street markets with our latest video, \"The Best Street Markets in London for Food Lovers\"!",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/-KP9vRUaTJ8/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/-KP9vRUaTJ8/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/-KP9vRUaTJ8/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/-KP9vRUaTJ8/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/-KP9vRUaTJ8/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Uplifted Minds Official",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-01-26T18:00:00Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "L1WKf1xzmcrT2IkYXovad9SMvgU",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "0LN3A3CjCOo"
+      },
+      "snippet": {
+        "publishedAt": "2025-02-26T11:30:00Z",
+        "channelId": "UCA8DJgOQSLT9DqW2DSr_Nfg",
+        "title": "London Food Tour: Maltby Street Market vs. Portobello Road Market Which One Is Better? | 4K HDR",
+        "description": "maltby #portobello #londonstreetfood Join us on an unforgettable London food tour as we explore two of the city's most iconic ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/0LN3A3CjCOo/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/0LN3A3CjCOo/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/0LN3A3CjCOo/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/0LN3A3CjCOo/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/0LN3A3CjCOo/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Mez Walks",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-02-26T11:30:00Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "JwvM23M3sabbWx4ATwdK2Q0DHBM",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "GXmZ2xHptN4"
+      },
+      "snippet": {
+        "publishedAt": "2025-03-15T20:00:13Z",
+        "channelId": "UCXSmVDK_Ws5NYyShdKlyt8w",
+        "title": "A rainy weekend in London | the best pop-ups and street food  🌧️☂️",
+        "description": "Hi, and welcome to Episode 4 of Healing Journeys! Join me for a chilled weekend in London as we explore central London, visit ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/GXmZ2xHptN4/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/GXmZ2xHptN4/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/GXmZ2xHptN4/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/GXmZ2xHptN4/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/GXmZ2xHptN4/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "away with manni",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-03-15T20:00:13Z"
+      }
+    }
+  ]
+}

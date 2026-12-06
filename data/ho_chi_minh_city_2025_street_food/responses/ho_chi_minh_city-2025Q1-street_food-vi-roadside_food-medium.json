@@ -1,0 +1,1114 @@
+{
+  "resource": "search",
+  "params": {
+    "part": "snippet",
+    "type": "video",
+    "order": "relevance",
+    "regionCode": "VN",
+    "safeSearch": "moderate",
+    "maxResults": 25,
+    "q": "quán ăn vỉa hè Sài Gòn",
+    "relevanceLanguage": "vi",
+    "videoDuration": "medium",
+    "publishedAfter": "2025-01-01T00:00:00Z",
+    "publishedBefore": "2025-03-31T23:59:59Z"
+  },
+  "retrieved_utc": "2026-12-06T05:29:01.399086+00:00",
+  "items": [
+    {
+      "kind": "youtube#searchResult",
+      "etag": "c6bvXNp2pIbqYjmKlFWhblUUnvk",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "2XvjM0zq2pA"
+      },
+      "snippet": {
+        "publishedAt": "2025-02-09T05:00:06Z",
+        "channelId": "UCJCnC5EapfakOjAbzd-rKGA",
+        "title": "8 Món Ăn Vỉa Hè &quot;Đắt Nhất&quot; Việt Nam - Chỉ &quot;Đại Gia&quot; Mới Dám Ăn Thường Xuyên",
+        "description": "Khi nhắc đến ẩm thực vỉa hè Việt Nam, chúng ta thường nghĩ ngay đến những món ăn ngon, bổ, rẻ. Vậy các bạn nghĩ sao nếu ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/2XvjM0zq2pA/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/2XvjM0zq2pA/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/2XvjM0zq2pA/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/2XvjM0zq2pA/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/2XvjM0zq2pA/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "TOP 1 Khám Phá",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-02-09T05:00:06Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "ALi87-Kh3iX0N4InUgGakJa4Ebo",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "gCIjW1fJGe0"
+      },
+      "snippet": {
+        "publishedAt": "2025-03-30T04:58:13Z",
+        "channelId": "UCONojYxqNuHhMoQCRyhGvUQ",
+        "title": "Xuất hiện hàng cơm tấm đông kín khách ở vỉa hè Sài Gòn, không phải ai cũng biết",
+        "description": "Xuất hiện hàng cơm tấm đông kín khách ở vỉa hè Sài Gòn, không phải ai cũng biết Địa Chỉ: 229 Đ. Tùng Thiện Vương,Quận 8,TP.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/gCIjW1fJGe0/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/gCIjW1fJGe0/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/gCIjW1fJGe0/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/gCIjW1fJGe0/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/gCIjW1fJGe0/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Ăn Vặt Sài Gòn Và Du Lịch",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-03-30T04:58:13Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "UbJraUZs12vU4Osh19KULbrMxZI",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "w_iQ8yI01LY"
+      },
+      "snippet": {
+        "publishedAt": "2025-03-04T06:00:19Z",
+        "channelId": "UCONojYxqNuHhMoQCRyhGvUQ",
+        "title": "Đây là nơi bán gỏi tai heo đông khách ở vỉa hè Sài Gòn",
+        "description": "Đây là nơi bán gỏi tai heo đông khách ở vỉa hè Sài Gòn Địa Chỉ: 61 Công chúa Ngọc Hân,phường 13,quận 11,TP.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/w_iQ8yI01LY/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/w_iQ8yI01LY/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/w_iQ8yI01LY/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/w_iQ8yI01LY/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/w_iQ8yI01LY/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Ăn Vặt Sài Gòn Và Du Lịch",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-03-04T06:00:19Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "efzba8q0ljDfvFS-KfV_10FdJ-w",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "-5XBTVHunIo"
+      },
+      "snippet": {
+        "publishedAt": "2025-02-19T12:00:00Z",
+        "channelId": "UCaaPXM5X3Y-JYRje_AsE7nw",
+        "title": "Kỳ lạ khách TỰ TRẢ TIỀN, THỐI TIỀN ở xe phở, bún bò, hủ tiếu vỉa hè Sài Gòn",
+        "description": "Xe bán bánh canh, hủ tiếu, bò viên, bún bò Huế, phở tái, bún măng, miến, canh bún của chị Dung trên đường Nguyễn Đình ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/-5XBTVHunIo/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/-5XBTVHunIo/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/-5XBTVHunIo/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/-5XBTVHunIo/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/-5XBTVHunIo/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Sài Gòn Dễ Thương",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-02-19T12:00:00Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "5jJCKnWHMq57xxuJrP2ThFZVrzQ",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "--8jKdNk3XI"
+      },
+      "snippet": {
+        "publishedAt": "2025-01-31T01:00:00Z",
+        "channelId": "UCUqbIKXuWUkBOoojXgvvOuA",
+        "title": "Top 7 quán ăn ngon Hà Nội được yêu thích nhất",
+        "description": "Top 7 quán ăn ngon Hà Nội được yêu thích nhất 1. Bánh mì que Hải Phòng thương hiệu Tâm Cook Nhắc đến thương hiệu bánh ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/--8jKdNk3XI/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/--8jKdNk3XI/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/--8jKdNk3XI/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/--8jKdNk3XI/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/--8jKdNk3XI/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Tâm Cook Official",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-01-31T01:00:00Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "p5VULozyysKK17AcPEaixXlc6SU",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "_0fpfVrHNqk"
+      },
+      "snippet": {
+        "publishedAt": "2025-03-31T04:00:29Z",
+        "channelId": "UCxlnQoGCnXv63n19C_UOIww",
+        "title": "Gia truyền 3 đời MÂM CHÈ 16 món bán hơn 1000 chén mỗi ngày, người người Sài Gòn ai ai cũng biết",
+        "description": "https://youtu.be/-qhIQhSL0y8 https://youtu.be/ai-SDSL7y5I https://youtu.be/Litu50rQ-Vw Địa chỉ : Chè Mâm Khánh Vy Chung ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/_0fpfVrHNqk/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/_0fpfVrHNqk/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/_0fpfVrHNqk/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/_0fpfVrHNqk/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/_0fpfVrHNqk/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Địa điểm ăn uống",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-03-31T04:00:29Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "zePWwE_1gVzl0b8JZOr6gWSDx6s",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "TlZe2IwjJjs"
+      },
+      "snippet": {
+        "publishedAt": "2025-02-08T12:00:38Z",
+        "channelId": "UCaaPXM5X3Y-JYRje_AsE7nw",
+        "title": "Bà chủ gánh BÚN THỊT NƯỚNG CỦ KIỆU vỉa hè Sài Gòn tiết lộ BÍ QUYẾT khiến ai ăn cũng ghiền",
+        "description": "Tô bún thịt nướng củ kiệu ở vỉa hè Sài Gòn ngon trứ danh mà ai ăn một lần đều muốn quay lại ăn thêm lần nữa. Hãy nghe bà chủ ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/TlZe2IwjJjs/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/TlZe2IwjJjs/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/TlZe2IwjJjs/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/TlZe2IwjJjs/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/TlZe2IwjJjs/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Sài Gòn Dễ Thương",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-02-08T12:00:38Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "hFvB6HYYEQwMyAjprkD_86SpcMs",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "QSbAN7MecoU"
+      },
+      "snippet": {
+        "publishedAt": "2025-02-19T09:00:34Z",
+        "channelId": "UCSY_QOgMxu2OsGpaMGwtNEQ",
+        "title": "Sài Gòn: Khám Phá món Giò Heo Giả Cầy của người Hoa, tiệm Hủ Tiếu Mì lâu đời khu Chợ Lớn.",
+        "description": "vuonganhphat #hutieumi Hủ Tiếu Mì Giò Heo ĐC: 67 Bình Tây, Phường 1, Quận 6 Giờ bán: 6h00-16h00.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/QSbAN7MecoU/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/QSbAN7MecoU/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/QSbAN7MecoU/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/QSbAN7MecoU/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/QSbAN7MecoU/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Vương Anh Phát Sài Gòn",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-02-19T09:00:34Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "qFkVDfwc-z1tYt__SpCw1ILH5wA",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "d_L4NphzR3I"
+      },
+      "snippet": {
+        "publishedAt": "2025-03-23T12:00:53Z",
+        "channelId": "UCaaPXM5X3Y-JYRje_AsE7nw",
+        "title": "Có gì ở quán HỦ TIẾU MÌ CÁ hơn 60 năm lúc nào cũng đông khách ở Sài Gòn?",
+        "description": "Quán HỦ TIẾU MÌ CÁ ở địa chỉ 101 THÁI PHIÊN, quận 11, TP.HCM là quán ăn gia truyền hơn 60 năm của người Hoa, sáng nào ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/d_L4NphzR3I/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/d_L4NphzR3I/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/d_L4NphzR3I/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/d_L4NphzR3I/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/d_L4NphzR3I/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Sài Gòn Dễ Thương",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-03-23T12:00:53Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "OCKhPXarP5UIR6RD2ZlVDI12imw",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "guTAagpEk7w"
+      },
+      "snippet": {
+        "publishedAt": "2025-03-21T12:00:57Z",
+        "channelId": "UCaaPXM5X3Y-JYRje_AsE7nw",
+        "title": "Vì sao quán BÚN NEM NƯỚNG KHỔNG LỒ Sài Gòn luôn tấp nập khách như trẩy hội?",
+        "description": "Quán BÚN NEM NƯỚNG CHẢ GIÒ siêu to khổng lồ ở 626 đường Bà Hạt quận 10, TP.HCM của cô Hạnh có tuổi đời được 25 ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/guTAagpEk7w/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/guTAagpEk7w/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/guTAagpEk7w/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/guTAagpEk7w/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/guTAagpEk7w/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Sài Gòn Dễ Thương",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-03-21T12:00:57Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "ky84S9loiZnKMBh9LYnOPD3eFE4",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "jhXG8TqP-0o"
+      },
+      "snippet": {
+        "publishedAt": "2025-03-21T11:27:00Z",
+        "channelId": "UCyWXz-EfyRWDn7H2LYW1aGw",
+        "title": "Quán BÚN CÁ SỨA Cực Ngon Giá Bình Dân Được Người Lao Động Đến Ăn Đông Nghẹt Trên Vỉa Hè Sài Gòn",
+        "description": "hà gia TV #ẩm_thực_đường_phố​ #ẩm_thực_sài_gòn​ #food​ #vietnam_street_food​ #món_ngon​ #bánh_mì​ ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/jhXG8TqP-0o/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/jhXG8TqP-0o/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/jhXG8TqP-0o/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/jhXG8TqP-0o/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/jhXG8TqP-0o/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Hà Gia TV",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-03-21T11:27:00Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "qw29yBQLTb3S8w2IM4GbhZSIqO0",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "XEbLwN3s2e8"
+      },
+      "snippet": {
+        "publishedAt": "2025-02-27T12:00:45Z",
+        "channelId": "UCaaPXM5X3Y-JYRje_AsE7nw",
+        "title": "Phát hiện quán bún bò Huế CỰC NGON ở quận 1 Sài Gòn, không gian chill, thoáng mát",
+        "description": "Quán BÚN BÒ gốc Huế của CÔ HƯƠNG ở đường TRẦN QUÝ KHOÁCH, Quận 1, TPHCM hơn 20 năm với vị ngon đậm đà, ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/XEbLwN3s2e8/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/XEbLwN3s2e8/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/XEbLwN3s2e8/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/XEbLwN3s2e8/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/XEbLwN3s2e8/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Sài Gòn Dễ Thương",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-02-27T12:00:45Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "X0f_IMSPuAoUzNz4p8vX_UMbBgA",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "S7ieEvTEf9Y"
+      },
+      "snippet": {
+        "publishedAt": "2025-03-19T04:00:31Z",
+        "channelId": "UCxlnQoGCnXv63n19C_UOIww",
+        "title": "Ghé quận 5 ăn GÀ ÁC TIỀM vừa ngon vừa bổ, quán lâu đời nổi tiếng Sài Gòn khách đông nghịt",
+        "description": "https://youtu.be/-qhIQhSL0y8 https://youtu.be/ai-SDSL7y5I https://youtu.be/Litu50rQ-Vw Địa chỉ : DƯƠNG THÀNH QUÁN - HỒNG ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/S7ieEvTEf9Y/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/S7ieEvTEf9Y/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/S7ieEvTEf9Y/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/S7ieEvTEf9Y/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/S7ieEvTEf9Y/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Địa điểm ăn uống",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-03-19T04:00:31Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "XFayPJ-v-yGRq-J6NWRaFnklaIM",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "ewKeQGsOYvc"
+      },
+      "snippet": {
+        "publishedAt": "2025-03-28T09:52:52Z",
+        "channelId": "UCG3ezzRO9nJ72Pfe72_OqdA",
+        "title": "Khâm phục chị gái một mình làm nguyên xe bánh bán kiếm sống trên vỉa hè Sài Gòn",
+        "description": "phố_bụi #ẩm_thực_đường_phố #ẩm_thực_sài_gòn #food #vietnam_street_food #món_ngon #bánh_mì #vietnam_food. Xe bánh ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/ewKeQGsOYvc/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/ewKeQGsOYvc/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/ewKeQGsOYvc/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/ewKeQGsOYvc/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/ewKeQGsOYvc/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Phố Bụi",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-03-28T09:52:52Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "Fr_K_a7XB3hmte9JftcFfDO5s2I",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "tm2pcWugYIs"
+      },
+      "snippet": {
+        "publishedAt": "2025-02-21T21:21:25Z",
+        "channelId": "UCezXykRqSNLh879-PA5rxPg",
+        "title": "Sài Gòn Bún Mọc Full Topping Vỉa Hè Thơm Ngon Lạ Miệng | Quan Cảnh Đường Phố Hàng Quán Tối 20.2.2025",
+        "description": "Dạ em xin chào Cô Chú Anh Chị và Các Bạn.Ủng hộ kênh Cô Chú Anh Chị và Các Bạn xem video nhớ bấm đăng ký (miễn phí) ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/tm2pcWugYIs/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/tm2pcWugYIs/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/tm2pcWugYIs/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/tm2pcWugYIs/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/tm2pcWugYIs/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Đèn Dầu Sài Gòn ",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-02-21T21:21:25Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "zHi3j8Y_JWjBAAYYw1zlyNkCjws",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "NttwhDyb_8c"
+      },
+      "snippet": {
+        "publishedAt": "2025-03-03T04:00:13Z",
+        "channelId": "UCxlnQoGCnXv63n19C_UOIww",
+        "title": "Chiều lòng khách nhất quán BÚN BÒ HUẾ có hơn 10 loại Topping gọi gì cũng có, vị chuẩn gu Sài Gòn",
+        "description": "https://youtu.be/8ctptnxP59Q https://youtu.be/Litu50rQ-Vw https://youtu.be/5f-93Mbu9S4 Địa chỉ : BÚN BÒ O BEM 17 Đình ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/NttwhDyb_8c/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/NttwhDyb_8c/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/NttwhDyb_8c/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/NttwhDyb_8c/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          }
+        },
+        "channelTitle": "Địa điểm ăn uống",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-03-03T04:00:13Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "uv-LtBZa42g9czHvK2BdSNoDfUQ",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "5426zclmoac"
+      },
+      "snippet": {
+        "publishedAt": "2025-02-04T09:00:09Z",
+        "channelId": "UCSY_QOgMxu2OsGpaMGwtNEQ",
+        "title": "Sài Gòn: Hủ tiếu mì Người Hoa chỉ 35K núp hẻm quận 11 | Thập Cẩm, Bò Kho, Cháo Lòng, Bún Riêu.",
+        "description": "vuonganhphat #monnguoihoa #hutieumi Hủ Tiếu 377 - Minh Phụng (Hủ Tiếu Bà Mai) ĐC: 377/18 Minh Phụng P.10 Q.11 Giờ ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/5426zclmoac/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/5426zclmoac/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/5426zclmoac/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/5426zclmoac/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/5426zclmoac/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Vương Anh Phát Sài Gòn",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-02-04T09:00:09Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "UYJd5QkXTlTsPVpzRwRbQdQXlCY",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "AE83_QWqClE"
+      },
+      "snippet": {
+        "publishedAt": "2025-02-20T12:00:12Z",
+        "channelId": "UCaaPXM5X3Y-JYRje_AsE7nw",
+        "title": "Xe BÚN GẠO giữa KHU ĐẤT VÀNG Sài Gòn, khách ăn đông nghẹt vì NGON, RẺ",
+        "description": "Xe bún gạo, hủ tiếu, bánh canh ở góc đường Nguyễn Công Trứ - Nguyễn Thái Học, quận 1 được mệnh danh là khu đất vàng của ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/AE83_QWqClE/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/AE83_QWqClE/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/AE83_QWqClE/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/AE83_QWqClE/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/AE83_QWqClE/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Sài Gòn Dễ Thương",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-02-20T12:00:12Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "PzPE-_hsnUaAZUbN4TcCfe7UTPc",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "zllv8zgibh8"
+      },
+      "snippet": {
+        "publishedAt": "2025-03-31T12:01:18Z",
+        "channelId": "UCO7z2KP1s11qgC8kSbNcEdw",
+        "title": "Bún thịt nướng vỉa hè 70k/tô ngay trung tâm Sài Gòn giành cho khách du lịch - Vi Na TV",
+        "description": "Bún thịt nướng vỉa hè 70k/tô ngay trung tâm Sài Gòn - Vi Na TV - Địa chỉ: Số 1, Nguyễn Trung Trực, P. Bến Thành, Q.1 - Thời gian: ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/zllv8zgibh8/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/zllv8zgibh8/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/zllv8zgibh8/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/zllv8zgibh8/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/zllv8zgibh8/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Vi Na TV",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-03-31T12:01:18Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "9a8pa9JaHILo5Uy6_4mY4fw_aog",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "6afgAqC-_2s"
+      },
+      "snippet": {
+        "publishedAt": "2025-01-13T12:00:06Z",
+        "channelId": "UCc_6df5P1a87HTpC-5DJDxg",
+        "title": "Quán Hủ Tiếu Gõ Siêu Ngon Siêu Rẻ Giá Chỉ 20k Ở Phan Văn Trị Bình Thạnh Sài Gòn Lúc Nào Cũng Đông",
+        "description": "Hủ tiếu gõ Phan Văn Trị Địa chỉ: 231 Phan Văn Trị P.11 Bình Thạnh Giờ bán: Buổi tối Là một món ăn nổi tiếng với hương vị đậm ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/6afgAqC-_2s/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/6afgAqC-_2s/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/6afgAqC-_2s/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/6afgAqC-_2s/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/6afgAqC-_2s/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "PogoDooTV",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-01-13T12:00:06Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "W7Vp83b_C_CrBS_da7ya06vHEH0",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "PlBrKqthaXo"
+      },
+      "snippet": {
+        "publishedAt": "2025-02-22T09:00:34Z",
+        "channelId": "UCdG7HvfkDR4uAYl7lEDS_Wg",
+        "title": "ĐÀ NẴNG ĂN GÌ? TOP 15 Quán Ăn Ngon Nhất Định Bạn Nên Thử Khi Du Lịch Đà Nẵng 2025",
+        "description": "Du lịch Đà Nẵng hay ở Đà Nẵng lâu năm mà chưa ăn thử những quán này là một thiếu sót đó nghen! Cẩm nang du lịch Đà Nẵng ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/PlBrKqthaXo/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/PlBrKqthaXo/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/PlBrKqthaXo/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/PlBrKqthaXo/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/PlBrKqthaXo/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Đà Nẵng Phố ",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-02-22T09:00:34Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "jU-Jf4hU1kI-UtMDRy9V8SJKAOc",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "bmFjfzWA_jM"
+      },
+      "snippet": {
+        "publishedAt": "2025-03-13T09:00:49Z",
+        "channelId": "UCSY_QOgMxu2OsGpaMGwtNEQ",
+        "title": "Sài Gòn: Thưởng thức tiệc 10 món tại nhà hàng Ái Huê 2 cùng Gia Đình | Bồ Cô Quay, Súp Bong Bóng Cá.",
+        "description": "vuonganhphat #monnguoihoa #tiecgiadinh Nhà Hàng Ái Huê 2 ĐC: 338 Trần Hưng Đạo, P.11, Q.5. Thời gian: 7:00 - 13:30 ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/bmFjfzWA_jM/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/bmFjfzWA_jM/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/bmFjfzWA_jM/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/bmFjfzWA_jM/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/bmFjfzWA_jM/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Vương Anh Phát Sài Gòn",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-03-13T09:00:49Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "_M1RlDt-PeGspb3VhuRyXzCFSMk",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "iFdhYc2RD40"
+      },
+      "snippet": {
+        "publishedAt": "2025-02-21T12:01:09Z",
+        "channelId": "UCaaPXM5X3Y-JYRje_AsE7nw",
+        "title": "CƠM TẤM Mai nổi tiếng HƠN 40 NĂM nhờ bí quyết ướp miếng SƯỜN KHỦNG nhiều người ghiền || Sài Gòn",
+        "description": "Quán cơm tấm Mai ở 129 Đoàn Văn Bơ, quận 4 nổi tiếng với nhiều món ngon: sườn cốt lết, ba rọi chiên, sườn que nướng nước ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/iFdhYc2RD40/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/iFdhYc2RD40/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/iFdhYc2RD40/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/iFdhYc2RD40/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/iFdhYc2RD40/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Sài Gòn Dễ Thương",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-02-21T12:01:09Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "u8U8ahsC1DQAKANXJURMh991zfs",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "CVUvVEDdkk0"
+      },
+      "snippet": {
+        "publishedAt": "2025-01-17T01:00:43Z",
+        "channelId": "UCHOZR3MVBk3DsqHQ9v_XTXA",
+        "title": "Ai Ngờ Thành Phố New York Lại Có Cảnh Này!! Nằm Mơ Cũng Nghĩ Không Ra. ",
+        "description": "Bún Đậu Mắm Tôm Lề Đường Ở Mỹ (New York). Người Việt Ở Mỹ. #summervacation #nyc My family vacationed in New York city ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/CVUvVEDdkk0/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/CVUvVEDdkk0/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/CVUvVEDdkk0/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/CVUvVEDdkk0/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/CVUvVEDdkk0/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Phat Virginia",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-01-17T01:00:43Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "JihsyihJGlYf9M4uYSBsoESxaYw",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "qj7FIcDBn6g"
+      },
+      "snippet": {
+        "publishedAt": "2025-02-17T13:33:53Z",
+        "channelId": "UCf1rUAOWMEumtWmdf9vu8kQ",
+        "title": "NGỒI UỐNG BIA Ở VỈA HÈ SÀI GÒN CẢM GIÁC SẼ NHƯ THẾ NÀO?",
+        "description": "Sài Gòn về đêm, cái không khí nhộn nhịp, tiếng cụng ly “zô 100%” hòa cùng những câu chuyện rôm rả – đó chính là văn hóa bia ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/qj7FIcDBn6g/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/qj7FIcDBn6g/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/qj7FIcDBn6g/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/qj7FIcDBn6g/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/qj7FIcDBn6g/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Tây Núi Thành",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-02-17T13:33:53Z"
+      }
+    }
+  ]
+}
