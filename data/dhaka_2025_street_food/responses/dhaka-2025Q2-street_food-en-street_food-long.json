@@ -1,0 +1,1114 @@
+{
+  "resource": "search",
+  "params": {
+    "part": "snippet",
+    "type": "video",
+    "order": "relevance",
+    "regionCode": "BD",
+    "safeSearch": "moderate",
+    "maxResults": 25,
+    "q": "Dhaka street food",
+    "relevanceLanguage": "en",
+    "videoDuration": "long",
+    "publishedAfter": "2025-04-01T00:00:00Z",
+    "publishedBefore": "2025-06-30T23:59:59Z"
+  },
+  "retrieved_utc": "2026-12-06T10:48:43.341651+00:00",
+  "items": [
+    {
+      "kind": "youtube#searchResult",
+      "etag": "cPp1xsQww7v_UK2sViXWakREWm0",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "SN-_56f7dK0"
+      },
+      "snippet": {
+        "publishedAt": "2025-05-13T07:00:23Z",
+        "channelId": "UCrv27X4vzPsJOJ-3mNX5msw",
+        "title": "TOP 6 STREET FOOD IN BANGLADESH You Won&#39;t Believe ! WORLD&#39;S POPULAR STREET FOOD VIDEOS COMPILATION",
+        "description": "TOP 6 STREET FOOD IN BANGLADESH You Won't Believe ! WORLD'S POPULAR STREET FOOD VIDEOS COMPILATION.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/SN-_56f7dK0/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/SN-_56f7dK0/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/SN-_56f7dK0/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/SN-_56f7dK0/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/SN-_56f7dK0/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Tasty Twesty Foods",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-05-13T07:00:23Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "nlr1yvljiD_Je1iucgh_DloJkFk",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "qvq_wI0BHfo"
+      },
+      "snippet": {
+        "publishedAt": "2025-06-18T07:00:48Z",
+        "channelId": "UCrv27X4vzPsJOJ-3mNX5msw",
+        "title": "BANGLADESH&#39;S POPULAR STREET FOOD VIDEOS COMPILATION Special Foods Collection from Best of Best Food",
+        "description": "BANGLADESH'S POPULAR STREET FOOD VIDEOS COMPILATION Special Foods Collection from Best of Best Food .popular ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/qvq_wI0BHfo/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/qvq_wI0BHfo/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/qvq_wI0BHfo/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/qvq_wI0BHfo/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/qvq_wI0BHfo/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Tasty Twesty Foods",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-06-18T07:00:48Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "023zoLHhqukHWbp_tWpZNvE01BA",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "5J9OquGN-30"
+      },
+      "snippet": {
+        "publishedAt": "2025-05-31T14:00:15Z",
+        "channelId": "UCF4i1I5FTl0e5c2pindvKgQ",
+        "title": "Paris Road in Bangladesh 😱 Trying Street Food and Famous Dharmotola Malai Cha #jessore",
+        "description": "Join me for a casual food walk through Paris Road in Jessore — a place full of flavor, energy, and local charm. I tasted a variety of ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/5J9OquGN-30/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/5J9OquGN-30/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/5J9OquGN-30/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/5J9OquGN-30/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/5J9OquGN-30/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Robina Maroof ",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-05-31T14:00:15Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "_xUKzpbUGKiHEqPiLLnAAZIk7MU",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "WhHvBNnG3j8"
+      },
+      "snippet": {
+        "publishedAt": "2025-06-17T06:35:36Z",
+        "channelId": "UCQexaAjPn3-1MCE4DmBK3Tg",
+        "title": "Mini Pakistan in Bangladesh | Cooking Tehari In Dhaka Bangladesh | Pakistan ❤️ Bangladesh | BD Food",
+        "description": "Mini Pakistan in Bangladesh | Cooking Tehari In Dhaka Bangladesh | Pakistan ❤️ Bangladesh | BD Food | Mubashir Saddique ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/WhHvBNnG3j8/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/WhHvBNnG3j8/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/WhHvBNnG3j8/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/WhHvBNnG3j8/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/WhHvBNnG3j8/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Village Food Secrets",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-06-17T06:35:36Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "rLAsON9hZ7i1gl4_ayZypXYnxAs",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "vMSdQQHNTGE"
+      },
+      "snippet": {
+        "publishedAt": "2025-05-17T07:00:53Z",
+        "channelId": "UC-uwguDW4NVcbrteg7ab0vQ",
+        "title": "🇧🇩 Dhaka, Bangladesh: Real Traditional Market Where Locals Shop",
+        "description": "Explore a real traditional haat in Dhaka, Bangladesh — a busy local market full of sounds, colors and daily life. Walk through ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/vMSdQQHNTGE/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/vMSdQQHNTGE/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/vMSdQQHNTGE/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/vMSdQQHNTGE/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/vMSdQQHNTGE/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Through Streets & Tastes",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-05-17T07:00:53Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "tPjfvEnl0uPv7nTiPIZbyYhtXjA",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "D9uQ1CZHieQ"
+      },
+      "snippet": {
+        "publishedAt": "2025-04-23T07:00:24Z",
+        "channelId": "UCrv27X4vzPsJOJ-3mNX5msw",
+        "title": "Bangladeshi Summer Special Most Popular street food  5 Top Food in Bangladesh ! Bengali Tasty Food",
+        "description": "Most Popular street food in Bangladesh. Delicious street food of Dhaka City in Bangladesh. Bangladeshi Summer Special Most ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/D9uQ1CZHieQ/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/D9uQ1CZHieQ/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/D9uQ1CZHieQ/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/D9uQ1CZHieQ/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/D9uQ1CZHieQ/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Tasty Twesty Foods",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-04-23T07:00:24Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "UOxTzaIp35IAtfhvRmopglG59vg",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "mtKMcA8ME-k"
+      },
+      "snippet": {
+        "publishedAt": "2025-05-01T07:00:52Z",
+        "channelId": "UCR9-c_ryeb4OM_I3c3zUFYw",
+        "title": "৩০০ ফিটে &quot;হাঁসের মাংস&quot; বিক্রি করে জায়গা জমি কিনে ফেলছেন ভাইরাল শাকিলা 👍",
+        "description": "৩০০ ফিটে \"হাঁসের মাংস\" বিক্রি করে জায়গা জমি কিনে ফেলছেন ভাইরাল ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/mtKMcA8ME-k/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/mtKMcA8ME-k/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/mtKMcA8ME-k/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/mtKMcA8ME-k/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/mtKMcA8ME-k/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Bangladeshi Food Reviewer",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-05-01T07:00:52Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "sDa7-4DukzB3wry0-Jw-GHu0F4s",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "WNodS-aHaac"
+      },
+      "snippet": {
+        "publishedAt": "2025-06-18T11:00:06Z",
+        "channelId": "UC8XpiWlhDoOnL1NX1u2KBEQ",
+        "title": "🇧🇩 Bangladesh: A Place Women Rarely Visit. Exploring Street Food in Dhaka and Encountering the Un...",
+        "description": "This trip for Navin and his mother wasn't easy, but it was incredibly rewarding! We went on a food hunt in the heart of Dhaka, ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/WNodS-aHaac/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/WNodS-aHaac/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/WNodS-aHaac/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/WNodS-aHaac/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/WNodS-aHaac/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "ปักหมุดชาแนล",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-06-18T11:00:06Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "IiKqnKLDWxBsUlxwHm1iPaf0iws",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "-WEXl09WsrU"
+      },
+      "snippet": {
+        "publishedAt": "2025-05-12T07:00:00Z",
+        "channelId": "UCR9-c_ryeb4OM_I3c3zUFYw",
+        "title": "১২৫০০ টাকায় মিরপুরে আস্তা খাসি বারবিকিউ 🤩 ঢাকার সেরা গরুর তিল্লি কাবাব 🔥 পেশাওয়ারী নল্লী &amp; বিফ 👍",
+        "description": "১২৫০০ টাকায় মিরপুরে আস্তা খাসি বারবিকিউ ঢাকার সেরা গরুর তিল্লি ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/-WEXl09WsrU/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/-WEXl09WsrU/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/-WEXl09WsrU/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/-WEXl09WsrU/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/-WEXl09WsrU/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Bangladeshi Food Reviewer",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-05-12T07:00:00Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "4ThyEB_fNDW25OP4zPAqJ08-DgM",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "e2Aof6F5Tp0"
+      },
+      "snippet": {
+        "publishedAt": "2025-04-24T06:05:01Z",
+        "channelId": "UCVaYXkclP-qp2tVneNJ_M4g",
+        "title": "Special Peshawari Siri Paye Recipe | Peshawari Head and Legs Making Process -Paye Nashta Street Food",
+        "description": "Discover the authentic Special Peshawari Siri Paye Recipe, a traditional breakfast delicacy from the heart of Peshawar, Pakistan.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/e2Aof6F5Tp0/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/e2Aof6F5Tp0/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/e2Aof6F5Tp0/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/e2Aof6F5Tp0/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/e2Aof6F5Tp0/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Foodies PK",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-04-24T06:05:01Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "SKroqeGwxESNFKjuKlAHjNgVWLM",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "83WrSzpWSMc"
+      },
+      "snippet": {
+        "publishedAt": "2025-06-24T13:00:29Z",
+        "channelId": "UCt8NJjYKc2aT3T0TnbcWxSw",
+        "title": "New Food Street at DHA, Karachi | Dubai Vibes in Pakistan | Street Food in Style",
+        "description": "Zia Tabarak visits Karachi's newest food sensation — Creek Walk Food Street in DHA Phase 8 — and it's nothing short of a food ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/83WrSzpWSMc/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/83WrSzpWSMc/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/83WrSzpWSMc/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/83WrSzpWSMc/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/83WrSzpWSMc/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Street Food PK",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-06-24T13:00:29Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "FW236YHkSRIVZHzx9EvZWP8KDEQ",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "estZyBKxgxg"
+      },
+      "snippet": {
+        "publishedAt": "2025-05-19T22:30:06Z",
+        "channelId": "UC6kYKSV7MojjTYYvC18WYmg",
+        "title": "Recap 2024 | Dhaka Delicious Food | Street Food | Food On The Way",
+        "description": "Recap 2024 | Dhaka Delicious Food | Street Food | Food On The Way Food On The Way Subscribe Now: Food On The Way ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/estZyBKxgxg/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/estZyBKxgxg/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/estZyBKxgxg/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/estZyBKxgxg/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/estZyBKxgxg/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Food On The Way",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-05-19T22:30:06Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "oOLGcv40e1hJUbOYylzfgHL2C8U",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "BfdGbwXhPcI"
+      },
+      "snippet": {
+        "publishedAt": "2025-05-23T17:00:20Z",
+        "channelId": "UCKlET6nkHSKNWef97D_UBkQ",
+        "title": "Explore Bangladesh with me | UK to Dhaka to try the best food Bangladesh offers! Ep1",
+        "description": "In this episode I will be travelling to Bangladesh via Saudia airways I will be documenting my travel experience with the airline.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/BfdGbwXhPcI/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/BfdGbwXhPcI/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/BfdGbwXhPcI/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/BfdGbwXhPcI/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/BfdGbwXhPcI/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Latifs Inspired",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-05-23T17:00:20Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "6E4vkG2gcN8915CzdnL8z-g8WPM",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "guECXniURlU"
+      },
+      "snippet": {
+        "publishedAt": "2025-05-20T17:58:07Z",
+        "channelId": "UCsth9JigBmRG_7sFBnXTvzw",
+        "title": "The Ultimate Turkish Kebab Experience! INSANE Street food tours",
+        "description": "Get ready to dive into the rich and fiery world of Turkish kebabs like never before! In this video, we visit a local restaurant that ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/guECXniURlU/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/guECXniURlU/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/guECXniURlU/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/guECXniURlU/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/guECXniURlU/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Street Food Tours",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-05-20T17:58:07Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "JNLonTuK3rK_oGYhM_PsMQulchU",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "Sur-Z0B2nvE"
+      },
+      "snippet": {
+        "publishedAt": "2025-06-03T08:00:27Z",
+        "channelId": "UCe4gm8VLGL8BLvv_bgiN04g",
+        "title": "Old Dhaka Blew Our Minds 🇧🇩 (Didn&#39;t Expect This)",
+        "description": "Dhaka, Bangladesh Old Dhaka doesn't waste time. One moment you're weaving through traffic, the next you're in the thick of ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/Sur-Z0B2nvE/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/Sur-Z0B2nvE/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/Sur-Z0B2nvE/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/Sur-Z0B2nvE/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/Sur-Z0B2nvE/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Jack Aynsley Travel",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-06-03T08:00:27Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "3jkzwmJbu0mHsLKSUaoJjoTtWqE",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "SiQWOVKjIao"
+      },
+      "snippet": {
+        "publishedAt": "2025-05-25T16:08:15Z",
+        "channelId": "UCxbyDapSavjgvdtpcJ2BJKw",
+        "title": "Trying my Fav TOP 10 Restaurants in Bangladesh (S-Tier)",
+        "description": "This video I would like to think is a bit more personal and made for the people who watched me growing up on this platform.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/SiQWOVKjIao/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/SiQWOVKjIao/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/SiQWOVKjIao/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/SiQWOVKjIao/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/SiQWOVKjIao/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Rafsan TheChotoBhai",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-05-25T16:08:15Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "f6Ze6_3RBPjbBFQm0QmxQ6ceBzg",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "LKxe-fNtSbQ"
+      },
+      "snippet": {
+        "publishedAt": "2025-04-29T07:00:31Z",
+        "channelId": "UCR9-c_ryeb4OM_I3c3zUFYw",
+        "title": "ঢাকায় নবাবী স্পেশাল খাসির কাচ্চি 🤩 ল্যাটকা খিচুড়ি কালাভুনা 🤩 নবাবী তেহারী &amp; ভুনা খিচুড়ি 🔥",
+        "description": "ঢাকায় নবাবী স্পেশাল খাসির কাচ্চি ল্যাটকা খিচুড়ি কালাভুনা ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/LKxe-fNtSbQ/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/LKxe-fNtSbQ/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/LKxe-fNtSbQ/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/LKxe-fNtSbQ/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/LKxe-fNtSbQ/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Bangladeshi Food Reviewer",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-04-29T07:00:31Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "W0P7hRp6qb4H_bXNYM23kJXtyLo",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "21SxwRZqMgI"
+      },
+      "snippet": {
+        "publishedAt": "2025-05-04T04:48:09Z",
+        "channelId": "UClbBUt-hhCRFebjlaw-QhWg",
+        "title": "BEAUTIFUL DHAKA CITY DAILY LIFE MARKET FOOD CULTURE AMAZING UNSSEN WALK TOUR",
+        "description": "BEAUTIFUL DHAKA CITY DAILY LIFE MARKET FOOD CULTURE AMAZING UNSSEN WALK TOUR #dhaka #dhakacity ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/21SxwRZqMgI/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/21SxwRZqMgI/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/21SxwRZqMgI/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/21SxwRZqMgI/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          }
+        },
+        "channelTitle": "DHAKA FOOD WALK",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-05-04T04:48:09Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "XuM3RMwh__fEbpPGc0uqDDYH5H4",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "KDDMJoFCy5o"
+      },
+      "snippet": {
+        "publishedAt": "2025-06-14T07:00:29Z",
+        "channelId": "UCrv27X4vzPsJOJ-3mNX5msw",
+        "title": "Must try Top  5 CHEAPEST BENGALI FOOD ! Bangladeshi street food #AftarnoonTime #Streetfood #Foodie",
+        "description": "Must try Top 5 CHEAPEST BENGALI FOOD ! Bangladeshi street food #AftarnoonTime #Streetfood #foodie #food #streetfood.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/KDDMJoFCy5o/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/KDDMJoFCy5o/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/KDDMJoFCy5o/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/KDDMJoFCy5o/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/KDDMJoFCy5o/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Tasty Twesty Foods",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-06-14T07:00:29Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "N_B4g8mFnvmQoDxFMJtMjmf_pqw",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "InRc6he-A5E"
+      },
+      "snippet": {
+        "publishedAt": "2025-06-19T09:18:16Z",
+        "channelId": "UCj2pAJysjxut2keW8o66jSg",
+        "title": "Ultimate Bangladeshi food tour in Old Dhaka 🇧🇩",
+        "description": "Get SafetyWing nomad insurance here: https://safetywing.com/nomad-insurance/?",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/InRc6he-A5E/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/InRc6he-A5E/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/InRc6he-A5E/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/InRc6he-A5E/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/InRc6he-A5E/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Bevetravels",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-06-19T09:18:16Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "gZ7jsLiDZRYfY7uTc57AFojoE8o",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "ZN0jfOqQzZo"
+      },
+      "snippet": {
+        "publishedAt": "2025-05-10T07:00:37Z",
+        "channelId": "UCR9-c_ryeb4OM_I3c3zUFYw",
+        "title": "৩০০ ফিটের ১ম হোটেলে খেলাম বাহারী ভর্তা ভাজি, শুটকি, কালাভুনা, মেজবান, মাছ ও মাছের ডিম সহ ১৮টি আইটেম!",
+        "description": "৩০০ ফিটের ১ম হোটেলে খেলাম বাহারী ভর্তা ভাজি, শুটকি, কালাভুনা, মেজবান, ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/ZN0jfOqQzZo/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/ZN0jfOqQzZo/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/ZN0jfOqQzZo/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/ZN0jfOqQzZo/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/ZN0jfOqQzZo/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Bangladeshi Food Reviewer",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-05-10T07:00:37Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "nxr7tIFQg37rszPqLnVZ47Tr_2A",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "vQN_efN3Avw"
+      },
+      "snippet": {
+        "publishedAt": "2025-06-22T12:01:43Z",
+        "channelId": "UCF4i1I5FTl0e5c2pindvKgQ",
+        "title": "Kacchi Biryani, Star Kabab &amp; TSC Dhaka University Walk 🇧🇩",
+        "description": "Exploring the flavors and vibes of Dhaka! In this vlog, I went to Old Dhaka to try the famous Kacchi Biryani, had juicy kebabs ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/vQN_efN3Avw/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/vQN_efN3Avw/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/vQN_efN3Avw/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/vQN_efN3Avw/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/vQN_efN3Avw/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Robina Maroof ",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-06-22T12:01:43Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "tuLboX0ZjXnFybB-blvQ7Z4bMKs",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "SfWnX7Cb_1E"
+      },
+      "snippet": {
+        "publishedAt": "2025-05-24T07:00:19Z",
+        "channelId": "UC-uwguDW4NVcbrteg7ab0vQ",
+        "title": "🇧🇩 Dhaka, Bangladesh: Street Life as Locals Live It",
+        "description": "Take a walk through the heart of Dhaka and experience everyday life just as the locals do — raw, vibrant and full of motion.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/SfWnX7Cb_1E/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/SfWnX7Cb_1E/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/SfWnX7Cb_1E/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/SfWnX7Cb_1E/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/SfWnX7Cb_1E/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Through Streets & Tastes",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-05-24T07:00:19Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "h9_zViqvTl8qIux04EDuLALhMrk",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "RKXn-7p7dRo"
+      },
+      "snippet": {
+        "publishedAt": "2025-04-11T12:59:01Z",
+        "channelId": "UCkj1SmNfhyhUDxZO7VvWB0A",
+        "title": "পাকিস্তানি অস্থির নেহারী আর চাপলি কাবাব  🔥 | Best Pakistani Food in Dhaka | Multani Dera - Mirpur",
+        "description": "In this Bangladeshi Food Review, we explored one of the most popular places for Pakistani Food in Dhaka — Multani Dera, ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/RKXn-7p7dRo/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/RKXn-7p7dRo/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/RKXn-7p7dRo/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/RKXn-7p7dRo/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/RKXn-7p7dRo/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Adnan Faruque",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-04-11T12:59:01Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "cSHDycqZuitiHT2q4Q6368ao1wY",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "coOVGgwPBkk"
+      },
+      "snippet": {
+        "publishedAt": "2025-05-22T07:00:07Z",
+        "channelId": "UC6SfrpccCEaCHsvxpXCt5Ng",
+        "title": "5000 KG WORLD BIGGEST GIANT MEAT UZBEK PILAF | UZBEKISTAN MOST POPULAR NATIONAL FOOD UZBEK CUISINE",
+        "description": "5000 KG WORLD BIGGEST GIANT MEAT UZBEK PILAF | UZBEKISTAN MOST POPULAR NATIONAL FOOD UZBEK CUISINE We ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/coOVGgwPBkk/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/coOVGgwPBkk/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/coOVGgwPBkk/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/coOVGgwPBkk/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/coOVGgwPBkk/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Food Stories",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-05-22T07:00:07Z"
+      }
+    }
+  ]
+}

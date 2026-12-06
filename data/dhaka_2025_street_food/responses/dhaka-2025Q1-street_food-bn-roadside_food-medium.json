@@ -1,0 +1,1099 @@
+{
+  "resource": "search",
+  "params": {
+    "part": "snippet",
+    "type": "video",
+    "order": "relevance",
+    "regionCode": "BD",
+    "safeSearch": "moderate",
+    "maxResults": 25,
+    "q": "ঢাকা রাস্তার খাবার",
+    "relevanceLanguage": "bn",
+    "videoDuration": "medium",
+    "publishedAfter": "2025-01-01T00:00:00Z",
+    "publishedBefore": "2025-03-31T23:59:59Z"
+  },
+  "retrieved_utc": "2026-12-06T10:48:41.602593+00:00",
+  "items": [
+    {
+      "kind": "youtube#searchResult",
+      "etag": "pzwRvxhBoxqFuZq4q00MN9F_h9g",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "CUT8YZfzaJ8"
+      },
+      "snippet": {
+        "publishedAt": "2025-01-18T17:00:10Z",
+        "channelId": "UCzsr8qeKprFxV_QcIyVVnvg",
+        "title": "Puran Dhaka। পুরান ঢাকা রাতের নাজিরা বাজার। #olddhaka #streetfood #backdated2.0",
+        "description": "Puran Dhaka। পুরান ঢাকা রাতের নাজিরা বাজার। #olddhaka #streetfood #backdated2.0 old dhaka ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/CUT8YZfzaJ8/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/CUT8YZfzaJ8/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/CUT8YZfzaJ8/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/CUT8YZfzaJ8/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/CUT8YZfzaJ8/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Sharif Explores",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-01-18T17:00:10Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "J66kUv9hkLIoB7FihwExf7zCeGQ",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "GCSTYXQ-vTE"
+      },
+      "snippet": {
+        "publishedAt": "2025-01-28T12:41:48Z",
+        "channelId": "UCt_Dw3Gbxfa7JMQ2gyY7VzQ",
+        "title": "ঢাকার রাস্তায় মজার মজার খাবার | Street Food | Dhanmondi | Food River",
+        "description": "ঢাকার রাস্তায় মজার মজার খাবার | Street Food | Dhanmondi | Food River ঢাকার ব্যস্ততম ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/GCSTYXQ-vTE/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/GCSTYXQ-vTE/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/GCSTYXQ-vTE/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/GCSTYXQ-vTE/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/GCSTYXQ-vTE/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Food River BD",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-01-28T12:41:48Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "Lx3WDqPuyxpYhllvqf3SxJf0vOc",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "-OFornw9NyQ"
+      },
+      "snippet": {
+        "publishedAt": "2025-03-29T13:00:06Z",
+        "channelId": "UCY4GKldwe6pGsbSlE1PlWsw",
+        "title": "২০০ টাকায় খিলগাঁও  ট্রিট ফুড চ্যালেঞ্জ । 200 taka khilgaon street food Challenge",
+        "description": "লোকেশন খিলগাঁও তালতলা ট্রিট ফুড মার্কেট ২০০ টাকায় খিলগাঁও ট্রিট ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/-OFornw9NyQ/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/-OFornw9NyQ/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/-OFornw9NyQ/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/-OFornw9NyQ/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/-OFornw9NyQ/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Alvee From AR Vlogs ",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-03-29T13:00:06Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "-LeFFYB6gJMNC3zkOOnS7lgZXxQ",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "yBZEDNwbRas"
+      },
+      "snippet": {
+        "publishedAt": "2025-01-08T15:09:50Z",
+        "channelId": "UCpe54vlbMhgQyhO-x28XGxg",
+        "title": "ঢাকার রাস্তায় বিয়ে বাড়ির মজার খাবার  কেজি দরে বিক্রি হয় সেই স্বাদ।",
+        "description": "ঢাকার রাস্তায় বিয়ে বাড়ির মজার খাবার কেজি দরে বিক্রি হয় সেই ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/yBZEDNwbRas/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/yBZEDNwbRas/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/yBZEDNwbRas/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/yBZEDNwbRas/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          }
+        },
+        "channelTitle": "Paik bd blogs ",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-01-08T15:09:50Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "gEbCpnjygo0820zQe_5qj7IXFL0",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "4LEmWW8FskQ"
+      },
+      "snippet": {
+        "publishedAt": "2025-01-30T14:22:40Z",
+        "channelId": "UCtqvtAVmad5zywaziN6CbfA",
+        "title": "বিবিএ পাশ আসমা কেন রাস্তায় খাবার বিক্রি করেন? | Ekattor Special",
+        "description": "বিবিএ পাশ আসমা কেন রাস্তায় খাবার বিক্রি করেন? | Ekattor Special #handi #beef #duck ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/4LEmWW8FskQ/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/4LEmWW8FskQ/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/4LEmWW8FskQ/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/4LEmWW8FskQ/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/4LEmWW8FskQ/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Ekattor TV",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-01-30T14:22:40Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "D4T99JJemK5QNOErql_u5wgYHzI",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "rlk_zxtZPWk"
+      },
+      "snippet": {
+        "publishedAt": "2025-01-14T04:11:43Z",
+        "channelId": "UClp18IhNjl_Mh_t70xomxhg",
+        "title": "অদ্ভুত খাবার বিক্রি হয় চীনের রাস্তার দোকান গুলোতে || CHAINA FOOD || কি বিক্রি  হচ্ছে  এসব।",
+        "description": "চীনের রাস্তায় রাস্তায় বিভিন্ন রকমের খাবার পাওয়া যায়, যে খাবার ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/rlk_zxtZPWk/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/rlk_zxtZPWk/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/rlk_zxtZPWk/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/rlk_zxtZPWk/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/rlk_zxtZPWk/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Rafi Explorer BD",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-01-14T04:11:43Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "Cmshrg4o2yIWY5QAXB83upez1fQ",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "deQtt27syVk"
+      },
+      "snippet": {
+        "publishedAt": "2025-01-01T16:45:19Z",
+        "channelId": "UCoebFcXn5Nf7A5EALrGRljw",
+        "title": "রাস্তার উপর অনুষ্টানের খাবার বিক্রি | ফেলে দেয়া খাবারও বিক্রি হয় | Food Feriwala BD",
+        "description": "সব অনুষ্টানের খাবার বিক্রি হচ্ছে মিরপুরে, বিয়ে বাড়ির খাবার ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/deQtt27syVk/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/deQtt27syVk/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/deQtt27syVk/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/deQtt27syVk/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          }
+        },
+        "channelTitle": "Food Feriwala BD",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-01-01T16:45:19Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "jdLaQ75-ZDxq-8OFT8XCttIKKrg",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "3TX3OE5kIuM"
+      },
+      "snippet": {
+        "publishedAt": "2025-01-22T15:07:04Z",
+        "channelId": "UCOtYpUpICDOOl5nRlE7aabQ",
+        "title": "ঢাকার রাস্তায় পাকিস্তানি খাবার, যা খাওয়ার জন্য মানুষের উপচে পড়া ভিড়",
+        "description": "ঢাকার রাস্তায় পাকিস্তানি খাবার, যা খাওয়ার জন্য মানুষের উপচে পড়া ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/3TX3OE5kIuM/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/3TX3OE5kIuM/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/3TX3OE5kIuM/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/3TX3OE5kIuM/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/3TX3OE5kIuM/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Lets Eat BD",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-01-22T15:07:04Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "UXaFmkisB3GGyS9W9K6GI6yhmeg",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "PHuIZYwnwis"
+      },
+      "snippet": {
+        "publishedAt": "2025-01-30T14:00:33Z",
+        "channelId": "UCI3AyOfP4ef16UDS5JrFrqQ",
+        "title": "Cheap street food in Dhaka, Bangladesh.",
+        "description": "Cheap street food in Dhaka, Bangladesh. বাংলাদেশে ঢাকার রাস্তায় সস্তা খাবার। Location: ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/PHuIZYwnwis/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/PHuIZYwnwis/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/PHuIZYwnwis/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/PHuIZYwnwis/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/PHuIZYwnwis/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "WAY & AFIELD",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-01-30T14:00:33Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "4W4cKzDv-cco2G1z3ZZXgK69sgE",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "002PvG8CwI0"
+      },
+      "snippet": {
+        "publishedAt": "2025-01-18T08:00:00Z",
+        "channelId": "UC0IgI2VCwaHta8pR37-J1tA",
+        "title": "৫০ টাকায় ভরপেট খাবার। ১৭ বছরের চাকরি ছেড়ে রাস্তায় ফুডকার্ট।চুইগোস্ত, হান্ডি হাস।Street Food of Dhaka",
+        "description": "দারুন সবার খাবার আর দাম শুনলে অবাক হবেন এখানকার । #food #streetfood বিভিন্ন ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/002PvG8CwI0/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/002PvG8CwI0/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/002PvG8CwI0/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/002PvG8CwI0/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/002PvG8CwI0/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Mr. Mia Around You",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-01-18T08:00:00Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "DqSq-L8aLOGZwbseDdsbmyM1XEs",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "bRy5POLHQvQ"
+      },
+      "snippet": {
+        "publishedAt": "2025-02-05T08:00:32Z",
+        "channelId": "UC67E7JA8_LP8irVGyfLuBmQ",
+        "title": "অল্প টাকায় অনেক খাবার রাস্তার পাশে দুই ভাই মিলে বিক্রি করছে &quot;ঘরোয়া রান্না&quot; খিচুড়ি, মাংস, চিংড়ি",
+        "description": "I'm Tofael Ahammed Tanvir . This is my vlogging Channel চাকরির পাশাপাশি দুই ভাই মিলে ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/bRy5POLHQvQ/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/bRy5POLHQvQ/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/bRy5POLHQvQ/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/bRy5POLHQvQ/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/bRy5POLHQvQ/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Today With Tofael Ahammed Tanvir ",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-02-05T08:00:32Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "KXdxepDz0woXCFVHSKfCUq4rA0I",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "AVc_kmkv38g"
+      },
+      "snippet": {
+        "publishedAt": "2025-01-24T03:30:06Z",
+        "channelId": "UCN6sm8iHiPd0cnoUardDAnw",
+        "title": "মোহাম্মদপুরে দিনে-দুপুরে ছিনতাই-চাঁদাবাজি করছে কারা? | Mohammadpur Snatching | Jamuna TV",
+        "description": "crime #crimenews #bdcrime #criminal রাজধানীর মোহাম্মদপুরে, ছিনতাই-চাঁদাবাজি আর ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/AVc_kmkv38g/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/AVc_kmkv38g/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/AVc_kmkv38g/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/AVc_kmkv38g/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/AVc_kmkv38g/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Jamuna TV",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-01-24T03:30:06Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "STWo2yfCjMMZzxjlJx5AuqaU9yk",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "538WXVtlYas"
+      },
+      "snippet": {
+        "publishedAt": "2025-03-07T03:59:06Z",
+        "channelId": "UCxaj82ieiLzbAQE8ygUq67Q",
+        "title": "পাকিস্তানে খাবার কিভাবে এতো সস্তা! | Tubelight Media",
+        "description": "পাকিস্তানে খাবার কিভাবে এতো সস্তা! | Tubelight Media © All right reserved by Tubelight Media Ltd.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/538WXVtlYas/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/538WXVtlYas/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/538WXVtlYas/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/538WXVtlYas/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/538WXVtlYas/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Tubelight Media",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-03-07T03:59:06Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "DLffHoAFQlXPu8d3XbNFONhIuFM",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "3s_JLU7RCrc"
+      },
+      "snippet": {
+        "publishedAt": "2025-01-21T11:17:06Z",
+        "channelId": "UCVCyBQVewNAsHqC_dhL7S-g",
+        "title": "বাংলাদেশের সবচেয়ে বড় রুফটপ সুইমিং পুল রেস্টুরেন্ট | Biggest rooftop restaurant Bangladesh |Raid BD",
+        "description": "বাংলাদেশের সবচেয়ে বড় রুফটপ সুইমিং পুল রেস্টুরেন্ট | biggest rooftop ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/3s_JLU7RCrc/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/3s_JLU7RCrc/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/3s_JLU7RCrc/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/3s_JLU7RCrc/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/3s_JLU7RCrc/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Raid BD",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-01-21T11:17:06Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "pCFAXcHYHqSulhIpGcVio9RyZpY",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "_NMctf7UGVI"
+      },
+      "snippet": {
+        "publishedAt": "2025-01-24T08:30:23Z",
+        "channelId": "UCxbyDapSavjgvdtpcJ2BJKw",
+        "title": "15 ta আস্ত গরুর Mezban",
+        "description": "So we tried an authentic mezban which was prepared for 20000 people in a village called Mohora, 9 kilometers away from ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/_NMctf7UGVI/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/_NMctf7UGVI/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/_NMctf7UGVI/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/_NMctf7UGVI/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/_NMctf7UGVI/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Rafsan TheChotoBhai",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-01-24T08:30:23Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "KZdVJkQUzlwjS2QKw6I4XTP_fN4",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "L7Th0uyY5ag"
+      },
+      "snippet": {
+        "publishedAt": "2025-02-27T15:57:03Z",
+        "channelId": "UCSy4njKItcV8T7PvMNS0_VQ",
+        "title": "রাস্তার মুখরোচক খাবার খাচ্ছেন ? | Yummy street food bd",
+        "description": "See more video:রাস্তার মুখরোচক খাবার খাচ্ছেন ? | Yummy street food bd #yummy street food bd ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/L7Th0uyY5ag/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/L7Th0uyY5ag/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/L7Th0uyY5ag/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/L7Th0uyY5ag/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/L7Th0uyY5ag/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Yummy Street Food BD",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-02-27T15:57:03Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "H0TMJcJfXCriEwNRGoiWasa-XKw",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "sT9Xb2iTrNI"
+      },
+      "snippet": {
+        "publishedAt": "2025-01-26T08:22:26Z",
+        "channelId": "UCUvXoiDEKI8VZJrr58g4VAw",
+        "title": "প্রবাস থেকে ফিরে চায়ের দোকান, মাসে আয় লাখ টাকা | DBC NEWS Special",
+        "description": "Social Media Links: Website: https://dbcnews.tv Facebook: https://www.facebook.com/dbcnews.tv Youtube: ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/sT9Xb2iTrNI/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/sT9Xb2iTrNI/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/sT9Xb2iTrNI/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/sT9Xb2iTrNI/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/sT9Xb2iTrNI/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "DBC NEWS",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-01-26T08:22:26Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "sCCuRJntW0KYMnovly3JVPjteLo",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "ih1eHrmQXVo"
+      },
+      "snippet": {
+        "publishedAt": "2025-01-02T11:37:54Z",
+        "channelId": "UC9Rgo0CrNyd7OWliLekqqGA",
+        "title": "শেখ হাসিনা আসবে, ভয়ংকর রুপে ফিরবে আওয়ামী লীগ ! | Sheikh Hasina | Awamileague | ATN News",
+        "description": "শেখ হাসিনা আসবে, ভয়ংকর রুপে ফিরবে আওয়ামী লীগ ! | Sheikh Hasina | Awamileague | BD ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/ih1eHrmQXVo/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/ih1eHrmQXVo/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/ih1eHrmQXVo/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/ih1eHrmQXVo/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/ih1eHrmQXVo/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "ATN News",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-01-02T11:37:54Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "fz0Jri3lVqaeQktg8rkHMrctgI4",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "8xG7d4E20RY"
+      },
+      "snippet": {
+        "publishedAt": "2025-03-15T10:40:00Z",
+        "channelId": "UC1Fgv5wMNeDSDbsAg0JZ9cA",
+        "title": "চেংডু শহরের চীনা ঐতিহ্যবাহী ও পুরাতন রাস্তা এবং পুরাতন স্থাপত্যের রাস্তার খাবার",
+        "description": "চেংডু শহরের চীনা ঐতিহ্যবাহী ও পুরাতন রাস্তা এবং পুরাতন স্থাপত্যের ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/8xG7d4E20RY/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/8xG7d4E20RY/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/8xG7d4E20RY/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/8xG7d4E20RY/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          }
+        },
+        "channelTitle": "Fact Finder Bengali সত্য অনুসন্ধানী বাঙালি",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-03-15T10:40:00Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "HCV0ge5HAzYH1k11N5UQY24KAqY",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "1Db7bnFL254"
+      },
+      "snippet": {
+        "publishedAt": "2025-01-17T14:00:02Z",
+        "channelId": "UCtyS-KDZk_dquf8i3wDqC2A",
+        "title": "পুরান ঢাকায় একদিন | OLD DHAKA Like You&#39;ve Never Seen Before!",
+        "description": "বায়ান্ন বাজার তেপ্পান্ন গলির- পুরান ঢাকা। সেসব গলি ধরে হাঁটা মানে ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/1Db7bnFL254/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/1Db7bnFL254/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/1Db7bnFL254/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/1Db7bnFL254/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          }
+        },
+        "channelTitle": "Rezwan Siddique ",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-01-17T14:00:02Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "DZ2Axf3JjQzL_v-c21Hs4xEM94E",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "CA8u9OUDSWg"
+      },
+      "snippet": {
+        "publishedAt": "2025-01-04T07:06:03Z",
+        "channelId": "UCCohucO0gUlOkp37Hex24zw",
+        "title": "মুম্বাই ভ্রমণ ২০২৫ | সেরা দর্শনীয় স্থান, রাস্তার খাবার এবং রাতের জীবন&quot;",
+        "description": "মুম্বাই ভ্রমণ ২০২৫ | আমার অভিজ্ঞতা\" এই ভিডিওতে আমি আপনাদের নিয়ে ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/CA8u9OUDSWg/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/CA8u9OUDSWg/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/CA8u9OUDSWg/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/CA8u9OUDSWg/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/CA8u9OUDSWg/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Sayam Life Blogs",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-01-04T07:06:03Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "vMa4sIwACU5w5aouWm5Iv19HuKA",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "uqkXyTSCa68"
+      },
+      "snippet": {
+        "publishedAt": "2025-01-31T08:15:07Z",
+        "channelId": "UC0GKPlIo9PwJdS87HWH3UBA",
+        "title": "Me as a Food Delivery Boy | Ep 3",
+        "description": "Me as a Food Delivery Boy | Ep 3.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/uqkXyTSCa68/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/uqkXyTSCa68/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/uqkXyTSCa68/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/uqkXyTSCa68/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/uqkXyTSCa68/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Liliput Farhan",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-01-31T08:15:07Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "WeSeAYGt0COIoGmhbugxd3rWDFw",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "TVca4diwcxQ"
+      },
+      "snippet": {
+        "publishedAt": "2025-01-18T06:43:37Z",
+        "channelId": "UCnbFSZD_L2-QIUilCEe5atg",
+        "title": "বিয়ের স্বাদকাহন | Biyer Shadkahon | Vim Liquid 1 Nimishe Deshi Shaad | EP - 02",
+        "description": "বিয়ে মানেই আয়োজন আর ভোজনের মহা উৎসব। চিংড়ি মালাইকারি, কাচ্চি ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/TVca4diwcxQ/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/TVca4diwcxQ/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/TVca4diwcxQ/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/TVca4diwcxQ/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/TVca4diwcxQ/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Vim Bangladesh",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-01-18T06:43:37Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "2VHqyOBWFrhz959A_QUcpikxiPI",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "-eaqg2VKRp8"
+      },
+      "snippet": {
+        "publishedAt": "2025-03-14T12:30:00Z",
+        "channelId": "UCgc5_M1RttS2zaJlswB0F3w",
+        "title": "🔥 From Spicy Sichuan BBQ to the CUTEST Pandas – China is INSANE! || 🇨🇳 Ep. 05",
+        "description": "আমার আম্মুর হাতের রান্না খেতে খাবার অর্ডার করুন লাল-ঝাল থেকে: Laljhal ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/-eaqg2VKRp8/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/-eaqg2VKRp8/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/-eaqg2VKRp8/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/-eaqg2VKRp8/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/-eaqg2VKRp8/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Petuk Couple",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-03-14T12:30:00Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "jaukpmZZa3kTEhk92wImBBrkhQ8",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "SrvFrPtkZq8"
+      },
+      "snippet": {
+        "publishedAt": "2025-03-17T06:26:09Z",
+        "channelId": "UCzxeGtFWWIoTjqBEEdTTawA",
+        "title": "রেডিমিক্স হালিম রান্নার সবচেয়ে সহজ ও পারফেক্ট রেসিপি⁉️Haleem Recipe/Halim Recipe/ Ramadan Recipe",
+        "description": "রেডিমিক্স হালিম রান্নার সবচেয়ে সহজ ও পার্ফেক্ট রেসিপি⁉️Haleem ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/SrvFrPtkZq8/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/SrvFrPtkZq8/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/SrvFrPtkZq8/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/SrvFrPtkZq8/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/SrvFrPtkZq8/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "It's Tonnir Pakshala ",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-03-17T06:26:09Z"
+      }
+    }
+  ]
+}

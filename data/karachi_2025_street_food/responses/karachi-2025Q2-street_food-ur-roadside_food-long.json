@@ -1,0 +1,107 @@
+{
+  "resource": "search",
+  "params": {
+    "part": "snippet",
+    "type": "video",
+    "order": "relevance",
+    "regionCode": "PK",
+    "safeSearch": "moderate",
+    "maxResults": 25,
+    "q": "کراچی سڑک کنارے کھانا",
+    "relevanceLanguage": "ur",
+    "videoDuration": "long",
+    "publishedAfter": "2025-04-01T00:00:00Z",
+    "publishedBefore": "2025-06-30T23:59:59Z"
+  },
+  "retrieved_utc": "2026-12-06T13:13:49.599857+00:00",
+  "items": [
+    {
+      "kind": "youtube#searchResult",
+      "etag": "pq1Ki7bAMKHha5DQiMI8tz2Q8W0",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "xVmBkujEhXo"
+      },
+      "snippet": {
+        "publishedAt": "2025-04-26T03:20:48Z",
+        "channelId": "UCFErdWJRyE8exb--bjeE0yw",
+        "title": "Skardu Valley| Pakistan Beautiful Place | Famous Resort | ShangriLa Resort | Pakistan 🇵🇰",
+        "description": "گلگت بلتستان کے سب سے مشہور اور جنت نظیر سیاحتی مقام شنگریلا ریزورٹ (لوئر کچورا جھیل)، سکردو کا مکمل ٹریول گائیڈ!",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/xVmBkujEhXo/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/xVmBkujEhXo/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/xVmBkujEhXo/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/xVmBkujEhXo/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/xVmBkujEhXo/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Super lahori",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-04-26T03:20:48Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "UcKUhKMgacZSTCTNO2GPGspW3xc",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "JtMDyuW3tyg"
+      },
+      "snippet": {
+        "publishedAt": "2025-05-12T11:28:10Z",
+        "channelId": "UCFErdWJRyE8exb--bjeE0yw",
+        "title": "Skardu Vlog | Shangri-La Resort | &amp; Lower Kachura Lake | Beautiful ❤️ 🤩 Resort | Pakistan| Skardu ",
+        "description": "گلگت بلتستان کے دل سکردو میں واقع سب سے مشہور اور جنت نظیر سیاحتی مقام شنگریلا ریزورٹ (Shangri-La Resort) اور لوئر ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/JtMDyuW3tyg/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/JtMDyuW3tyg/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/JtMDyuW3tyg/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/JtMDyuW3tyg/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/JtMDyuW3tyg/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Super lahori",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-05-12T11:28:10Z"
+      }
+    }
+  ]
+}

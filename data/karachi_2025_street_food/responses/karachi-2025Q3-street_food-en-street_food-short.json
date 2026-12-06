@@ -1,0 +1,1119 @@
+{
+  "resource": "search",
+  "params": {
+    "part": "snippet",
+    "type": "video",
+    "order": "relevance",
+    "regionCode": "PK",
+    "safeSearch": "moderate",
+    "maxResults": 25,
+    "q": "Karachi street food",
+    "relevanceLanguage": "en",
+    "videoDuration": "short",
+    "publishedAfter": "2025-07-01T00:00:00Z",
+    "publishedBefore": "2025-09-30T23:59:59Z"
+  },
+  "retrieved_utc": "2026-12-06T13:13:49.948274+00:00",
+  "items": [
+    {
+      "kind": "youtube#searchResult",
+      "etag": "4P9dV-TbB-AGvkPW2QDRbF9H7cw",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "eAC3X-oGrK4"
+      },
+      "snippet": {
+        "publishedAt": "2025-08-05T09:01:00Z",
+        "channelId": "UCSE-8w11q5SD1Y6m0oLSymw",
+        "title": "Karachi Student Biryani / Chicken Biryani #biryani #biryanilover #biryanilovers #foodp #streetfood",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/eAC3X-oGrK4/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/eAC3X-oGrK4/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/eAC3X-oGrK4/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/eAC3X-oGrK4/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/eAC3X-oGrK4/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Food P",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-08-05T09:01:00Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "OP1GYspQ734jZq1Hgzshi5nh6lA",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "hhucanbj39o"
+      },
+      "snippet": {
+        "publishedAt": "2025-09-21T13:06:02Z",
+        "channelId": "UCKPtQGAXG-gtIgdiw6Gjt6Q",
+        "title": "Trying only viral foods in karachi #dumhybhae #shorts #ytshorts",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/hhucanbj39o/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/hhucanbj39o/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/hhucanbj39o/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/hhucanbj39o/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/hhucanbj39o/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Saeed Mirani Shorts",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-09-21T13:06:02Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "4S6ox3BFFDfsY5fT5-JxJib7ArE",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "jQffnpC-knw"
+      },
+      "snippet": {
+        "publishedAt": "2025-08-14T10:01:13Z",
+        "channelId": "UChAwi1P73Gb0KER6Z6sPK6g",
+        "title": "Egg + Fries + Secret Masala = Karachi’s Street Food Perfection! #trending #viral #shorts",
+        "description": "Karachi's Legendary Street Food – 10 Years of Pure Taste! In the heart of Landhi, there's a fries stall that has been winning hearts ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/jQffnpC-knw/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/jQffnpC-knw/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/jQffnpC-knw/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/jQffnpC-knw/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/jQffnpC-knw/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Matti Shah",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-08-14T10:01:13Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "mvNdTj1GhVULjEZxUTXhqtJ1utY",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "vNvv31BQsVk"
+      },
+      "snippet": {
+        "publishedAt": "2025-09-15T05:56:00Z",
+        "channelId": "UCTE6zeP_I2AhMPVwiDZhCWw",
+        "title": "Late Night Karachi’s | Khuffiya Pulao | Landhi No 3 #kya_khayal_hai #streetfood #food #pakistanifood",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/vNvv31BQsVk/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/vNvv31BQsVk/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/vNvv31BQsVk/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/vNvv31BQsVk/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/vNvv31BQsVk/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Bilal Ahmed",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-09-15T05:56:00Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "1SsXKK8l2OVrgeiOhVebTr9QAfU",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "PZNNwZowJus"
+      },
+      "snippet": {
+        "publishedAt": "2025-08-02T09:00:29Z",
+        "channelId": "UCtHyrYkJHtyG4bEBMvLOjTQ",
+        "title": "Karachi Style Chicken Shawarma 😍🔥| Pakistani Street Food",
+        "description": "Karachi Style Chicken Shawarma | Pakistani Street Food epic tawa style shawarma at street food karachi street food of ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/PZNNwZowJus/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/PZNNwZowJus/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/PZNNwZowJus/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/PZNNwZowJus/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/PZNNwZowJus/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Worldwide Food Finds",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-08-02T09:00:29Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "yHF6Sj1uclobxsegNba1E8G23Og",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "5f7Msm6kv-A"
+      },
+      "snippet": {
+        "publishedAt": "2025-08-20T09:41:35Z",
+        "channelId": "UCqYZiMi95WacgUvEzelrB0g",
+        "title": "Pakistan BIGGEST Desi Thaal with 15+ items 🔥 #food #karachi #reels #karachiites #pakistan",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/5f7Msm6kv-A/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/5f7Msm6kv-A/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/5f7Msm6kv-A/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/5f7Msm6kv-A/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/5f7Msm6kv-A/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Sami X Streets",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-08-20T09:41:35Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "SA-kpRxJAtXt4xSW2LYMxUgHpIQ",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "kakkuY-OiTo"
+      },
+      "snippet": {
+        "publishedAt": "2025-08-24T23:29:29Z",
+        "channelId": "UCKSPijM221IvQl9fS_6pp7A",
+        "title": "karachi Ki sabsai Sasti Fast Food Deal Agai only Rs 1350 MAi Sab Kuch ❤️",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/kakkuY-OiTo/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/kakkuY-OiTo/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/kakkuY-OiTo/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/kakkuY-OiTo/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/kakkuY-OiTo/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Baba Fareed Rasturant ",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-08-24T23:29:29Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "TINMyahglBuoatAsq8Z_T_Zpx40",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "Ue-Tae3eVss"
+      },
+      "snippet": {
+        "publishedAt": "2025-09-24T13:15:55Z",
+        "channelId": "UCbJJBDfCEAadjScSS0-JLNg",
+        "title": "“500 Rupees Food Challenge 💸 Korangi 4 Food Street | Karachi Street Food 2025” #challenge",
+        "description": "Welcome to Korangi 4 Food Street ! Is video me humne kiya 500 rupees ka food challenge jahan itne kam budget me bhi ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/Ue-Tae3eVss/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/Ue-Tae3eVss/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/Ue-Tae3eVss/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/Ue-Tae3eVss/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/Ue-Tae3eVss/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "food bite journey",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-09-24T13:15:55Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "ZM-G9gMMvEnJZm9CrU9xudwId8I",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "Fx_CEWACtVA"
+      },
+      "snippet": {
+        "publishedAt": "2025-09-13T13:00:09Z",
+        "channelId": "UCKPtQGAXG-gtIgdiw6Gjt6Q",
+        "title": "Spending Rs 5000 at Hussainabad food street #dumhybhae #shorts #ytshorts",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/Fx_CEWACtVA/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/Fx_CEWACtVA/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/Fx_CEWACtVA/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/Fx_CEWACtVA/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/Fx_CEWACtVA/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Saeed Mirani Shorts",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-09-13T13:00:09Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "xjd6D93uCFOyUaqdB2vRVVRiJAs",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "PVWPhQDu9Bs"
+      },
+      "snippet": {
+        "publishedAt": "2025-08-12T09:41:33Z",
+        "channelId": "UC9I481j7mWv7HjVFRHzHQzA",
+        "title": "Rs 500 street food challege 🤯😍| Mini vlogs #minivlog #ashortaday #shortvideo #vlog #trading",
+        "description": "Viral YouTube Title (short, click-worthy) You Won't Believe This Happened in Pakistan! | Must Watch ⸻ Viral YouTube ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/PVWPhQDu9Bs/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/PVWPhQDu9Bs/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/PVWPhQDu9Bs/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/PVWPhQDu9Bs/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/PVWPhQDu9Bs/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Saad Vlogz",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-08-12T09:41:33Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "ZSO1AxN8HVzL8uLs08AooxpZj8E",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "MeSyhi0Nb94"
+      },
+      "snippet": {
+        "publishedAt": "2025-09-02T14:05:30Z",
+        "channelId": "UCBHPLA6CdfK3K0KHAaapwhA",
+        "title": "Karachi Spicy Pizza Barkat MarketSmall Pizza = 199rsMedium Pizza = 370rsLarge Pizza = 599rs",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/MeSyhi0Nb94/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/MeSyhi0Nb94/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/MeSyhi0Nb94/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/MeSyhi0Nb94/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/MeSyhi0Nb94/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Grill Hot Barkat Market",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-09-02T14:05:30Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "0Rj2cUiQCdb5Hc8_NlqI4TcNNsI",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "WpWceTMz9sQ"
+      },
+      "snippet": {
+        "publishedAt": "2025-09-27T12:49:17Z",
+        "channelId": "UC2jVoGcv1TVff2-yKQSqgZQ",
+        "title": "Chaudhari Hasan selling creamy ojhri roti inpublic place/ Bong Paye/ Red ojhri no",
+        "description": "Chaudhari Hasan selling creamy ojhri roti in public place/ Bong Paye/ Red ojhri no #pakistan #videos #viralvideo ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/WpWceTMz9sQ/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/WpWceTMz9sQ/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/WpWceTMz9sQ/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/WpWceTMz9sQ/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/WpWceTMz9sQ/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "ghazi food pk",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-09-27T12:49:17Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "PtUegFKFmZWteAMLALPG2CgAat4",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "QJL2NPf8gEg"
+      },
+      "snippet": {
+        "publishedAt": "2025-08-30T14:30:17Z",
+        "channelId": "UCtHyrYkJHtyG4bEBMvLOjTQ",
+        "title": "Famous Tawa Kaleji Of Karachi 🔥😍#shorts",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/QJL2NPf8gEg/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/QJL2NPf8gEg/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/QJL2NPf8gEg/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/QJL2NPf8gEg/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/QJL2NPf8gEg/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Worldwide Food Finds",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-08-30T14:30:17Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "c15b7HXBjTRUgU9MNPmg4MyMV_s",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "HjqiYo-p7Og"
+      },
+      "snippet": {
+        "publishedAt": "2025-08-07T08:26:05Z",
+        "channelId": "UCtOSfv31TK47DGBAnmUUtuw",
+        "title": "Rs.1000 Mein Hussainabad Food Street Ka Full Tour 🍝🍟 | White Sauce Pasta, Vada Pav &amp; More!",
+        "description": "Itni variety sirf Rs.1000 mein? Hussainabad Food Street mein maine try kiya: ✓ White Sauce Pasta ✓ Indian Vada Pav ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/HjqiYo-p7Og/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/HjqiYo-p7Og/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/HjqiYo-p7Og/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/HjqiYo-p7Og/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/HjqiYo-p7Og/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Anas Anis",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-08-07T08:26:05Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "kCId9Ia2Ok62_PSxaLRtGmM-8VI",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "zZi0AQBjIhc"
+      },
+      "snippet": {
+        "publishedAt": "2025-09-13T11:37:57Z",
+        "channelId": "UCIMH-mYm6M_Jdz_IJcnXFuw",
+        "title": "Pakistani Charcoal Roast Chicken 🔥🇵🇰 | Street Market Aroma | Desi Food Vlog 2025",
+        "description": "Step into the heart of Pakistan's vibrant street markets, where the air is filled with the aroma of spices, charcoal smoke, and ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/zZi0AQBjIhc/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/zZi0AQBjIhc/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/zZi0AQBjIhc/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/zZi0AQBjIhc/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/zZi0AQBjIhc/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Syed Abdul Rafay",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-09-13T11:37:57Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "lCFMEDocOlv7453ZlabnBaLgGho",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "0L3kYxIFuww"
+      },
+      "snippet": {
+        "publishedAt": "2025-07-15T13:51:55Z",
+        "channelId": "UCqYZiMi95WacgUvEzelrB0g",
+        "title": "Lyari Most Famous Roadside BBQ Spot🔥Ft. Baba Boti Walay",
+        "description": "Lyari Most Famous Roadside BBQ Spot  Ft. Baba Boti Walay.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/0L3kYxIFuww/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/0L3kYxIFuww/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/0L3kYxIFuww/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/0L3kYxIFuww/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/0L3kYxIFuww/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Sami X Streets",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-07-15T13:51:55Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "iAWMyhygnAVXOW7fJXNRFoIKhcA",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "GHshEGtBeDk"
+      },
+      "snippet": {
+        "publishedAt": "2025-07-31T08:00:14Z",
+        "channelId": "UCtOSfv31TK47DGBAnmUUtuw",
+        "title": "Karachi Ki Sabse Unique Egg Fries | Landhi Ka Hidden Gem | #food",
+        "description": "Karachi walon, agar aap ne ab tak Chips Adda ki egg fries nahi try ki, toh samjho kuch miss kar diya! Yeh jagah Landhi No.3 mein ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/GHshEGtBeDk/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/GHshEGtBeDk/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/GHshEGtBeDk/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/GHshEGtBeDk/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/GHshEGtBeDk/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Anas Anis",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-07-31T08:00:14Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "WjXTNd84mJbg3fSHL3pxacshrlY",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "md8Gn6zNYdY"
+      },
+      "snippet": {
+        "publishedAt": "2025-09-14T18:15:05Z",
+        "channelId": "UC78TduwSOiifdmQvu5gxH3w",
+        "title": "Best Fast Food Deals in Karachi 🍔🍟#karachifood #foodie #fastfood #streetfood #budgetfood #viralshort",
+        "description": "Best Fast Food Deals in Karachi #karachifood #foodie #fastfood #streetfood #budgetfood #viralshort #karachi #trending ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/md8Gn6zNYdY/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/md8Gn6zNYdY/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/md8Gn6zNYdY/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/md8Gn6zNYdY/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/md8Gn6zNYdY/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Imran Shaikh Vlogs",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-09-14T18:15:05Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "l8q9BwyD-3EF96sLgbv1L57c-Pc",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "v9RE3rrWLC0"
+      },
+      "snippet": {
+        "publishedAt": "2025-07-21T13:08:19Z",
+        "channelId": "UCKPtQGAXG-gtIgdiw6Gjt6Q",
+        "title": "I Tried all the food carts at burns road 😳#shorts #ytshorts #dumhybhae",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/v9RE3rrWLC0/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/v9RE3rrWLC0/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/v9RE3rrWLC0/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/v9RE3rrWLC0/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/v9RE3rrWLC0/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Saeed Mirani Shorts",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-07-21T13:08:19Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "c0vcyPy-5Mif103oOgK2S46nUjw",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "YBnT3UffgPg"
+      },
+      "snippet": {
+        "publishedAt": "2025-08-16T14:21:24Z",
+        "channelId": "UC_9QJC3Ei30DxjjVOT7CMlg",
+        "title": "&quot;Young Girl Makes Spicy Aloo Paratha on the Streets of Pakistan – You Won’t Believe the Taste!&quot;",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/YBnT3UffgPg/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/YBnT3UffgPg/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/YBnT3UffgPg/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/YBnT3UffgPg/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/YBnT3UffgPg/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Usman Food",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-08-16T14:21:24Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "OwnbR3LBBYbbtHQBX4747XpwEBw",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "rZsDG_UwvVM"
+      },
+      "snippet": {
+        "publishedAt": "2025-09-18T13:35:45Z",
+        "channelId": "UCKPtQGAXG-gtIgdiw6Gjt6Q",
+        "title": "Sindhi traditional food in karachi at Otaaq Restaurant superhighway #dumhybhae #shorts #ytshorts",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/rZsDG_UwvVM/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/rZsDG_UwvVM/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/rZsDG_UwvVM/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/rZsDG_UwvVM/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/rZsDG_UwvVM/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Saeed Mirani Shorts",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-09-18T13:35:45Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "eo3q-gmmE9s8SKTtdm6d-OcgjLM",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "MprXhuFkllA"
+      },
+      "snippet": {
+        "publishedAt": "2025-09-26T17:27:02Z",
+        "channelId": "UCHzo0wIMOyGKM80HPOSJsHA",
+        "title": "Creek Walk DHA P- 8 Street Food 2025.                 #foryou #food #travel #streetfood",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/MprXhuFkllA/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/MprXhuFkllA/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/MprXhuFkllA/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/MprXhuFkllA/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/MprXhuFkllA/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "4KView",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-09-26T17:27:02Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "KomAN90BOZinC2h5i-lM9nQ5qwU",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "ZLrE8KCYthg"
+      },
+      "snippet": {
+        "publishedAt": "2025-08-27T14:46:04Z",
+        "channelId": "UCDSThiJbtXf54h-oPD67yiA",
+        "title": "Karachi famous beef biryani Khatri#￼ viral video#For you#Karachi Pakistan",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/ZLrE8KCYthg/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/ZLrE8KCYthg/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/ZLrE8KCYthg/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/ZLrE8KCYthg/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/ZLrE8KCYthg/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Naveed Memon",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-08-27T14:46:04Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "12lYmhJKOCr0hOo0tSqLW2yea5E",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "ZMU8n4mMuxQ"
+      },
+      "snippet": {
+        "publishedAt": "2025-07-27T08:04:35Z",
+        "channelId": "UCTE6zeP_I2AhMPVwiDZhCWw",
+        "title": "Miss Vada Pav &amp; Pao Bhaji Hussainabad Karachi #kya_khayal_hai #food #streetfood",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/ZMU8n4mMuxQ/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/ZMU8n4mMuxQ/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/ZMU8n4mMuxQ/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/ZMU8n4mMuxQ/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/ZMU8n4mMuxQ/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Bilal Ahmed",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-07-27T08:04:35Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "z5px1Y1i1UBQyUOJV5IxkPKvS2A",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "hMpTBiqzyEY"
+      },
+      "snippet": {
+        "publishedAt": "2025-09-08T18:36:03Z",
+        "channelId": "UCBmp5J9WSLKA8XX_s6KWYAg",
+        "title": "Karachi&#39;s Authentic Korean Hotpot  #streetfood #shorts #youtubeshorts",
+        "description": "Karachi's Authentic Korean Hotpot is now available at Burns Road karachi Steaming hot, bold, and full of flavor!, Korean Street ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/hMpTBiqzyEY/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/hMpTBiqzyEY/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/hMpTBiqzyEY/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/hMpTBiqzyEY/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/hMpTBiqzyEY/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Street Food Mechanic",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-09-08T18:36:03Z"
+      }
+    }
+  ]
+}

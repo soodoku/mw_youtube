@@ -1,0 +1,63 @@
+{
+  "resource": "search",
+  "params": {
+    "part": "snippet",
+    "type": "video",
+    "order": "relevance",
+    "regionCode": "PK",
+    "safeSearch": "moderate",
+    "maxResults": 25,
+    "q": "کراچی سڑک کنارے کھانا",
+    "relevanceLanguage": "ur",
+    "videoDuration": "short",
+    "publishedAfter": "2025-01-01T00:00:00Z",
+    "publishedBefore": "2025-03-31T23:59:59Z"
+  },
+  "retrieved_utc": "2026-12-06T10:49:18.016744+00:00",
+  "items": [
+    {
+      "kind": "youtube#searchResult",
+      "etag": "uGg5ODQdjnxNdN_rtLxatwxmzPY",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "wTNzVhN0r0I"
+      },
+      "snippet": {
+        "publishedAt": "2025-02-22T11:28:47Z",
+        "channelId": "UCtTGbJC72sakYRXiLiV5rzQ",
+        "title": "Rizq e Hilal kamanay k liye Karachi ki khatoon sarrak kinaray Chinese khana bana k bechnay lagi",
+        "description": "رزق حلال کمانے کے لیے کراچی کی خاتون سڑک کنارے چائنیز کھانا بنا کے بیچنے لگی #karachi #karachifood #chinesefood.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/wTNzVhN0r0I/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/wTNzVhN0r0I/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/wTNzVhN0r0I/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/wTNzVhN0r0I/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/wTNzVhN0r0I/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Daily Pakistan Global",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-02-22T11:28:47Z"
+      }
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "resource": "search",
+  "params": {
+    "part": "snippet",
+    "type": "video",
+    "order": "relevance",
+    "regionCode": "PK",
+    "safeSearch": "moderate",
+    "maxResults": 25,
+    "q": "کراچی سڑک کنارے کھانا",
+    "relevanceLanguage": "ur",
+    "videoDuration": "medium",
+    "publishedAfter": "2025-04-01T00:00:00Z",
+    "publishedBefore": "2025-06-30T23:59:59Z"
+  },
+  "retrieved_utc": "2026-12-06T13:13:49.234510+00:00",
+  "items": [
+    {
+      "kind": "youtube#searchResult",
+      "etag": "NW-NPbs-QNw_uGN6dc5D34VlUss",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "pNHygdCecb4"
+      },
+      "snippet": {
+        "publishedAt": "2025-04-29T16:20:06Z",
+        "channelId": "UC-bcH7vkZN_M8htfx5hBtJQ",
+        "title": "تربوز کھانے کے نقصانات سے کیسے بچیں؟ | فوڈ پوائزننگ، ہیضہ اور دیگر بیماریوں سے حفاظت",
+        "description": "تربوز کھانے کے نقصانات سے کیسے بچیں؟ | فوڈ پوائزننگ، ہیضہ اور دیگر بیماریوں سے حفاظت #watermelon #foodpoisoning ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/pNHygdCecb4/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/pNHygdCecb4/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/pNHygdCecb4/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/pNHygdCecb4/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          }
+        },
+        "channelTitle": "Kissan Ki Baat",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-04-29T16:20:06Z"
+      }
+    }
+  ]
+}

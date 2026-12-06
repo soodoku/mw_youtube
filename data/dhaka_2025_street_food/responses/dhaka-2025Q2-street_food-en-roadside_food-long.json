@@ -1,0 +1,1099 @@
+{
+  "resource": "search",
+  "params": {
+    "part": "snippet",
+    "type": "video",
+    "order": "relevance",
+    "regionCode": "BD",
+    "safeSearch": "moderate",
+    "maxResults": 25,
+    "q": "Dhaka roadside food",
+    "relevanceLanguage": "en",
+    "videoDuration": "long",
+    "publishedAfter": "2025-04-01T00:00:00Z",
+    "publishedBefore": "2025-06-30T23:59:59Z"
+  },
+  "retrieved_utc": "2026-12-06T10:48:45.441257+00:00",
+  "items": [
+    {
+      "kind": "youtube#searchResult",
+      "etag": "cPp1xsQww7v_UK2sViXWakREWm0",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "SN-_56f7dK0"
+      },
+      "snippet": {
+        "publishedAt": "2025-05-13T07:00:23Z",
+        "channelId": "UCrv27X4vzPsJOJ-3mNX5msw",
+        "title": "TOP 6 STREET FOOD IN BANGLADESH You Won&#39;t Believe ! WORLD&#39;S POPULAR STREET FOOD VIDEOS COMPILATION",
+        "description": "TOP 6 STREET FOOD IN BANGLADESH You Won't Believe ! WORLD'S POPULAR STREET FOOD VIDEOS COMPILATION.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/SN-_56f7dK0/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/SN-_56f7dK0/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/SN-_56f7dK0/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/SN-_56f7dK0/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/SN-_56f7dK0/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Tasty Twesty Foods",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-05-13T07:00:23Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "nlr1yvljiD_Je1iucgh_DloJkFk",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "qvq_wI0BHfo"
+      },
+      "snippet": {
+        "publishedAt": "2025-06-18T07:00:48Z",
+        "channelId": "UCrv27X4vzPsJOJ-3mNX5msw",
+        "title": "BANGLADESH&#39;S POPULAR STREET FOOD VIDEOS COMPILATION Special Foods Collection from Best of Best Food",
+        "description": "BANGLADESH'S POPULAR STREET FOOD VIDEOS COMPILATION Special Foods Collection from Best of Best Food .popular ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/qvq_wI0BHfo/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/qvq_wI0BHfo/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/qvq_wI0BHfo/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/qvq_wI0BHfo/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/qvq_wI0BHfo/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Tasty Twesty Foods",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-06-18T07:00:48Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "rLAsON9hZ7i1gl4_ayZypXYnxAs",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "vMSdQQHNTGE"
+      },
+      "snippet": {
+        "publishedAt": "2025-05-17T07:00:53Z",
+        "channelId": "UC-uwguDW4NVcbrteg7ab0vQ",
+        "title": "🇧🇩 Dhaka, Bangladesh: Real Traditional Market Where Locals Shop",
+        "description": "Explore a real traditional haat in Dhaka, Bangladesh — a busy local market full of sounds, colors and daily life. Walk through ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/vMSdQQHNTGE/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/vMSdQQHNTGE/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/vMSdQQHNTGE/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/vMSdQQHNTGE/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/vMSdQQHNTGE/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Through Streets & Tastes",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-05-17T07:00:53Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "u5ocdSeEehf_Ad7SRVUQDDXFpj8",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "v0SdRKmP8lQ"
+      },
+      "snippet": {
+        "publishedAt": "2025-05-28T17:01:14Z",
+        "channelId": "UCKlET6nkHSKNWef97D_UBkQ",
+        "title": "The Most Famous Kaachi Biryani in Bangladesh - Worth the Hype? | Sultan&#39;s Dine Sylhet Ep 3",
+        "description": "In this episode I will be visiting a modern dining experience and showcasing a highly popular Kaachi biryani, beef rezala, jalli ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/v0SdRKmP8lQ/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/v0SdRKmP8lQ/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/v0SdRKmP8lQ/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/v0SdRKmP8lQ/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/v0SdRKmP8lQ/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Latifs Inspired",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-05-28T17:01:14Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "4ThyEB_fNDW25OP4zPAqJ08-DgM",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "e2Aof6F5Tp0"
+      },
+      "snippet": {
+        "publishedAt": "2025-04-24T06:05:01Z",
+        "channelId": "UCVaYXkclP-qp2tVneNJ_M4g",
+        "title": "Special Peshawari Siri Paye Recipe | Peshawari Head and Legs Making Process -Paye Nashta Street Food",
+        "description": "Discover the authentic Special Peshawari Siri Paye Recipe, a traditional breakfast delicacy from the heart of Peshawar, Pakistan.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/e2Aof6F5Tp0/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/e2Aof6F5Tp0/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/e2Aof6F5Tp0/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/e2Aof6F5Tp0/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/e2Aof6F5Tp0/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Foodies PK",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-04-24T06:05:01Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "SKroqeGwxESNFKjuKlAHjNgVWLM",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "83WrSzpWSMc"
+      },
+      "snippet": {
+        "publishedAt": "2025-06-24T13:00:29Z",
+        "channelId": "UCt8NJjYKc2aT3T0TnbcWxSw",
+        "title": "New Food Street at DHA, Karachi | Dubai Vibes in Pakistan | Street Food in Style",
+        "description": "Zia Tabarak visits Karachi's newest food sensation — Creek Walk Food Street in DHA Phase 8 — and it's nothing short of a food ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/83WrSzpWSMc/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/83WrSzpWSMc/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/83WrSzpWSMc/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/83WrSzpWSMc/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/83WrSzpWSMc/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Street Food PK",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-06-24T13:00:29Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "9iBNzTUVH0lqtFCxY8hxLwBMEuE",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "iR-zzEEsCiY"
+      },
+      "snippet": {
+        "publishedAt": "2025-03-20T14:07:00Z",
+        "channelId": "UCj1EFP3TozaAh1hHOXTDsXA",
+        "title": "Woman Breaking Stereotype by Selling Parathas at Roadside To Raise Children | Cheap Desi Street Food",
+        "description": "womenstreetfood #womenempowerment #streetfood #pakistanstreetfood #streetfoodpk HARDWORKING LADY SELLING ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/iR-zzEEsCiY/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/iR-zzEEsCiY/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/iR-zzEEsCiY/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/iR-zzEEsCiY/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/iR-zzEEsCiY/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Street Food Adventures",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-03-20T14:07:00Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "6PyWmErdYXXqHy2gxXeiIYEeEFY",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "ISMOwZvYkqE"
+      },
+      "snippet": {
+        "publishedAt": "2025-06-18T02:54:25Z",
+        "channelId": "UCdKwEo2tROWTePNFTOsS_Mg",
+        "title": "Famous Tea Stall Makes Malai Chai in Bangladesh 🇧🇩 | Street Food Vlog | jamai tea stall #live",
+        "description": "Famous Tea Stall Makes Malai Chai in Bangladesh | Street Food Vlog | jamai tea stall #viral #live #shorts #JamaiTeaStall এ ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/ISMOwZvYkqE/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/ISMOwZvYkqE/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/ISMOwZvYkqE/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/ISMOwZvYkqE/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          }
+        },
+        "channelTitle": "Jamai Tea Stall",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-06-18T02:54:25Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "sYqMjX2TZAIIfYtZkJeaJcF_i8w",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "HLjCwJcm-yQ"
+      },
+      "snippet": {
+        "publishedAt": "2025-06-22T17:00:18Z",
+        "channelId": "UCKlET6nkHSKNWef97D_UBkQ",
+        "title": "Modern Trendy Food Court In Bangladesh… You need to see this!",
+        "description": "In this episode I will show you the modern dinning experience in sylhet Bangladesh. You will see some amazing eateries from ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/HLjCwJcm-yQ/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/HLjCwJcm-yQ/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/HLjCwJcm-yQ/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/HLjCwJcm-yQ/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/HLjCwJcm-yQ/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Latifs Inspired",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-06-22T17:00:18Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "Tb3kOrGfDbFJqdCILD00FIeeFhY",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "Pp-LoOfD5eA"
+      },
+      "snippet": {
+        "publishedAt": "2025-05-24T05:14:59Z",
+        "channelId": "UCwivAqc3tPrvbionZl5SjJQ",
+        "title": "The ULTIMATE MANILA STREET FOOD TOUR in the Philippines! 🇵🇭 Ongpin to Quiapo",
+        "description": "The ULTIMATE MANILA STREET FOOD TOUR in the Philippines! Ongpin to Quiapo This video shows the busy street food ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/Pp-LoOfD5eA/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/Pp-LoOfD5eA/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/Pp-LoOfD5eA/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/Pp-LoOfD5eA/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/Pp-LoOfD5eA/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Walking Places - PH Dot Net",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-05-24T05:14:59Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "GDYfvj1jD6MB0Rem_V__wsdS588",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "xYmjlWgornM"
+      },
+      "snippet": {
+        "publishedAt": "2025-06-10T14:07:00Z",
+        "channelId": "UCj1EFP3TozaAh1hHOXTDsXA",
+        "title": "Woman Breaking Stereotype by Selling Parathas at Roadside To Raise Children | Cheap Desi Street Food",
+        "description": "womenstreetfood #womenempowerment #streetfood #pakistanstreetfood #streetfoodpk HARDWORKING LADY SELLING ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/xYmjlWgornM/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/xYmjlWgornM/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/xYmjlWgornM/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/xYmjlWgornM/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/xYmjlWgornM/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Street Food Adventures",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-06-10T14:07:00Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "ObZAo_4mMunJkdd7uIhqns8KyCc",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "aGjWtlFCPzo"
+      },
+      "snippet": {
+        "publishedAt": "2025-05-21T07:00:00Z",
+        "channelId": "UCR9-c_ryeb4OM_I3c3zUFYw",
+        "title": "কক্সবাজারে ৬০০ টাকায় &quot;শাপলাপাতা বারবিকিউ&quot; 🔥 ১০০০ টাকায় মনস্টার সাইজের &quot;লবস্টার বারবিকিউ&quot; 🤩",
+        "description": "কক্সবাজারে ৬০০ টাকায় \"শাপলাপাতা বারবিকিউ\" ১০০০ টাকায় মনস্টার ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/aGjWtlFCPzo/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/aGjWtlFCPzo/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/aGjWtlFCPzo/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/aGjWtlFCPzo/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/aGjWtlFCPzo/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Bangladeshi Food Reviewer",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-05-21T07:00:00Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "Un5IyFha2x4_Dsj2se-EGhXCf7U",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "jTWV_ZJxpEA"
+      },
+      "snippet": {
+        "publishedAt": "2025-04-06T12:00:58Z",
+        "channelId": "UCl8E1MuzhKKTLF7X8q-8yPA",
+        "title": "VIRAL SAAG PARATHA FOR Rs.70/- ONLY | CHEAPEST STREET FOOD TOUR PAKISTAN | JEERA SAAG PARATHA",
+        "description": "VIRAL SAAG PARATHA FOR Rs.70/- ONLY | CHEAPEST STREET FOOD TOUR PAKISTAN | JEERA SAAG PARATHA | STREET ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/jTWV_ZJxpEA/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/jTWV_ZJxpEA/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/jTWV_ZJxpEA/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/jTWV_ZJxpEA/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/jTWV_ZJxpEA/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Street Food Express",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-04-06T12:00:58Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "9s-ZBAno4vXFizwjGI9P00ZFCOw",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "WGcvm5zzNWU"
+      },
+      "snippet": {
+        "publishedAt": "2025-06-12T18:00:06Z",
+        "channelId": "UCTLIW_EzCoMTas_m5cVMdyw",
+        "title": "24 hours Roadside Street Food Market in Uganda",
+        "description": "eatingtheafricanway #africancuisine #ugandanfood Welcome to the heart of Uganda's Vibrant Street Food Scene! In this video ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/WGcvm5zzNWU/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/WGcvm5zzNWU/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/WGcvm5zzNWU/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/WGcvm5zzNWU/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/WGcvm5zzNWU/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Eating The African Way",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-06-12T18:00:06Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "EyAg8nJ1VlZJ_1IiM7l4jOtfkyQ",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "ply-UEsZ6h0"
+      },
+      "snippet": {
+        "publishedAt": "2025-05-30T11:00:26Z",
+        "channelId": "UC27y7zyUnetzELbPkmc9unA",
+        "title": "70 Rs CHEAPPEST STREET FOOD VIDEOS | TOP VIRAL STREET FOOD VIDEOS COMPLIATION | FOOD OF LAHORE",
+        "description": "streetfoodofpk #streetfood #indianfood INDIAN STYLE DESI BREAKFAST IN PAKISTAN | TOP VIRAL STREET FOOD VIDEOS ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/ply-UEsZ6h0/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/ply-UEsZ6h0/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/ply-UEsZ6h0/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/ply-UEsZ6h0/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          }
+        },
+        "channelTitle": "Street Food of PK",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-05-30T11:00:26Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "FL65ugN66rG6icpvmj0zO1m9p4U",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "WLEjaFiR8Dk"
+      },
+      "snippet": {
+        "publishedAt": "2025-06-14T11:00:06Z",
+        "channelId": "UC27y7zyUnetzELbPkmc9unA",
+        "title": "BEST OF LAHORE! POPULAR STREET FOOD VIDEOS | ROADSIDE FOOD COMPILATION | TOP VIRAL IN PAKISTAN",
+        "description": "streetfoodofpk #food #streetfoodtour 2024 2025 PAKISTANI DHABA STREET FOOD COLLECTION | ROADSIDE FOOD ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/WLEjaFiR8Dk/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/WLEjaFiR8Dk/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/WLEjaFiR8Dk/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/WLEjaFiR8Dk/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/WLEjaFiR8Dk/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Street Food of PK",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-06-14T11:00:06Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "4gDPdNY4aosD8VpK6foJYGtViMw",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "c1m-o6YQJrs"
+      },
+      "snippet": {
+        "publishedAt": "2025-04-06T11:02:24Z",
+        "channelId": "UCcmlf30EsknMs3gW6l3469g",
+        "title": "LEGENDARY KABULI PULAO recipe | 350+ KG Afghan Giant Meat Pulau Prepared | Afghanistan&#39;s Street Food",
+        "description": "LEGENDARY KABULI PULAO recipe | 350+ KG Afghan Giant Meat Pulau Prepared | Afghanistan's Street Food #kabulipulao ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/c1m-o6YQJrs/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/c1m-o6YQJrs/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/c1m-o6YQJrs/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/c1m-o6YQJrs/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/c1m-o6YQJrs/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "نفیل انځورګر ",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-04-06T11:02:24Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "qVmj5dCgysljZI9Cjztk9cC_hxk",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "L6XV3umtznc"
+      },
+      "snippet": {
+        "publishedAt": "2025-04-04T11:06:30Z",
+        "channelId": "UC27y7zyUnetzELbPkmc9unA",
+        "title": "CHACHA KORA SELLING OJHRI AT ROADSIDE | OJHRI PLATE + 5 ROTI JUST RS 100 | OJHRI RECIPE",
+        "description": "ojhri #ojhrirecipe #streetfoodtour CHACHA KORA SELLING OJHRI AT ROADSIDE OJHRI PLATE + 5 ROTI JUST RS 100 OJHRI ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/L6XV3umtznc/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/L6XV3umtznc/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/L6XV3umtznc/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/L6XV3umtznc/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          }
+        },
+        "channelTitle": "Street Food of PK",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-04-04T11:06:30Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "UfkCHNqBcoe9KWS8jCxiJLY4tWU",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "MfoCxaHfjgg"
+      },
+      "snippet": {
+        "publishedAt": "2025-06-26T10:00:06Z",
+        "channelId": "UC27y7zyUnetzELbPkmc9unA",
+        "title": "BEST STREET FOOD MAKING VIDEOS | STREET FOOD IN PAKISTAN",
+        "description": "streetfoodofpk #streetfood #streetfoodtour STREET FOOD YOU HAVE TO TRY! | UNBELIEVABLE STREET FOOD MAKING ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/MfoCxaHfjgg/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/MfoCxaHfjgg/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/MfoCxaHfjgg/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/MfoCxaHfjgg/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/MfoCxaHfjgg/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Street Food of PK",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-06-26T10:00:06Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "rOYTgdrflxAe5nY0nKfo6X6-wBc",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "3Era5fmTH8o"
+      },
+      "snippet": {
+        "publishedAt": "2025-05-01T11:03:00Z",
+        "channelId": "UCg3jWv0Y5nZMzQtVazjBMtA",
+        "title": "STREET FRUIT JUICES | Amazing Roadside Drinks! STREET FOOD VIDEOS COMPILATION - Pakistani Drinks",
+        "description": "Discover incredible Pakistani street drinks! From vibrant colors to unique flavors, we're exploring the best refreshing options to ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/3Era5fmTH8o/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/3Era5fmTH8o/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/3Era5fmTH8o/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/3Era5fmTH8o/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/3Era5fmTH8o/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Street Vendors",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-05-01T11:03:00Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "KUt9c-TtGv0vFr0XpUa1Wq6Ce0I",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "7jIWSXgGUGs"
+      },
+      "snippet": {
+        "publishedAt": "2025-05-15T13:00:12Z",
+        "channelId": "UC-QSV86wFnxY3BV0i33QjBQ",
+        "title": "Top 10 Summer Cold Drinks for Hot Weather | Bangladeshi Street Food Vlog | Food Reviewer | Food Man",
+        "description": "Top 10 Summer Cold Drinks for Hot Weather | Bangladeshi Street Food Vlog | Food Reviewer | Food Man In this video you will ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/7jIWSXgGUGs/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/7jIWSXgGUGs/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/7jIWSXgGUGs/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/7jIWSXgGUGs/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/7jIWSXgGUGs/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Food Man",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-05-15T13:00:12Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "QIRLJ0gg8nvZTaSbsqtcyBs8NOE",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "wWmATZAicNo"
+      },
+      "snippet": {
+        "publishedAt": "2025-05-20T10:10:06Z",
+        "channelId": "UCLHpeSFUgcxD-IguNbYklIA",
+        "title": "WOKE UP EARLY FOR THIS! 😍 INSANE STREET FOOD BREAKFAST | STREET FOOD PAKISTAN",
+        "description": "WOKE UP EARLY FOR THIS! INSANE STREET FOOD BREAKFAST | STREET FOOD PAKISTAN In this video, I woke up early ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/wWmATZAicNo/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/wWmATZAicNo/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/wWmATZAicNo/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/wWmATZAicNo/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/wWmATZAicNo/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Street Food Pakistan",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-05-20T10:10:06Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "Gw5G723O9C-Y1m0L20uKaNgr1TY",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "403cI_qUAJA"
+      },
+      "snippet": {
+        "publishedAt": "2025-04-11T10:40:52Z",
+        "channelId": "UCLHpeSFUgcxD-IguNbYklIA",
+        "title": "YOUNG LADY’s ROADSIDE PARATHA STALL IS WINNING HEARTS ❤️ | CHEAPEST STREET FOOD IN LAHORE",
+        "description": "YOUNG LADY's ROADSIDE PARATHA STALL IS WINNING HEARTS ❤️ | CHEAPEST STREET FOOD IN LAHORE ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/403cI_qUAJA/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/403cI_qUAJA/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/403cI_qUAJA/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/403cI_qUAJA/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/403cI_qUAJA/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Street Food Pakistan",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-04-11T10:40:52Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "dQd5QANrpC5sL9ks5YoxzvDJs3M",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "y5OtL0GlYvo"
+      },
+      "snippet": {
+        "publishedAt": "2025-04-11T12:02:31Z",
+        "channelId": "UC27y7zyUnetzELbPkmc9unA",
+        "title": "PASSIONATE LADY SELLING INDIAN STYLE SAAG PRATHA AT ROAD SIDE | CHEAPEST DESI SAAG PRATHA  IN LAHORE",
+        "description": "streetfoodofpk #saagpratha #lahorestreetfood HARDWORKING LADY SELLING PARATHAS AT ROAD SIDE CHEAPEST DESI ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/y5OtL0GlYvo/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/y5OtL0GlYvo/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/y5OtL0GlYvo/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/y5OtL0GlYvo/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          }
+        },
+        "channelTitle": "Street Food of PK",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-04-11T12:02:31Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "fOfMUPyt8Cx2neakNFlfhmoiqFI",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "uRiK2PRxKZQ"
+      },
+      "snippet": {
+        "publishedAt": "2025-05-12T09:00:06Z",
+        "channelId": "UCOqGRex-aSD33wnjTIZTKfg",
+        "title": "Food Tour Of Lahore&#39;s Most Vibrant Food Market | Cheapest Road Side Breakfast Potato Paratha",
+        "description": "lahorestreetfood #streetfoodvideos #streetfoodtour Food Tour Of Lahore's Most Vibrant Food Market | Cheapest Road Side ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/uRiK2PRxKZQ/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/uRiK2PRxKZQ/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/uRiK2PRxKZQ/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/uRiK2PRxKZQ/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/uRiK2PRxKZQ/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Munday Lahori",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-05-12T09:00:06Z"
+      }
+    }
+  ]
+}

@@ -41,6 +41,10 @@ def main():
         print(run.stderr, end="", flush=True)
         if run.returncode == 0:
             return
+        if "Search Queries per minute" in run.stderr:
+            print("Minute quota reached; resuming in 65 seconds.", flush=True)
+            time.sleep(65)
+            continue
         if "Search Queries per day" not in run.stderr:
             raise SystemExit(run.returncode)
         now = datetime.now(PACIFIC)

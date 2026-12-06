@@ -1,0 +1,1109 @@
+{
+  "resource": "search",
+  "params": {
+    "part": "snippet",
+    "type": "video",
+    "order": "relevance",
+    "regionCode": "PK",
+    "safeSearch": "moderate",
+    "maxResults": 25,
+    "q": "کراچی اسٹریٹ فوڈ",
+    "relevanceLanguage": "ur",
+    "videoDuration": "medium",
+    "publishedAfter": "2025-04-01T00:00:00Z",
+    "publishedBefore": "2025-06-30T23:59:59Z"
+  },
+  "retrieved_utc": "2026-12-06T10:49:22.985745+00:00",
+  "items": [
+    {
+      "kind": "youtube#searchResult",
+      "etag": "y12ae8Vybf9wQng7irIfUJq8JXE",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "pr2D6dRtk5I"
+      },
+      "snippet": {
+        "publishedAt": "2025-04-29T13:00:01Z",
+        "channelId": "UCVDAlA7VCHHAyX1YHglhSyw",
+        "title": "I Tried to Find The Best Beef Qorma in Pakistan (Karachi)",
+        "description": "qorma #beefqorma #challenge #comparison #vlog #foodvlog #danedarkorma #food #foodie #msmvlogs #dumhybhae ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/pr2D6dRtk5I/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/pr2D6dRtk5I/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/pr2D6dRtk5I/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/pr2D6dRtk5I/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/pr2D6dRtk5I/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "MSM Vlogs",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-04-29T13:00:01Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "EtF4uM7sDspGxZuiEuskuTWWJsY",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "PzoocKXyqgs"
+      },
+      "snippet": {
+        "publishedAt": "2025-06-17T09:00:38Z",
+        "channelId": "UCsCxwRx2iLk_21DwBX-1eVw",
+        "title": "Raju Bhai’s Dal Chawal – 75 Kg Sold Daily! | Karachi Street Food Madness",
+        "description": "دال چاول کا ایسا جنون 75 کلو چاول صفا چٹ چند گھنٹوں میں راجو بھائی کے دال چاول صرف کھانا نہیں بلکہ ذائقے کا جادو ہے Name: Raju ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/PzoocKXyqgs/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/PzoocKXyqgs/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/PzoocKXyqgs/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/PzoocKXyqgs/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/PzoocKXyqgs/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Pakistan Kay Sath",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-06-17T09:00:38Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "4DmauahFgfm7u9Eo0AGvM1f8ZiY",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "-UzCvCNCuzw"
+      },
+      "snippet": {
+        "publishedAt": "2025-04-23T07:15:06Z",
+        "channelId": "UCQAZrjj_l1br-7UIdSNii3Q",
+        "title": "Karachi&#39;s FAMOUS Mutton Biryani Street Food Sensation!",
+        "description": "Karachi's FAMOUS Mutton Biryani Street Food Sensation! Discover the unbeatable flavor of Karachi's most famous mutton biryani!",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/-UzCvCNCuzw/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/-UzCvCNCuzw/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/-UzCvCNCuzw/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/-UzCvCNCuzw/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/-UzCvCNCuzw/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "The Food Tracker ",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-04-23T07:15:06Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "MV5LHQV4-4iREmxG1adizJNv8tw",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "gSQqEt2uvQw"
+      },
+      "snippet": {
+        "publishedAt": "2025-05-11T12:10:01Z",
+        "channelId": "UC5FInek0_43S3IqugWHgxuQ",
+        "title": "🇵🇰SPECIAL SPICY SULEMANI TAWA KALEJI FRY - MUTTON LIVER FRIED RECIPE | STREET FOOD TOUR",
+        "description": "Spicy Fried Liver Recipe Mutton Tawa Fry Kaleji | Karachi Famous Street Food Peshwari Masala Tawa Kaleji Fry. People are ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/gSQqEt2uvQw/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/gSQqEt2uvQw/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/gSQqEt2uvQw/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/gSQqEt2uvQw/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/gSQqEt2uvQw/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Food Footage",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-05-11T12:10:01Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "5H8eU0u1FAxWdvf-RlsCMAZODog",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "dWNrjkua0EI"
+      },
+      "snippet": {
+        "publishedAt": "2025-05-07T16:01:27Z",
+        "channelId": "UC5-KB0McWDbWYjnClf-SVRA",
+        "title": "Tawa Kaleji Recipe | Karachi Al Madina Tawa Kaleji Recipe  by Tahir Mehmood Food Secrets",
+        "description": "Hello guys note this recipe for home cooking. Beef/mutton lever 1kg Chilli flake 2 tbl spn Salt to taste 2 tbl spn Crushed coriander ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/dWNrjkua0EI/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/dWNrjkua0EI/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/dWNrjkua0EI/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/dWNrjkua0EI/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          }
+        },
+        "channelTitle": "Tahir Mehmood Food Secrets",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-05-07T16:01:27Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "KPCwbEdmZa93hJDfK_0y7o_egWI",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "vM8fFWfiebs"
+      },
+      "snippet": {
+        "publishedAt": "2025-05-06T07:04:46Z",
+        "channelId": "UC-eA1zJFFW2ZjL5qpBqcnLQ",
+        "title": "Refreshing Tarbooz ka Sharbat - Watermelon Juice Summer Special Drink - Street food Karachi.",
+        "description": "watermelon #summer #drink Hi, I am on YouTube now! Do subscribe to my channel and press the bell icon for the latest ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/vM8fFWfiebs/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/vM8fFWfiebs/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/vM8fFWfiebs/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/vM8fFWfiebs/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/vM8fFWfiebs/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Chalte Chalte VLOG",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-05-06T07:04:46Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "Iyiul-glYURK6K10XqPXQXw723E",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "JjWGEfL8kYI"
+      },
+      "snippet": {
+        "publishedAt": "2025-05-22T12:00:41Z",
+        "channelId": "UCDZ1-5vf6dCR4rC1IkiKKSQ",
+        "title": "Eating Karachi University Students Recommended Food !",
+        "description": "In this video i only eat karachi university students recommend and favourite food at karachi university canteens along with that i ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/JjWGEfL8kYI/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/JjWGEfL8kYI/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/JjWGEfL8kYI/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/JjWGEfL8kYI/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/JjWGEfL8kYI/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Ameer Sultan Vlogs",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-05-22T12:00:41Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "etluZuOTYHRYXrS-XVvt8xvWPbU",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "k2BYT6YCDes"
+      },
+      "snippet": {
+        "publishedAt": "2025-05-10T01:44:36Z",
+        "channelId": "UCLcg_WnTBKYKZg3m1jkngvw",
+        "title": "HARD WORKING AFGHANI KID MAKING CRISPY FRENCH FRIES | STREET FOOD OF KARACHI PAKISTAN",
+        "description": "hardworkingkid #frenchfries #streetfood 12 Years Old Kid Selling FRENCH FRIES | Hardworking Afghani Kid | Famous French ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/k2BYT6YCDes/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/k2BYT6YCDes/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/k2BYT6YCDes/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/k2BYT6YCDes/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          }
+        },
+        "channelTitle": "Rizwan Food",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-05-10T01:44:36Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "5Z7Bj7G4XCtwKMNx9GJR4DbD374",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "rjEvwy8izv0"
+      },
+      "snippet": {
+        "publishedAt": "2025-05-13T12:00:24Z",
+        "channelId": "UCDZ1-5vf6dCR4rC1IkiKKSQ",
+        "title": "Eating Karachi University Students Recommended Food !",
+        "description": "in this video i only eat karachi university students recommend and favourite food at karachi university canteen along with that i ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/rjEvwy8izv0/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/rjEvwy8izv0/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/rjEvwy8izv0/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/rjEvwy8izv0/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/rjEvwy8izv0/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Ameer Sultan Vlogs",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-05-13T12:00:24Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "wlVTPXv9PmSDYuTPyVSFKgodt0g",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "-fFFErg-YjE"
+      },
+      "snippet": {
+        "publishedAt": "2025-06-10T12:34:18Z",
+        "channelId": "UCDZ1-5vf6dCR4rC1IkiKKSQ",
+        "title": "Eating Karachi University Students Recommended Food !",
+        "description": "In this video i only eat karachi university students recommended and favourite food at karachi university canteen alog with that i ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/-fFFErg-YjE/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/-fFFErg-YjE/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/-fFFErg-YjE/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/-fFFErg-YjE/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/-fFFErg-YjE/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Ameer Sultan Vlogs",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-06-10T12:34:18Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "zCp-2kardkAN4e6-rMeHConCRRk",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "zH6FsMV-4Z8"
+      },
+      "snippet": {
+        "publishedAt": "2025-04-15T13:00:02Z",
+        "channelId": "UCVDAlA7VCHHAyX1YHglhSyw",
+        "title": "Exposing Famous Food Vloggers Recommended Places",
+        "description": "youtuber #recommended #food #vlogger #foodie #exposé #dumhybhae #msmvlogs #streetfood #foodstreet #dekhen #psl #ipl ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/zH6FsMV-4Z8/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/zH6FsMV-4Z8/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/zH6FsMV-4Z8/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/zH6FsMV-4Z8/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/zH6FsMV-4Z8/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "MSM Vlogs",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-04-15T13:00:02Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "3R8wOP9wwGKaeJv5PlI8jChZ06E",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "F8EJ58gUikE"
+      },
+      "snippet": {
+        "publishedAt": "2025-05-16T12:00:04Z",
+        "channelId": "UCDZ1-5vf6dCR4rC1IkiKKSQ",
+        "title": "Eating at 3 Iconic Halwa Puri Spots in Karachi | Who Wins The Breakfast Battle ?",
+        "description": "I visited 3 of the most iconic Halwa Puri spots in Karachi to find out which one truly deserves the title of the best desi breakfast !",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/F8EJ58gUikE/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/F8EJ58gUikE/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/F8EJ58gUikE/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/F8EJ58gUikE/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/F8EJ58gUikE/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Ameer Sultan Vlogs",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-05-16T12:00:04Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "0_iJBiHaTt7WQpj7cpAKlpe26BU",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "gurx_GXRV_Q"
+      },
+      "snippet": {
+        "publishedAt": "2025-06-22T12:00:10Z",
+        "channelId": "UCDZ1-5vf6dCR4rC1IkiKKSQ",
+        "title": "Top 10 Aloo Samosa in Karachi !",
+        "description": "In this video, I visit karachi top 10 most famous bakeries and taste their aloo samosa - from pie in the sky to rehmate shereen and ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/gurx_GXRV_Q/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/gurx_GXRV_Q/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/gurx_GXRV_Q/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/gurx_GXRV_Q/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/gurx_GXRV_Q/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Ameer Sultan Vlogs",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-06-22T12:00:10Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "knIrBfyZon119VAWwstpQs6XUBY",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "2hY4Tz0w154"
+      },
+      "snippet": {
+        "publishedAt": "2025-04-22T12:10:00Z",
+        "channelId": "UC5FInek0_43S3IqugWHgxuQ",
+        "title": "🇵🇰 SPECIAL JUNGLE ICE CREAM FALOODA MILKSHAKE | Sev Vermicelli Milk Shake in 4K 60FPS",
+        "description": "Refreshing Noodles Falooda Sev Vermicelli Sevyian icecream Milk Shake Juice! This is totally unbelievable drink in karachi!",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/2hY4Tz0w154/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/2hY4Tz0w154/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/2hY4Tz0w154/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/2hY4Tz0w154/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/2hY4Tz0w154/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Food Footage",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-04-22T12:10:00Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "P-OOA8ibhXAz_rlZhGBpYYzMo6s",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "XG5lkF_DeFo"
+      },
+      "snippet": {
+        "publishedAt": "2025-05-06T15:12:51Z",
+        "channelId": "UCXaNPPYUcJ145Aek0iU9BkA",
+        "title": "Alvigha Restaurant ka Shahi platter or karhai key mazee @focus with fahim",
+        "description": "karachi #food #alvigha #dinner #gulshan #bbq #nightfood #platter Alvigha Restaurant ka Shahi platter or karhai key mazee ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/XG5lkF_DeFo/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/XG5lkF_DeFo/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/XG5lkF_DeFo/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/XG5lkF_DeFo/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/XG5lkF_DeFo/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "focus with fahim ",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-05-06T15:12:51Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "4EUvPumW1IfGaQ5tTh3N2CzXkB4",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "NgU0rSgCppk"
+      },
+      "snippet": {
+        "publishedAt": "2025-04-27T11:09:26Z",
+        "channelId": "UCkhoIj_pJJ-UI2Hms63zOLw",
+        "title": "Karachi ki best nihari konsi hai ? 🥘 Trying famous nihari restaurants in Karachi 😍",
+        "description": "mustafahanifbts #dailyvlogs #funny #challenge #food #entertainment #travelling Trying famous nihari restaurants in Karachi ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/NgU0rSgCppk/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/NgU0rSgCppk/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/NgU0rSgCppk/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/NgU0rSgCppk/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/NgU0rSgCppk/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Mustafa Hanif BTS",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-04-27T11:09:26Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "8zT3d9qGhDxaffdB6DRlIBA3pVQ",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "kB7_8nGWygQ"
+      },
+      "snippet": {
+        "publishedAt": "2025-05-01T13:00:02Z",
+        "channelId": "UCVDAlA7VCHHAyX1YHglhSyw",
+        "title": "Trying Top Nihari,s in Karachi &amp; Find the Best 1 || Konsi Hai No1 ,, Let see || Dumhybhae MSM Vlogs",
+        "description": "nihari #bestnihari #karachi #competition #comparison #vlog #foodvlog #foodie #delhinihari #msmvlogs #dumhybhae #psl #ipl ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/kB7_8nGWygQ/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/kB7_8nGWygQ/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/kB7_8nGWygQ/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/kB7_8nGWygQ/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/kB7_8nGWygQ/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "MSM Vlogs",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-05-01T13:00:02Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "OXu0r5v00s-BGIdeqYHdwlnDc-0",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "MYfpvx3N-PY"
+      },
+      "snippet": {
+        "publishedAt": "2025-04-08T13:46:33Z",
+        "channelId": "UCIhKNNVaG7fuRO-Jpm3kjKw",
+        "title": "Pakistani Street Food Special Egg Burger .The Best Breakfast Egg Sandwiches Karachi",
+        "description": "In this video we will show you about egg burger.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/MYfpvx3N-PY/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/MYfpvx3N-PY/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/MYfpvx3N-PY/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/MYfpvx3N-PY/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/MYfpvx3N-PY/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Gadwad Food Dairy",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-04-08T13:46:33Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "kXpU077gLXntRr-DK9G1PxyoilE",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "pncrqJo6bI8"
+      },
+      "snippet": {
+        "publishedAt": "2025-04-05T15:11:13Z",
+        "channelId": "UCVDAlA7VCHHAyX1YHglhSyw",
+        "title": "Quetta Aur Afghanistan Kay Zaekay Karachi Mein Mutton Karahi Lamb Rosh | LADMIN Dish of Pakhtoons",
+        "description": "meat #heaven #lambroast #muttonrosh #muttoncurry #mutton #karahi #quetta #afghanistan #food #bestfood #restaurant ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/pncrqJo6bI8/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/pncrqJo6bI8/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/pncrqJo6bI8/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/pncrqJo6bI8/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/pncrqJo6bI8/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "MSM Vlogs",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-04-05T15:11:13Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "LXhDaYy4QWkDqFYOgtFTy_nMdGU",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "FEn3OwzOvik"
+      },
+      "snippet": {
+        "publishedAt": "2025-04-09T14:15:06Z",
+        "channelId": "UCQAZrjj_l1br-7UIdSNii3Q",
+        "title": "Pakistan’s Biggest Mix Fruit Chaat | Incredible Cutting &amp; Mixing Skills!",
+        "description": "Pakistan's Biggest Mix Fruit Chaat | Incredible Cutting & Mixing Skills! Watch the incredible making of Pakistan's biggest mix fruit ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/FEn3OwzOvik/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/FEn3OwzOvik/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/FEn3OwzOvik/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/FEn3OwzOvik/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/FEn3OwzOvik/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "The Food Tracker ",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-04-09T14:15:06Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "qOnqKerr2WtqBVu7m6jnPRmcoDw",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "hyuuXKC0Nzw"
+      },
+      "snippet": {
+        "publishedAt": "2025-06-05T14:30:00Z",
+        "channelId": "UCNN0zEHMT-gPiZmt2grqrlw",
+        "title": "I Tried TOP 3 Shawarma in Karachi | WATAN, AL-ARAB, SHAWARMA &amp; MORE | Fans Recommended!",
+        "description": "systemcheck #jahangirbinabdullah #jba In this video, I try the **Top 3 Shawarma spots in Karachi** that YOU recommended in the ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/hyuuXKC0Nzw/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/hyuuXKC0Nzw/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/hyuuXKC0Nzw/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/hyuuXKC0Nzw/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/hyuuXKC0Nzw/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Jahangir Bin Abdullah - JBA",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-06-05T14:30:00Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "pAuVDZT0FVj7vAEEzQhxzctYK8I",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "25Jjmtwcoy0"
+      },
+      "snippet": {
+        "publishedAt": "2025-05-15T12:10:00Z",
+        "channelId": "UC5FInek0_43S3IqugWHgxuQ",
+        "title": "people are crazy  7:30 pm for tawa kaleji spicy maker in karachi - super skills | Asian Street Food",
+        "description": "people are crazy 7:30 pm for tawa kaleji spicy maker in karachi - super skills | Asian Street Food tawa kaleji recipe| kaleji recipe| ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/25Jjmtwcoy0/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/25Jjmtwcoy0/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/25Jjmtwcoy0/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/25Jjmtwcoy0/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/25Jjmtwcoy0/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Food Footage",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-05-15T12:10:00Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "UkQwBPK9gMC753AudsxbFUpjGPs",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "NktBcv4buN8"
+      },
+      "snippet": {
+        "publishedAt": "2025-05-17T08:07:01Z",
+        "channelId": "UCg3soi6DfJ-s7mF0C2V3M_A",
+        "title": "Mawa Rabdri Lassi 😍 100+ DOODH DAHI RABDI LASSI Making | Nonstop Super Fast Lassi Makers",
+        "description": "Pakistani Local Street Drink Mawa Rabdi Lassi Makers. Super Fast Doodh Dahi Healthy Milky Lassi. Hardworking Young Boy ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/NktBcv4buN8/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/NktBcv4buN8/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/NktBcv4buN8/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/NktBcv4buN8/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/NktBcv4buN8/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Rashida Hussain",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-05-17T08:07:01Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "A1ih-08_A4rpcY1ifQ208pfHboc",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "ms0jCS0xSMA"
+      },
+      "snippet": {
+        "publishedAt": "2025-06-17T13:04:55Z",
+        "channelId": "UCVDAlA7VCHHAyX1YHglhSyw",
+        "title": "1$ Dollar Food Challenge At Burns Road Food Street",
+        "description": "food #challenge #foodie #dumhybhae #msmvlogs #foodvlog #streetfood #burnsroad #foodstreet #challengevideo.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/ms0jCS0xSMA/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/ms0jCS0xSMA/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/ms0jCS0xSMA/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/ms0jCS0xSMA/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/ms0jCS0xSMA/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "MSM Vlogs",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-06-17T13:04:55Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "AWOws3GcXlWQOas8iGyIjPO86nQ",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "58Hj9vz6Dyw"
+      },
+      "snippet": {
+        "publishedAt": "2025-06-14T12:11:32Z",
+        "channelId": "UCbsjX51s_u4bb4CVopdaRjQ",
+        "title": "Karachi Street Style Pizza Paratha | Next-Level Pizza Paratha By Geo Life Style #pizzaparatha",
+        "description": "Karachi Street Style Pizza Paratha | Homemade Recipe!! Perfect for snacks, & Children Favourite | بچون کا پسندیدہ کھانا ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/58Hj9vz6Dyw/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/58Hj9vz6Dyw/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/58Hj9vz6Dyw/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/58Hj9vz6Dyw/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/58Hj9vz6Dyw/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Geo Life Style",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-06-14T12:11:32Z"
+      }
+    }
+  ]
+}

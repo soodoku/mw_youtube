@@ -1,0 +1,151 @@
+{
+  "resource": "search",
+  "params": {
+    "part": "snippet",
+    "type": "video",
+    "order": "relevance",
+    "regionCode": "PK",
+    "safeSearch": "moderate",
+    "maxResults": 25,
+    "q": "کراچی کھانے کا ٹھیلا",
+    "relevanceLanguage": "ur",
+    "videoDuration": "short",
+    "publishedAfter": "2025-04-01T00:00:00Z",
+    "publishedBefore": "2025-06-30T23:59:59Z"
+  },
+  "retrieved_utc": "2026-12-06T10:49:23.451110+00:00",
+  "items": [
+    {
+      "kind": "youtube#searchResult",
+      "etag": "qVzhnua-urz1e18PwnaUSv0ERp0",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "VbPLpp1PqlM"
+      },
+      "snippet": {
+        "publishedAt": "2025-06-28T09:26:08Z",
+        "channelId": "UCXrJ1CW1f2Wj1vTkAySuhCQ",
+        "title": "Chatpatti Aloo imli Chana Chaat#shorts #ytshorts#yummyt",
+        "description": "Chatpatti Chana Chaat Recipe #shorts #ytshorts #yummyt.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/VbPLpp1PqlM/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/VbPLpp1PqlM/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/VbPLpp1PqlM/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/VbPLpp1PqlM/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/VbPLpp1PqlM/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Yummy T",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-06-28T09:26:08Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "hP9Be2T_8btfy4JO6JD4uz96Bgw",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "KYWSHXw9dVU"
+      },
+      "snippet": {
+        "publishedAt": "2025-05-26T18:18:49Z",
+        "channelId": "UCn5RJP5CI7a_sSLLUIdLUlg",
+        "title": "Best Kabuli Pulao Chana Chawal | Risalpur #kpkstreets #foodshorts",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/KYWSHXw9dVU/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/KYWSHXw9dVU/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/KYWSHXw9dVU/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/KYWSHXw9dVU/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/KYWSHXw9dVU/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Kpk Streets",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-05-26T18:18:49Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "z3b20-u5ZC7PCLAEEzCudpqZTR8",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "NYWd07jcBmQ"
+      },
+      "snippet": {
+        "publishedAt": "2025-04-18T15:47:14Z",
+        "channelId": "UC_u05pxRFarZkROf5yGf_YA",
+        "title": "Murshid Bun Kabab",
+        "description": "Subscribe For Street Food Videos @NomanKatiyar.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/NYWd07jcBmQ/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/NYWd07jcBmQ/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/NYWd07jcBmQ/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/NYWd07jcBmQ/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/NYWd07jcBmQ/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Noman Katiyar",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-04-18T15:47:14Z"
+      }
+    }
+  ]
+}

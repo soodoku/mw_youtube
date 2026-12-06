@@ -1,0 +1,1119 @@
+{
+  "resource": "search",
+  "params": {
+    "part": "snippet",
+    "type": "video",
+    "order": "relevance",
+    "regionCode": "BD",
+    "safeSearch": "moderate",
+    "maxResults": 25,
+    "q": "ঢাকা খাবারের দোকান",
+    "relevanceLanguage": "bn",
+    "videoDuration": "short",
+    "publishedAfter": "2025-01-01T00:00:00Z",
+    "publishedBefore": "2025-03-31T23:59:59Z"
+  },
+  "retrieved_utc": "2026-12-06T10:48:39.997752+00:00",
+  "items": [
+    {
+      "kind": "youtube#searchResult",
+      "etag": "huOogQ7FTZi0eAM48cUYybi-bRc",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "CkODuyWGUhI"
+      },
+      "snippet": {
+        "publishedAt": "2025-03-12T14:59:34Z",
+        "channelId": "UCqy0UgIt99sMp1g8PfNxILw",
+        "title": "পুরান ঢাকার ফেমাস খাবারের দোকান #foryouシ #food",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/CkODuyWGUhI/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/CkODuyWGUhI/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/CkODuyWGUhI/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/CkODuyWGUhI/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/CkODuyWGUhI/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Fatema Akhter",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-03-12T14:59:34Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "W2cYJYybBNR6ipRZFQfFrHv1fEY",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "82sHjCL737I"
+      },
+      "snippet": {
+        "publishedAt": "2025-02-19T08:54:45Z",
+        "channelId": "UCXK3L3ke6C_yCIjhd844hDw",
+        "title": "পুরান ঢাকার ঐতিহ্যবাহী হানিফ বিরিয়ানি🤤🤤 #shortsviral #food",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/82sHjCL737I/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/82sHjCL737I/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/82sHjCL737I/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/82sHjCL737I/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/82sHjCL737I/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Khalid Hasan",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-02-19T08:54:45Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "5Kp7g846BDpDyxkf6igVoAxvLOo",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "5A50uj0aqW0"
+      },
+      "snippet": {
+        "publishedAt": "2025-03-31T11:18:12Z",
+        "channelId": "UC9NDzY-z8BOr90DrtNkulwQ",
+        "title": "ঢাকা চকবাজার ঐতিহ্যবাহী সরবত / Bangladeshi Food Video / Food দোকান / New Video /",
+        "description": "banglafoodvlog #food #bangladeshfood #foodie #foodforfoodies #banglafoodvlogger #bangladeshcuisine ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/5A50uj0aqW0/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/5A50uj0aqW0/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/5A50uj0aqW0/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/5A50uj0aqW0/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/5A50uj0aqW0/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Food দোকান ",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-03-31T11:18:12Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "ATMnMi8W0diD3dzWLcTSovnqXi8",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "uvQdEFOuEqo"
+      },
+      "snippet": {
+        "publishedAt": "2025-03-09T07:55:39Z",
+        "channelId": "UC9NDzY-z8BOr90DrtNkulwQ",
+        "title": "ঢাকা চকবাজারের ঐতিহ্যবাহী কাবাব /Bangladeshi Food Video /Food দোকান /New Food Video /",
+        "description": "ঢাকা চকবাজারের ৪০০ বছরের পুরাতন ইফতার বাজার এখানে ৫ টাকা থেকে শুরু ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/uvQdEFOuEqo/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/uvQdEFOuEqo/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/uvQdEFOuEqo/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/uvQdEFOuEqo/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/uvQdEFOuEqo/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Food দোকান ",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-03-09T07:55:39Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "ai2R_z2oIu88RbZ45XSX_8JtYYk",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "eXSgyexr5OQ"
+      },
+      "snippet": {
+        "publishedAt": "2025-01-07T08:25:00Z",
+        "channelId": "UCXScA8j4CSiil4wWAUonUnw",
+        "title": "মতিঝিল এ চায়না টাউন?!",
+        "description": "মতিঝিল এ চায়না টাউন?! #food #foodie #eat #metromanvlogs.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/eXSgyexr5OQ/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/eXSgyexr5OQ/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/eXSgyexr5OQ/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/eXSgyexr5OQ/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/eXSgyexr5OQ/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "MetroMan",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-01-07T08:25:00Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "PT9gTEEvaYg55H16MhePTzahDiw",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "1DhcKylWeoI"
+      },
+      "snippet": {
+        "publishedAt": "2025-02-17T08:00:02Z",
+        "channelId": "UCY4GKldwe6pGsbSlE1PlWsw",
+        "title": "৬৯ টাকায় পেট ভরে খেলাম । Best cheesy meatbox and burger in Dhaka #food #cheese #burger #streetfood",
+        "description": "Address - House -26, Block -H , Road - 6 , Mirpur-2 মিরপুর শের এ বাংলা ক্রিকেট স্টেডিয়ামের ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/1DhcKylWeoI/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/1DhcKylWeoI/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/1DhcKylWeoI/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/1DhcKylWeoI/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/1DhcKylWeoI/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Alvee From AR Vlogs ",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-02-17T08:00:02Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "lJP7hhWhpKvkSDiCKvgOIP2ClZA",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "zHRh2Tbz5WI"
+      },
+      "snippet": {
+        "publishedAt": "2025-03-18T16:34:01Z",
+        "channelId": "UCUvXoiDEKI8VZJrr58g4VAw",
+        "title": "গুলশানে জমজমাট ইফতারসামগ্রীর দোকান-রেস্তোরাঁ | DBC NEWS",
+        "description": "Social Media Links: Website: https://dbcnews.tv Facebook: https://www.facebook.com/dbcnews.tv Youtube: ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/zHRh2Tbz5WI/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/zHRh2Tbz5WI/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/zHRh2Tbz5WI/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/zHRh2Tbz5WI/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/zHRh2Tbz5WI/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "DBC NEWS",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-03-18T16:34:01Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "uqsyv7kDU9l0O5ytCRWGKNIC6U8",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "wWrteBSmP0c"
+      },
+      "snippet": {
+        "publishedAt": "2025-02-16T08:00:57Z",
+        "channelId": "UCY4GKldwe6pGsbSlE1PlWsw",
+        "title": "মিরপুরে মজাদার স্ট্রীট ফুড খেলাম Best street food in mirpur #food #seafood #foodie #nehari #chicken",
+        "description": "লোকেশন : মিরপুর দুই জাতীয় সুইমিংপুলের একদম অপোজিটের হোন্ডা গলি ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/wWrteBSmP0c/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/wWrteBSmP0c/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/wWrteBSmP0c/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/wWrteBSmP0c/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/wWrteBSmP0c/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Alvee From AR Vlogs ",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-02-16T08:00:57Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "mm0PQtO7R9RBn2tC_9ghda2FPDY",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "urB_7FUJYqU"
+      },
+      "snippet": {
+        "publishedAt": "2025-03-14T06:12:32Z",
+        "channelId": "UCDTmnoaokO5268ZSv3FwgFA",
+        "title": "মিমের হাঁসের দোকান 👸 #bangladesh food  bikrita mim #vairal video #youtubeshorts #J-Y-3G",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/urB_7FUJYqU/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/urB_7FUJYqU/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/urB_7FUJYqU/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/urB_7FUJYqU/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/urB_7FUJYqU/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "J-Y",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-03-14T06:12:32Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "GkDv6iXraMLBa54rMzWOvKbbi0o",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "Iw8RZxFD0rk"
+      },
+      "snippet": {
+        "publishedAt": "2025-02-23T05:44:58Z",
+        "channelId": "UCbTxSQdmPVEcKuKEy-sH_Jw",
+        "title": "ঢাকার রাস্তার  জমজমাট খাবার নানা ধরনের দোকান।Popular Street Food Dhaka Bangladesh।@3rfuture",
+        "description": "viralvideo #streetfood #amazing #DiabariStreetFood #foodblogger #bangladeshivlogger #uttarakhandgk #UttaraPopular_Street ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/Iw8RZxFD0rk/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/Iw8RZxFD0rk/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/Iw8RZxFD0rk/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/Iw8RZxFD0rk/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/Iw8RZxFD0rk/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "3R FUTURE by Ripon Hossain",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-02-23T05:44:58Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "MB2NP9YY91rOZFqDUzaqnl7gacE",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "W003bPXllxs"
+      },
+      "snippet": {
+        "publishedAt": "2025-03-24T07:34:14Z",
+        "channelId": "UC9NDzY-z8BOr90DrtNkulwQ",
+        "title": "ঢাকা চকবাজারের ঐতিহ্যবাহী ভাইরাল কাবাব 🍖/ Bangladeshi Food Video / Food দোকান / New Video /",
+        "description": "ঢাকার চকবাজারের সেই ঐতিহ্যবাহী ভাইরাল কাবাব যে কাবাব কিনার জন্য ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/W003bPXllxs/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/W003bPXllxs/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/W003bPXllxs/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/W003bPXllxs/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/W003bPXllxs/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Food দোকান ",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-03-24T07:34:14Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "lewCnrovYtjBgjNQLXK-tfEkKCQ",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "nXU-iBFm_Gw"
+      },
+      "snippet": {
+        "publishedAt": "2025-03-02T10:56:33Z",
+        "channelId": "UCBxKv9oTfRsmwMUo0C8h0aw",
+        "title": "চকবাজারে ইফতারের দাম Chawkbazar Iftar Haat",
+        "description": "চকবাজারে ইফতারের দাম Chawkbazar Iftar Haat.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/nXU-iBFm_Gw/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/nXU-iBFm_Gw/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/nXU-iBFm_Gw/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/nXU-iBFm_Gw/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/nXU-iBFm_Gw/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Tanvir LIVE",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-03-02T10:56:33Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "16R7QiYI2qxwZcq07Imv1UHZBl0",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "MsWuacyj63E"
+      },
+      "snippet": {
+        "publishedAt": "2025-01-27T12:00:34Z",
+        "channelId": "UCesV6-hlaWx4E7L1ke55pgA",
+        "title": "মানজার কাবাব এক কথায় সেরা কাবাব। #foodvideo #kebab #manjar #mohammadpur #bestkebab",
+        "description": "এক কথায় সেরা কাবাব এখন পর্যন্ত মানজার কাবাব। আর কোন কথা নেই।",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/MsWuacyj63E/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/MsWuacyj63E/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/MsWuacyj63E/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/MsWuacyj63E/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/MsWuacyj63E/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Shikder Shaheb - শিকদার সাহেব ",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-01-27T12:00:34Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "By651k2bGtdNEKUFDVLYjdvfr-s",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "g5jp-_Ovwpc"
+      },
+      "snippet": {
+        "publishedAt": "2025-03-11T23:26:18Z",
+        "channelId": "UCSxZ1kchz_3Lin3EMDG-lCg",
+        "title": "পুরানা ঢাকার নাজিরাবাজার এলাকা খাবারের দোকান মতি বিরিয়ানি 🥰#shorts #short #trending #streetfood",
+        "description": "পুরানা ঢাকার নাজিরাবাজার এলাকা খাবারের দোকান মতি বিরিয়ানি #shorts ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/g5jp-_Ovwpc/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/g5jp-_Ovwpc/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/g5jp-_Ovwpc/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/g5jp-_Ovwpc/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/g5jp-_Ovwpc/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "MAC Traveller BD . 24M Views 24 hours ago.........",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-03-11T23:26:18Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "P29L4YnpycTUSSZBTqQmk2Yesk4",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "jEsiWonF1cI"
+      },
+      "snippet": {
+        "publishedAt": "2025-02-05T03:40:00Z",
+        "channelId": "UCmCCTsDl-eCKw91shC7ZmMw",
+        "title": "বিলাস বহুল গাড়িতে খাবার দোকান, মিলছে মুখরোচক সব খাবার! | Women Business | Mobile Food Stall |Desh TV",
+        "description": "deshtv #luxurycar #mobilefoodstall #womenbusiness বিলাস বহুল গাড়িতে খাবার দোকান, মিলছে ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/jEsiWonF1cI/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/jEsiWonF1cI/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/jEsiWonF1cI/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/jEsiWonF1cI/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/jEsiWonF1cI/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Desh TV News",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-02-05T03:40:00Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "NVRQ4xdLeF5PFmgmXwko35C3TSo",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "TLPbTSKRKv8"
+      },
+      "snippet": {
+        "publishedAt": "2025-03-11T23:58:01Z",
+        "channelId": "UCSxZ1kchz_3Lin3EMDG-lCg",
+        "title": "পুরানা ঢাকার নাজিরাবাজার এলাকা খাবারের দোকান মতি বিরিয়ানি 🤩🥰#shorts #short #trending #streetfood",
+        "description": "পুরানা ঢাকার নাজিরাবাজার এলাকা খাবারের দোকান মতি বিরিয়ানি #shorts ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/TLPbTSKRKv8/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/TLPbTSKRKv8/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/TLPbTSKRKv8/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/TLPbTSKRKv8/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/TLPbTSKRKv8/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "MAC Traveller BD . 24M Views 24 hours ago.........",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-03-11T23:58:01Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "LFfmUnUQpFMJ1gejzFlIrsDu4MY",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "91LMF1P7PFc"
+      },
+      "snippet": {
+        "publishedAt": "2025-03-11T23:54:09Z",
+        "channelId": "UCSxZ1kchz_3Lin3EMDG-lCg",
+        "title": "পুরানা ঢাকার নাজিরাবাজার এলাকা খাবারের দোকান 🥰#shorts #short #trending #streetfood",
+        "description": "পুরানা ঢাকার নাজিরাবাজার এলাকা খাবারের দোকান #shorts #short #trending #streetfood.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/91LMF1P7PFc/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/91LMF1P7PFc/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/91LMF1P7PFc/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/91LMF1P7PFc/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/91LMF1P7PFc/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "MAC Traveller BD . 24M Views 24 hours ago.........",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-03-11T23:54:09Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "0k05iZvL8LdA63Lw3uv3-FjE6dI",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "HEAjq0GYaWw"
+      },
+      "snippet": {
+        "publishedAt": "2025-02-18T14:45:52Z",
+        "channelId": "UCesV6-hlaWx4E7L1ke55pgA",
+        "title": "নওশাদের চিকেন স্যুপ আর লুচি। #foodvideo #food #streetfood #vlog #shikder #soup #chicken",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/HEAjq0GYaWw/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/HEAjq0GYaWw/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/HEAjq0GYaWw/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/HEAjq0GYaWw/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/HEAjq0GYaWw/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Shikder Shaheb - শিকদার সাহেব ",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-02-18T14:45:52Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "6VdhF_bQ9LPXFVsJSE5HFfvEKJk",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "IwvIJ2jPR28"
+      },
+      "snippet": {
+        "publishedAt": "2025-01-05T14:58:18Z",
+        "channelId": "UCYvoGjXlpCpzDwLufxDyw8Q",
+        "title": "দুধ চা বিক্রি করে লাখপতি #চা #ca #food #viral #short #viral2025",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/IwvIJ2jPR28/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/IwvIJ2jPR28/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/IwvIJ2jPR28/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/IwvIJ2jPR28/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/IwvIJ2jPR28/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Tms Tamim ",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-01-05T14:58:18Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "evCmGDapDqpmojniQqsnLYFLWLM",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "rspEde15XHo"
+      },
+      "snippet": {
+        "publishedAt": "2025-03-30T13:45:05Z",
+        "channelId": "UCkuuozYFCcJhSu61JgXekAA",
+        "title": "বিয়ে বাড়ির সমস্ত খাবার আমার খুব পছন্দের #shorts  #viralvideo  #food",
+        "description": "বিয়ে বাড়ির সমস্ত খাবার আমার খুব পছন্দের #shorts #viralvideo #food.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/rspEde15XHo/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/rspEde15XHo/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/rspEde15XHo/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/rspEde15XHo/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/rspEde15XHo/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "pratiksha vlogs",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-03-30T13:45:05Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "1ErBoBHD6s5w-m6Vmp6gdf7JQOU",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "5JbPhWMcrBU"
+      },
+      "snippet": {
+        "publishedAt": "2025-02-01T04:00:04Z",
+        "channelId": "UCZ3OWOS2FqJam29_4UCFGMw",
+        "title": "রাজু ভাইর পিনিক ঝাল মুড়ি🔥🔥Spicy Pinik Jhal Muri🥵🔥Master of Pinik Jhal Muri Maker🔥#shorts #jhalmuri",
+        "description": "রাজু ভাইর পিনিক ঝাল মুড়ি    Spicy Pinik Jhal Muri Master of Pinik Jhal Muri Maker  #shorts ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/5JbPhWMcrBU/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/5JbPhWMcrBU/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/5JbPhWMcrBU/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/5JbPhWMcrBU/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/5JbPhWMcrBU/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Taste And Bite",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-02-01T04:00:04Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "hx0DzFrx4I81IRVqkms8fxvTNpU",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "djVyeaZOjaY"
+      },
+      "snippet": {
+        "publishedAt": "2025-03-26T08:58:41Z",
+        "channelId": "UC54c-LBpUWI-wFaK-wUmQ5g",
+        "title": "জনপ্রিয় খাবার শর্মা কিভাবে তৈরি করে দেখুন | Shawarma",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/djVyeaZOjaY/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/djVyeaZOjaY/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/djVyeaZOjaY/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/djVyeaZOjaY/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/djVyeaZOjaY/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "MD NURNOBY",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-03-26T08:58:41Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "D4LlJ1S7unfpt30KXDcAsJLFnf4",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "rgl6PUXTKV0"
+      },
+      "snippet": {
+        "publishedAt": "2025-02-01T12:01:06Z",
+        "channelId": "UCSwxZJwKRUIAR9uzqnpZ0uQ",
+        "title": "রাস্তার পাশে মিষ্টির দোকান ঢাকা মতিঝিলে #streetfood #motijheel #food #rashedsparks #shorts",
+        "description": "মতিঝিলের ভাইরাল মিষ্টির দোকান, রাস্তার পাশে মিষ্টির দোকান ঢাকা ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/rgl6PUXTKV0/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/rgl6PUXTKV0/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/rgl6PUXTKV0/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/rgl6PUXTKV0/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/rgl6PUXTKV0/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Rashed sparks",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-02-01T12:01:06Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "5UM5oGPddjT-T0XMHXhbNF928EY",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "FlL1lnOyXeU"
+      },
+      "snippet": {
+        "publishedAt": "2025-03-06T07:46:42Z",
+        "channelId": "UCXScA8j4CSiil4wWAUonUnw",
+        "title": "বাংলাদেশের সেরা ঝুরা হালিম? যার প্রতি লোকমাতেই মাংস!",
+        "description": "বাংলাদেশের সেরা ঝুরা হালিম? যার প্রতি লোকমাতেই মাংস! #food #foodie #eat ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/FlL1lnOyXeU/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/FlL1lnOyXeU/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/FlL1lnOyXeU/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/FlL1lnOyXeU/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/FlL1lnOyXeU/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "MetroMan",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-03-06T07:46:42Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "yS2wPMFre78yHxCCnSOeACTksN0",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "m8XBV-XyOwI"
+      },
+      "snippet": {
+        "publishedAt": "2025-02-03T07:18:46Z",
+        "channelId": "UCsBw94JeTl0PvZpb2oDH_4g",
+        "title": "হাজারীবাগ এর বিখ্যাত বিরিয়ানির দোকান, বিখ্যাত রেস্টুরেন্টে ৪০ বছর ধরে বিরিয়ানির ব্যবসা",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/m8XBV-XyOwI/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/m8XBV-XyOwI/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/m8XBV-XyOwI/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/m8XBV-XyOwI/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/m8XBV-XyOwI/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "FOOD 60",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-02-03T07:18:46Z"
+      }
+    }
+  ]
+}

@@ -1,0 +1,1099 @@
+{
+  "resource": "search",
+  "params": {
+    "part": "snippet",
+    "type": "video",
+    "order": "relevance",
+    "regionCode": "PK",
+    "safeSearch": "moderate",
+    "maxResults": 25,
+    "q": "Karachi food stall",
+    "relevanceLanguage": "en",
+    "videoDuration": "long",
+    "publishedAfter": "2025-01-01T00:00:00Z",
+    "publishedBefore": "2025-03-31T23:59:59Z"
+  },
+  "retrieved_utc": "2026-12-06T10:49:14.662810+00:00",
+  "items": [
+    {
+      "kind": "youtube#searchResult",
+      "etag": "IRMkHwlr7w-_7Mh7TnBlv7Z2WUQ",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "Ud-a-a6ZXY8"
+      },
+      "snippet": {
+        "publishedAt": "2025-02-07T22:00:21Z",
+        "channelId": "UCPzdxhSDNV4gLWNlGWLphQA",
+        "title": "KARACHI’S LEGENDARY DAIGI BIRYANI RECIPE COMPLETE MAKING: HOW WE MADE THE BEST CHICKEN BIRYANI PK",
+        "description": "chickenbiryani #karachistreetfood #pakistanistreetfood This is NOT just another Biryani recipe—this is Karachi's LEGENDARY ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/Ud-a-a6ZXY8/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/Ud-a-a6ZXY8/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/Ud-a-a6ZXY8/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/Ud-a-a6ZXY8/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/Ud-a-a6ZXY8/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Street Crop",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-02-07T22:00:21Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "wRaG60KsEeHMjCZxtFwyTYmc0kM",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "s0hE4Eh4rIM"
+      },
+      "snippet": {
+        "publishedAt": "2025-03-16T09:01:07Z",
+        "channelId": "UCt8NJjYKc2aT3T0TnbcWxSw",
+        "title": "Village Food in Karachi | Traditional Crispy Bhindi, Chawal ki Roti, Saag, Fish | Pure Sindhi Food",
+        "description": "In this video, Zia Tabarak visits Otaq Restaurant in Gulistan-e-Jauhar, Karachi, to experience pure, authentic village-style Sindhi ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/s0hE4Eh4rIM/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/s0hE4Eh4rIM/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/s0hE4Eh4rIM/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/s0hE4Eh4rIM/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/s0hE4Eh4rIM/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Street Food PK",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-03-16T09:01:07Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "NQENDjJs5x8AAH79AucgpYpOwN4",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "4ZSa2by0DmA"
+      },
+      "snippet": {
+        "publishedAt": "2025-01-19T13:00:09Z",
+        "channelId": "UCfFANGTVMg2tbbld2qJbWqQ",
+        "title": "AMAZING STREET FOOD OF KARACHI PAKISTAN | LATEST STREET FOOD VIDEOS COLLECTION |PAKISTANI FOOD VIDEO",
+        "description": "AMAZING STREET FOOD OF KARACHI PAKISTAN | LATEST STREET FOOD VIDEOS COLLECTION |PAKISTANI FOOD VIDEO ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/4ZSa2by0DmA/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/4ZSa2by0DmA/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/4ZSa2by0DmA/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/4ZSa2by0DmA/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/4ZSa2by0DmA/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Foodies Mood",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-01-19T13:00:09Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "DyQtXGlLVp8U-NeOGVRbNfyxf84",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "ELMu0d1NYUM"
+      },
+      "snippet": {
+        "publishedAt": "2025-03-04T09:00:28Z",
+        "channelId": "UCt8NJjYKc2aT3T0TnbcWxSw",
+        "title": "Top Ramadan Street Food in Pakistan | Best of Iftar &amp; Sehri in 5 Cities | Food Compilation",
+        "description": "Ramadan is a time of spiritual reflection and incredible food experiences across Pakistan. In this video, we explore the most ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/ELMu0d1NYUM/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/ELMu0d1NYUM/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/ELMu0d1NYUM/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/ELMu0d1NYUM/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/ELMu0d1NYUM/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Street Food PK",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-03-04T09:00:28Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "w9EVNixYKML8v3Ti3RANSrJ3OuM",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "15fyHVIN_Gk"
+      },
+      "snippet": {
+        "publishedAt": "2025-03-23T12:45:00Z",
+        "channelId": "UCt8NJjYKc2aT3T0TnbcWxSw",
+        "title": "Food Across Border | Old Delhi &amp; Karachi&#39;s Best Street Food | India vs Pakistan @delhifoodwalks",
+        "description": "Zia Tabarak and Anubhav Sapra ft. @delhifoodwalks come together once again for an unforgettable journey through the iftar ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/15fyHVIN_Gk/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/15fyHVIN_Gk/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/15fyHVIN_Gk/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/15fyHVIN_Gk/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/15fyHVIN_Gk/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Street Food PK",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-03-23T12:45:00Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "OvfFPgPARFY75PZUKxD_fi0Hglg",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "pofFx2OkFkU"
+      },
+      "snippet": {
+        "publishedAt": "2025-03-03T09:24:41Z",
+        "channelId": "UCd6TiAWzTgmlEmFrYjh8nmQ",
+        "title": "First iftar at oldest food street of Karachi 😍",
+        "description": "mustafahanif #dailyvlogs #entertainment #ramzanvlogs #funny #familyvlogs First iftar at oldest food street of Karachi.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/pofFx2OkFkU/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/pofFx2OkFkU/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/pofFx2OkFkU/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/pofFx2OkFkU/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/pofFx2OkFkU/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Mustafa Hanif",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-03-03T09:24:41Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "aiA2kAhdYXLJa-lJ3JX8A1iy0Jw",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "jNI9sZPPSeM"
+      },
+      "snippet": {
+        "publishedAt": "2025-02-28T13:01:14Z",
+        "channelId": "UCoqGJPtvsPpALlhtqB1lcHA",
+        "title": "Full Day of Overeating the BEST Food in Karachi Pakistan!! 🇵🇰",
+        "description": "Food Locations: Haji Ghaseeta Haleem: https://maps.app.goo.gl/uxDUEGvfQStQQJYd8 Kavita Didi's Pav Bhaji: ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/jNI9sZPPSeM/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/jNI9sZPPSeM/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/jNI9sZPPSeM/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/jNI9sZPPSeM/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/jNI9sZPPSeM/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Chris Lewis",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-02-28T13:01:14Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "h622_SIhFEZyyYs35E3VNg06bPI",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "t3Zc7_MepHc"
+      },
+      "snippet": {
+        "publishedAt": "2025-03-10T09:01:44Z",
+        "channelId": "UCt8NJjYKc2aT3T0TnbcWxSw",
+        "title": "Iftar at Hussainabad Food Street | Ultimate Karachi Street Food in Ramadan 2025",
+        "description": "Karachi's street food scene comes alive during Ramzan, and one of the most popular spots for Iftar is the famous Hussainabad ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/t3Zc7_MepHc/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/t3Zc7_MepHc/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/t3Zc7_MepHc/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/t3Zc7_MepHc/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/t3Zc7_MepHc/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Street Food PK",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-03-10T09:01:44Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "GEQXEbR1vbTAb1UZv0XKtWLUyUE",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "sHKyX9BBCYs"
+      },
+      "snippet": {
+        "publishedAt": "2025-03-29T12:45:04Z",
+        "channelId": "UCt8NJjYKc2aT3T0TnbcWxSw",
+        "title": "Khao Galli of Karachi | Huge Variety of Food, Handi, Karahi, BBQ, Continental | Best for Families",
+        "description": "The Ultimate Fusion of Fine Dine in Street Food Style | KhaoGali Khao Galli Location: ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/sHKyX9BBCYs/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/sHKyX9BBCYs/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/sHKyX9BBCYs/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/sHKyX9BBCYs/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/sHKyX9BBCYs/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Street Food PK",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-03-29T12:45:04Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "iS_tc65VEJDQbLvoi9n9I1ACves",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "z9DHHRpTs-4"
+      },
+      "snippet": {
+        "publishedAt": "2025-02-25T13:01:27Z",
+        "channelId": "UCoqGJPtvsPpALlhtqB1lcHA",
+        "title": "I spoke Fluent Urdu and got Unlimited FREE Food in Pakistan (again) 🇵🇰",
+        "description": "Pakistan is often thought of as a dangerous country, but on the contrary, the locals are some of the nicest and most hospitable ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/z9DHHRpTs-4/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/z9DHHRpTs-4/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/z9DHHRpTs-4/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/z9DHHRpTs-4/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/z9DHHRpTs-4/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Chris Lewis",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-02-25T13:01:27Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "uLIC1GzKIjKcqqcJV18uqaVI3ic",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "-dhJtTvcqGA"
+      },
+      "snippet": {
+        "publishedAt": "2025-03-13T07:12:00Z",
+        "channelId": "UCD-1k000HHhsYztL4Ra1dDg",
+        "title": "CULT RAMADAN STREET FOOD VENDORS in PAKISTAN | Ultimate Karachi Street Food in Ramadan 2025",
+        "description": "CULT RAMADAN STREET FOOD VENDORS IN PAKISTANI FOOD MARKET | ULTIMATE KARACHI STREET FOOD IN ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/-dhJtTvcqGA/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/-dhJtTvcqGA/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/-dhJtTvcqGA/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/-dhJtTvcqGA/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/-dhJtTvcqGA/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Must Taste",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-03-13T07:12:00Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "LMlRxm0Y7zlMK6dWUzqImwkeeHA",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "CguWWwsZPnA"
+      },
+      "snippet": {
+        "publishedAt": "2025-01-28T13:00:15Z",
+        "channelId": "UCt8NJjYKc2aT3T0TnbcWxSw",
+        "title": "Karachi Dhoraji Food Street pe Bhook Lagi | Mutton Karhai, BBQ Platter, Burgers | Street Food PK",
+        "description": "Karachi, the heart of Pakistan's food scene, is known for its incredible diversity of flavors, vibrant food streets, and the constant ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/CguWWwsZPnA/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/CguWWwsZPnA/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/CguWWwsZPnA/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/CguWWwsZPnA/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/CguWWwsZPnA/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Street Food PK",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-01-28T13:00:15Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "dBP4412e4U5j-zf4MbPPPXhkPVc",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "45Tgf2M1Bb0"
+      },
+      "snippet": {
+        "publishedAt": "2025-01-22T14:25:18Z",
+        "channelId": "UCFgNFVvOtVRg5Zgn2xGJQcw",
+        "title": "Karachi&#39;s Best Winter Bazar 2025 | Handmade Items &amp; Food Stalls For Karachiites | Hello Karachi",
+        "description": "winterbazar #karachi #handmadecrafts #foodstalls #karachiites #Hellokarachi #DiscoverPakistan Explore Winter Bazar 2025 ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/45Tgf2M1Bb0/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/45Tgf2M1Bb0/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/45Tgf2M1Bb0/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/45Tgf2M1Bb0/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/45Tgf2M1Bb0/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Discover Pakistan",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-01-22T14:25:18Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "VjM_WmiA8id-IYxqJlO3-R-u2ig",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "bN3_WCJsJyU"
+      },
+      "snippet": {
+        "publishedAt": "2025-03-18T12:46:59Z",
+        "channelId": "UCt8NJjYKc2aT3T0TnbcWxSw",
+        "title": "Ramzan Behind Bars | 7500 Prisoners&#39; Iftari in Karachi Jail",
+        "description": "Karachi Central Jail, established in 1899, is one of Pakistan's oldest and largest correctional facilities. While it primarily serves as ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/bN3_WCJsJyU/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/bN3_WCJsJyU/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/bN3_WCJsJyU/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/bN3_WCJsJyU/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/bN3_WCJsJyU/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Street Food PK",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-03-18T12:46:59Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "q9LPhiMfIeqouIaUegnp3vp-cKs",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "ArHC_18gF1Q"
+      },
+      "snippet": {
+        "publishedAt": "2025-01-25T10:06:06Z",
+        "channelId": "UCc_kkdKkpoxK3BOwoY2jmkg",
+        "title": "CHEAPEST STREET FOOD OF ISLAMABAD, PAKISTAN | ULTIMATE STREET FOOD PAKISTAN VIDEO COMPILATION",
+        "description": "CHEAPEST STREET FOOD OF ISLAMABAD, PAKISTAN | ULTIMATE STREET FOOD PAKISTAN VIDEO COMPILATION ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/ArHC_18gF1Q/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/ArHC_18gF1Q/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/ArHC_18gF1Q/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/ArHC_18gF1Q/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/ArHC_18gF1Q/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "The Street Eats",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-01-25T10:06:06Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "R9BUw2Q3x3vfxXqwEgJC2qrf8jA",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "1gRhx_yf0Wg"
+      },
+      "snippet": {
+        "publishedAt": "2025-01-18T07:48:50Z",
+        "channelId": "UCbKHjNv3DBqANFpp2xMLnxQ",
+        "title": "24 Hours Overeating Pakistani Street Food With No Money! 🇵🇰",
+        "description": "I spent a full day in Karachi, Pakistan, to try the best street food from morning until night. ______ Follow me on Instagram and have ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/1gRhx_yf0Wg/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/1gRhx_yf0Wg/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/1gRhx_yf0Wg/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/1gRhx_yf0Wg/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/1gRhx_yf0Wg/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Wild CARLOS appeared!",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-01-18T07:48:50Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "Wzqjht0fudaNmt5DZaFKs0GA-xc",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "esHZUxW8O4U"
+      },
+      "snippet": {
+        "publishedAt": "2025-03-08T14:17:36Z",
+        "channelId": "UCvwyFqbISH8SW3Hn_7-LOmQ",
+        "title": "Explore Ramswami Ranchoreline Karachi| Ramadan Sehri | Street Food | Ramadan Special Vlog",
+        "description": "Hello friends! Assalamualikum! I hope you're all doing well. Today, I'm excited to take you on a tour of the Ramswami ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/esHZUxW8O4U/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/esHZUxW8O4U/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/esHZUxW8O4U/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/esHZUxW8O4U/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          }
+        },
+        "channelTitle": "Pak Amazing Plus",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-03-08T14:17:36Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "5aomqJhlIBY_Xp2Z2LBk0X5XpPI",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "xJSWrskKjEc"
+      },
+      "snippet": {
+        "publishedAt": "2025-03-03T13:56:16Z",
+        "channelId": "UCPy9oAUeJtMKWed5aeRvlNQ",
+        "title": "Top 3 Spicy Dishes 🔥in Karachi | Pakistan Street Food | Ar Rehman Biryani | Bun kabab 📍| Foodistan",
+        "description": "Welcome to Foodistan! 🍽️ Your ultimate food adventure across Pakistan and beyond! From sizzling street food stalls to luxurious ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/xJSWrskKjEc/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/xJSWrskKjEc/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/xJSWrskKjEc/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/xJSWrskKjEc/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/xJSWrskKjEc/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Foodistan",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-03-03T13:56:16Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "UwAUIIjk-wAQPivUpKFVMo_dEiQ",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "CoVxBHifKPs"
+      },
+      "snippet": {
+        "publishedAt": "2025-03-14T11:00:55Z",
+        "channelId": "UC27y7zyUnetzELbPkmc9unA",
+        "title": "EARLY MORNING FAMOUS BREAKFAST IN PAKISTAN |MOST VIRAL STREET FOOD VIDEOS COLLECTION | DESI NASHTA",
+        "description": "streetfoodtour #food #pakistanstreetfood EARLY MORNING FAMOUS BREAKFAST IN PAKISTAN |MOST VIRAL STREET FOOD ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/CoVxBHifKPs/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/CoVxBHifKPs/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/CoVxBHifKPs/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          }
+        },
+        "channelTitle": "Street Food of PK",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-03-14T11:00:55Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "W4jS9sSaNjROMroOXQZUnX4nQZk",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "GCW2Pjs1YVQ"
+      },
+      "snippet": {
+        "publishedAt": "2025-03-24T08:00:03Z",
+        "channelId": "UCVDAlA7VCHHAyX1YHglhSyw",
+        "title": "Ultimate food of Hussainabad  || Food Walk || 4 patty beef burger || 1 kg deg || Desi Khabby",
+        "description": "dumhybhae #msmvlogs #food #hussainabad #hussainabadfoodstreet #sehri #seheri #saeedmirani #trending #famousfood ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/GCW2Pjs1YVQ/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/GCW2Pjs1YVQ/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/GCW2Pjs1YVQ/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/GCW2Pjs1YVQ/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/GCW2Pjs1YVQ/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "MSM Vlogs",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-03-24T08:00:03Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "9WHj9shuXvMI37oEzH-5ccuq04o",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "Wvv29j6DAkc"
+      },
+      "snippet": {
+        "publishedAt": "2025-03-23T07:15:06Z",
+        "channelId": "UCdII8wc3bNM0BoHPr9-Jhvw",
+        "title": "INSANE PAKISTANI STREET FOOD YOU HAVE TO TRY! 🤩 UNBELIEVABLE STREET FOOD MAKING | FOOD VIDEOS",
+        "description": "Enjoy Watching Dont Forget To Subscribe. Assalam o Alaikum INSANE PAKISTANI STREET FOOD YOU HAVE TO TRY!",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/Wvv29j6DAkc/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/Wvv29j6DAkc/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/Wvv29j6DAkc/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/Wvv29j6DAkc/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/Wvv29j6DAkc/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Street Food Tour",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-03-23T07:15:06Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "-SBmFulbbT-Yro0HVvZRhRrgLSU",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "E4MEaDwntio"
+      },
+      "snippet": {
+        "publishedAt": "2025-02-03T13:33:48Z",
+        "channelId": "UCyBHwj3Uy-CX6_bF4KDkL3g",
+        "title": "Hindus Street Food Market in Pakistan 🇵🇰 || Pakistani Hindu Food Stalls || Hindus Night Street Food",
+        "description": "Hindus Street Food Market in Pakistan || Pakistani Hindu Food Stalls || Hindus Night Street Food Title: **Hindus Street Food ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/E4MEaDwntio/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/E4MEaDwntio/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/E4MEaDwntio/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/E4MEaDwntio/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          }
+        },
+        "channelTitle": "Rohan Parmar Vlogs",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-02-03T13:33:48Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "fFJsBAuNgvIUBNPb_CCi2XrFTNg",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "vPakTmrPCaM"
+      },
+      "snippet": {
+        "publishedAt": "2025-02-21T07:00:06Z",
+        "channelId": "UCOqGRex-aSD33wnjTIZTKfg",
+        "title": "HARDWORKING WOMEN SELLING BREAKFAST AT ROADSIDE | CHEAPEST WOMEN&#39;S STREET FOOD PAKISTAN",
+        "description": "pakistanstreetfood #pakistanicuisine #streetfood #lahorestreetfood #streetfoodtour #mundaylahori HARDWORKING WOMEN ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/vPakTmrPCaM/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/vPakTmrPCaM/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/vPakTmrPCaM/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/vPakTmrPCaM/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/vPakTmrPCaM/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Munday Lahori",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-02-21T07:00:06Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "1q2pI6LyoXNELr4x6OakYyv3MWU",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "yDe7DRd84go"
+      },
+      "snippet": {
+        "publishedAt": "2025-02-08T07:14:06Z",
+        "channelId": "UCQAZrjj_l1br-7UIdSNii3Q",
+        "title": "TASTY KARACHI STREET FOOD VIDEO COMPILATION – YOU WON’T BELIEVE THESE FOOD RECIPES! THE FOOD TRACKER",
+        "description": "TASTY KARACHI STREET FOOD VIDEO COMPILATION – YOU WON'T BELIEVE THESE FOOD RECIPES! THE FOOD ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/yDe7DRd84go/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/yDe7DRd84go/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/yDe7DRd84go/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/yDe7DRd84go/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/yDe7DRd84go/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "The Food Tracker ",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-02-08T07:14:06Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "X8wDJ6WpoDhGhy1KJK82NgBIcd4",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "HwfBhikM2LQ"
+      },
+      "snippet": {
+        "publishedAt": "2025-03-16T08:45:45Z",
+        "channelId": "UC-eA1zJFFW2ZjL5qpBqcnLQ",
+        "title": "Karachi Oldest Kharadar Iftar Gali – Ramadan Street Food – Street Food Pakistan – Ramadan Food.",
+        "description": "Iftar #Ramadan #streetfood #kharadar I am on YouTube now! Do subscribe to my channel and press the bell icon for the latest ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/HwfBhikM2LQ/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/HwfBhikM2LQ/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/HwfBhikM2LQ/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/HwfBhikM2LQ/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/HwfBhikM2LQ/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Chalte Chalte VLOG",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-03-16T08:45:45Z"
+      }
+    }
+  ]
+}

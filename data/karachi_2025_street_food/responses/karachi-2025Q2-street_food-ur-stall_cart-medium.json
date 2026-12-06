@@ -1,0 +1,102 @@
+{
+  "resource": "search",
+  "params": {
+    "part": "snippet",
+    "type": "video",
+    "order": "relevance",
+    "regionCode": "PK",
+    "safeSearch": "moderate",
+    "maxResults": 25,
+    "q": "کراچی کھانے کا ٹھیلا",
+    "relevanceLanguage": "ur",
+    "videoDuration": "medium",
+    "publishedAfter": "2025-04-01T00:00:00Z",
+    "publishedBefore": "2025-06-30T23:59:59Z"
+  },
+  "retrieved_utc": "2026-12-06T10:49:23.690680+00:00",
+  "items": [
+    {
+      "kind": "youtube#searchResult",
+      "etag": "tzS34zE_kCPabVopWpJ-jY63g9A",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "mYxr8tTFTmk"
+      },
+      "snippet": {
+        "publishedAt": "2025-06-23T08:59:05Z",
+        "channelId": "UCsCxwRx2iLk_21DwBX-1eVw",
+        "title": "Karachi Ka Sasta Aur Zabardast Thaila Dhaba | Daal, Sabzi &amp; Chicken Qorma Only Rs. 80 to 120!”",
+        "description": "پیسے کم، ذائقہ بم کراچی کا کراچی کا ٹھیلا ڈھابہ سبزی ، دال ، 80روپے ، چکن قورمہ 120 اور باقی سالن بھی نہایت سستے اور اعلی ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/mYxr8tTFTmk/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/mYxr8tTFTmk/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/mYxr8tTFTmk/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/mYxr8tTFTmk/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/mYxr8tTFTmk/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Pakistan Kay Sath",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-06-23T08:59:05Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "-82uttO0ExxpupffE-tGNGfrRmg",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "b5Fy5tQ6JOY"
+      },
+      "snippet": {
+        "publishedAt": "2025-06-21T19:00:06Z",
+        "channelId": "UCXkIZEo4YiNVvqKOP571EgA",
+        "title": "Shahid bhai ke Daal Chawal just in Rs 50 Plat سال پرانا دال چاول کا ٹھیلا 25کراچی میں 💯💯",
+        "description": "Tariq Road Rabi Centre designer Gale Ke Piche. #food #streetfood #foodie #daalchawal #karachi #india.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/b5Fy5tQ6JOY/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/b5Fy5tQ6JOY/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/b5Fy5tQ6JOY/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/b5Fy5tQ6JOY/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          }
+        },
+        "channelTitle": "Swad in PK",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-06-21T19:00:06Z"
+      }
+    }
+  ]
+}

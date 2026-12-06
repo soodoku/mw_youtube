@@ -1,0 +1,63 @@
+{
+  "resource": "search",
+  "params": {
+    "part": "snippet",
+    "type": "video",
+    "order": "relevance",
+    "regionCode": "PK",
+    "safeSearch": "moderate",
+    "maxResults": 25,
+    "q": "کراچی سڑک کنارے کھانا",
+    "relevanceLanguage": "ur",
+    "videoDuration": "medium",
+    "publishedAfter": "2025-01-01T00:00:00Z",
+    "publishedBefore": "2025-03-31T23:59:59Z"
+  },
+  "retrieved_utc": "2026-12-06T10:49:18.229100+00:00",
+  "items": [
+    {
+      "kind": "youtube#searchResult",
+      "etag": "ZMp4HrkpnfDpXC3lKr0OO0c5nQs",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "HgFOlS0tZfs"
+      },
+      "snippet": {
+        "publishedAt": "2025-03-07T10:10:12Z",
+        "channelId": "UCNyBz2_G9bm6MpdId-C5gkA",
+        "title": "Saudi Arabia Mein Apni Transport Company Kholain | Ghar Se Door Kamai Ka Best Option!",
+        "description": "Saudi Arabia Mein Apni Transport Company Kholain | Ghar Se Door Kamai Ka Best Option! Video link ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/HgFOlS0tZfs/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/HgFOlS0tZfs/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/HgFOlS0tZfs/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/HgFOlS0tZfs/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/HgFOlS0tZfs/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Import Export with Usman",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-03-07T10:10:12Z"
+      }
+    }
+  ]
+}
