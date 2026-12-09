@@ -74,7 +74,10 @@ def generate(snapshot, target, out):
     sample = []
     channels = set()
     videos = set()
+    publication_days = set()
+    image_total = 0
     filming_dates = 0
+    local_search_only = {}
     for city in ("delhi", "dhaka", "ho_chi_minh_city", "karachi", "london"):
         folder = snapshot.with_name(city + snapshot.name.removeprefix("delhi"))
         size = target if city == "delhi" else 100
@@ -87,12 +90,30 @@ def generate(snapshot, target, out):
         videos.update(ids)
         channels.update(r["channel_id"] for r in stats["channel_counts"])
         filming_dates += stats["recording_dates_supplied"]
+        routes = {vid: set() for vid in ids}
+        for hit in read(folder / "search_hits.csv"):
+            if hit["video_id"] in ids and hit["in_requested_window"] == "1":
+                routes[hit["video_id"]].add(hit["query_language"])
+        if not all(routes.values()):
+            raise ValueError(f"Selected video without an in-window hit in {folder}")
+        local_search_only[city] = sum("en" not in langs for langs in routes.values())
+        if city == "delhi":
+            languages = routes
+        receipt_dir = folder / "frames" / "per_minute"
+        city_images = sum(
+            len(json.loads((receipt_dir / vid / "complete.json").read_text())["frames"])
+            for vid in ids
+        )
+        image_total += city_images
+        city_days = {r["published_utc"][:10] for r in city_rows}
+        publication_days.update(city_days)
         values = [
             city.replace("_", " ").title(),
             size,
+            f"{city_images:,}",
             stats["channels"],
             stats["single_upload_channels"],
-            len({r["published_utc"][:10] for r in city_rows}),
+            len(city_days),
             stats["recording_dates_supplied"],
             stats["publisher_coordinates"],
         ]
@@ -129,8 +150,13 @@ def generate(snapshot, target, out):
         LastDate=published[-1],
         CurrentUploads=summary["uploads"],
         AllCityUploads=len(videos),
+        AllPublicationDays=len(publication_days),
         AllCityChannels=len(channels),
+        AllCityImages=f"{image_total:,}",
         FilmingDatesSupplied=filming_dates,
+        BanglaOnly=local_search_only["dhaka"],
+        VietnameseOnly=local_search_only["ho_chi_minh_city"],
+        UrduOnly=local_search_only["karachi"],
         SampleChannels=summary["channels"],
         LargestChannelUploads=summary["channel_counts"][0]["uploads"],
         PartyReviewUploads=len(read(pilot)),
@@ -186,13 +212,6 @@ def generate(snapshot, target, out):
     def weight(rows):
         return sum(float(r["within_video_weight"]) for r in rows)
 
-    hits = read(snapshot / "search_hits.csv")
-    languages = {vid: set() for vid in selected_ids}
-    for hit in hits:
-        if hit["in_requested_window"] == "1" and hit["video_id"] in languages:
-            languages[hit["video_id"]].add(hit["query_language"])
-    if not all(languages.values()):
-        raise ValueError("Selected video without an in-window discovery hit")
     english_ids = {vid for vid, langs in languages.items() if "en" in langs}
     english_opportunities = [r for r in opportunities if r["video_id"] in english_ids]
     english_positive = [r for r in english_opportunities if r["same_party"] == "1"]

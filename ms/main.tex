@@ -17,12 +17,13 @@
 \let\tableinput\@@input
 \makeatother
 \renewcommand{\bibfont}{\small}
+\setlength{\bibsep}{2pt plus 1pt}
 \begin{document}
 \begin{center}
 {\LARGE Gender and Shared Meals in Street-Food Videos\par}
 \end{center}
 \begin{abstract}
-Who eats in public, and whom do they eat with? We study how street-food videos portray dining in Delhi, Dhaka, Ho Chi Minh City, Karachi, and London. In Delhi, we sampled \PilotFrames{} instants from \PilotUploads{} videos published in 2025. Women accounted for \OverallShare\% of classified adolescent and adult sightings, \PilotWomenShare\% of apparent diner sightings, and \ExcludedShare\% of diner sightings after excluding hosts and vendors. Of \AllOpportunity{} images with at least two classified diners, \AllMixed{} showed a woman and a man eating, and \AllTogether{} showed them sharing a meal. Those shared meals appeared in \AllTogetherVideos{} videos. The estimates describe encounters that creators chose to show.
+Who eats in public, and whom do they eat with? We sampled \AllCityImages{} images from \AllCityUploads{} street-food videos published in 2025 across Delhi, Dhaka, Ho Chi Minh City, Karachi, and London. We coded dining in the \PilotFrames{} Delhi images. Women accounted for \OverallShare\% of classified adolescent and adult sightings, \PilotWomenShare\% of apparent diner sightings, and \ExcludedShare\% of diner sightings after excluding hosts and vendors. Of \AllOpportunity{} images with at least two classified diners, \AllMixed{} showed a woman and a man eating, and \AllTogether{} showed them sharing a meal. Those shared meals appeared in \AllTogetherVideos{} videos. The estimates describe encounters that creators chose to show.
 \end{abstract}
 
 \section{Introduction}
@@ -57,17 +58,18 @@ For dining parties, the numerator counts frames showing at least one woman and o
 
 \section{Results}
 \subsection{Sample composition}
-The five cities contributed \AllCityUploads{} videos from \AllCityChannels{} distinct channels (Table~\ref{tab:sample}). Each upload has a publication date, but creators supplied filming dates for only \FilmingDatesSupplied{} uploads. We therefore use publication dates to describe the sample's coverage over the year.
+The sample contains \AllCityImages{} images drawn from \AllCityUploads{} videos published by \AllCityChannels{} distinct channels (Table~\ref{tab:sample}). Uploads appeared on \AllPublicationDays{} distinct dates in 2025. Creators supplied filming dates for only \FilmingDatesSupplied{} uploads. For example, a \href{https://www.youtube.com/watch?v=4dyDL8zlWiw}{Ho Chi Minh City upload} published on September 6, 2025, lists December 27, 2023, as its filming date. Publication dates therefore describe when footage became available to viewers.
 
 \begin{table}[htbp]
 \centering
 \caption{Street-food videos published in 2025, by city}
 \label{tab:sample}
 \small
-\begin{tabular}{@{}lrrrrrr@{}}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lrrrrrrr@{}}
 \toprule
- & & & One-video & Publication & Filming & \\
-City & Videos & Channels & channels & dates & date given & Geotagged\\
+ & & & & One-video & Publication & Filming & \\
+City & Videos & Images & Channels & channels & dates & date given & Geotagged\\
 \midrule
 \tableinput generated/sample.tex
 \bottomrule
@@ -77,10 +79,12 @@ City & Videos & Channels & channels & dates & date given & Geotagged\\
 \begin{minipage}{.93\linewidth}\footnotesize Channels and distinct publication dates (UTC) are counted within each city. The last two columns count videos for which the publisher supplied a filming date or geographic coordinates, respectively. Reviewers located each venue using publisher information and footage.\end{minipage}
 \end{table}
 
+The language of the search affected which videos entered the sample. Among the selected uploads, \BanglaOnly{} in Dhaka appeared only in Bangla searches, \VietnameseOnly{} in Ho Chi Minh City only in Vietnamese searches, and \UrduOnly{} in Karachi only in Urdu searches. These counts describe how an upload was found. A search can return videos recorded in any language.
+
 In Delhi, \Searches{} searches returned \Hits{} matches covering \Candidates{} distinct uploads from \CandidateChannels{} channels. The \CurrentUploads{} sampled videos yielded \PilotFrames{} images. Dilsefoodie Official contributed \LargestChannelUploads{} videos.
 
 \subsection{Women among visible people and diners}
-Women accounted for \OverallShare\% of classified adolescent and adult sightings across all activities (Table~\ref{tab:diners}). In a further \VisibleUnclear{} sightings, apparent gender was unclear. Among people who appeared to be eating at a food venue, the model identified \PilotWomen{} women and \PilotMen{} men. Women accounted for \RawShare\% of these sightings before time weighting and \PilotWomenShare\% after weighting. A further \UnclearGender{} diner sightings had unclear gender and \UnclearAge{} had unclear age. The denominator includes adolescents and adults who could be classified as women or men.
+In Delhi, women accounted for \OverallShare\% of classified adolescent and adult sightings across all activities (Table~\ref{tab:diners}). In a further \VisibleUnclear{} sightings, apparent gender was unclear. Among people who appeared to be eating at a food venue, the model identified \PilotWomen{} women and \PilotMen{} men. Women accounted for \RawShare\% of these sightings before time weighting and \PilotWomenShare\% after weighting. A further \UnclearGender{} diner sightings had unclear gender and \UnclearAge{} had unclear age. The denominator includes adolescents and adults who could be classified as women or men.
 
 \begin{table}[htbp]
 \centering

@@ -1,5 +1,7 @@
-# Delhi street-food videos
+# Gender and shared meals in street-food videos
 
 [Read the research manuscript](ms/main.pdf) or [edit its LaTeX source](ms/main.tex). The [bibliography](ms/references.bib) and tables build with `make paper`.
 
-The [data directory](data/delhi_2025_street_food/) contains the discovery snapshot, eligibility decisions, timestamped footage evidence, frame receipts and coded sightings. The [codebooks and table schemas](config/) define the fields. The [Makefile](Makefile) runs image capture, reports progress and prepares the monthly discovery wave.
+The [data directory](data/) contains one 2025 sample per city for Delhi, Dhaka, Ho Chi Minh City, Karachi, and London. Each city directory contains its discovery snapshot, eligibility decisions, timestamped footage reviews, and frozen video selection. Frame receipts link sampled images to the source upload and playback time. The [Delhi analysis](data/delhi_2025_street_food/analysis/) contains the coded sightings used in the manuscript. The [codebooks and table schemas](config/) define the fields. The [Makefile](Makefile) runs image capture, reports progress and prepares the monthly discovery wave.
+
+To reach 1,000 uploads with 200 per city, continue each city's existing ranked queue from the last selected video. Record each eligibility decision in `screening.csv` and each inclusion's timestamp and location evidence in `footage_reviews.csv`. Once the first 200 eligible uploads are resolved, freeze the selection with `python3 scripts/sample_videos.py select data/london_2025_street_food --target 200 --manual-only` (substitute the city directory). Run `make capture CITY=london TARGET=200` and then `make inventory CITY=london TARGET=200`. Capture reuses verified photos from earlier draws.

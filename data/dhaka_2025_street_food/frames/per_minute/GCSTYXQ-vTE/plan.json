@@ -1,0 +1,61 @@
+{
+  "video_id": "GCSTYXQ-vTE",
+  "seed": "20261121",
+  "duration": "366961/1000",
+  "per_interval": 3,
+  "capture_method": "chrome",
+  "source_sha256": null,
+  "first_time": null,
+  "source": {
+    "watch_url": "https://www.youtube.com/watch?v=GCSTYXQ-vTE",
+    "opened_utc": "2026-12-09T18:20:08.052414+00:00",
+    "browser_version": "158.0.8127.108"
+  },
+  "moments": [
+    {
+      "interval": 0,
+      "rank": 1,
+      "requested_ms": 49413
+    },
+    {
+      "interval": 0,
+      "rank": 2,
+      "requested_ms": 80265
+    },
+    {
+      "interval": 0,
+      "rank": 3,
+      "requested_ms": 24161
+    },
+    {
+      "interval": 1,
+      "rank": 1,
+      "requested_ms": 207504
+    },
+    {
+      "interval": 1,
+      "rank": 2,
+      "requested_ms": 136863
+    },
+    {
+      "interval": 1,
+      "rank": 3,
+      "requested_ms": 194608
+    },
+    {
+      "interval": 2,
+      "rank": 1,
+      "requested_ms": 363717
+    },
+    {
+      "interval": 2,
+      "rank": 2,
+      "requested_ms": 301085
+    },
+    {
+      "interval": 2,
+      "rank": 3,
+      "requested_ms": 335332
+    }
+  ]
+}
