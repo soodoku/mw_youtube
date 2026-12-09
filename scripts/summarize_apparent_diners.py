@@ -8,6 +8,7 @@ from pathlib import Path
 from code_apparent_diners import BOOK, checked, group_people
 from summarize_dining import APPARENT, FOOD, estimates
 
+from mw_youtube.muse_budget import exposure
 from mw_youtube.records import read, save, table
 
 
@@ -79,7 +80,7 @@ def run(snapshot, data, out):
                 "cumulative_usage_usd": sum(
                     r.get("estimated_cost_usd", 0) for r in ledger
                 ),
-                "cumulative_bound_usd": sum(r["charged_bound_usd"] for r in ledger),
+                "cumulative_bound_usd": exposure(snapshot / "coding_v5/muse_ledger"),
                 "cap_usd": max(r["authorized_cap_usd"] for r in ledger),
             },
             indent=2,

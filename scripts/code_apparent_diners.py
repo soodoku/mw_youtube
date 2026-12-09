@@ -12,6 +12,7 @@ from pathlib import Path
 from mw_youtube.codebook import choices, object_schema
 from mw_youtube.design import CONFIG
 from mw_youtube.muse import check_disk, compact_receipt, complete
+from mw_youtube.muse_budget import meal_client
 from mw_youtube.records import read, save
 
 BOOK = json.loads((CONFIG / "apparent_diner.json").read_text())
@@ -46,11 +47,11 @@ def group_people(people):
 
 
 def run(snapshot, data, cap, workers, pilot=None):
-    from museclient import BudgetError, Client
+    from museclient import BudgetError
 
     root = snapshot / "coding_apparent_diners"
     root.mkdir(exist_ok=True)
-    client = Client(
+    client = meal_client(
         cap_usd=cap,
         model=BOOK["model"],
         workdir=root / "muse",
