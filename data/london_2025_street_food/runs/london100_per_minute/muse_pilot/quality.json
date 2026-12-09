@@ -1,0 +1,43 @@
+{
+  "outcome": "At least one person with personal food at a food venue",
+  "reviewer": "Codex visual inspection before reading model labels",
+  "frames": 12,
+  "valid_roster_calls": 12,
+  "valid_meal_calls": 6,
+  "usage_usd": 0.010456100000000001,
+  "charged_bound_usd": 0.010456100000000001,
+  "checks": [
+    {
+      "video_id": "ybnzhOeZydA",
+      "requested_ms": 581657,
+      "frame_id": "ybnzhOeZydA_8b23ab90f7682b69f1ba0b4e9a13e15103e17633fad674f894a4aa86a57132b5_581657",
+      "jpeg_sha256": "7dc297a972a9f74b642e1677803b202232f528b12a66c0b47b6979310b714e70",
+      "visual_diner_present": false,
+      "muse_diner_present": false
+    },
+    {
+      "video_id": "RnOk4tSmVnY",
+      "requested_ms": 13078,
+      "frame_id": "RnOk4tSmVnY_304ef3de739b62ae9166a938b1d4d657d5d109d6cd98ff1f0d3520eac09bd8fb_13078",
+      "jpeg_sha256": "bb02d4e84c086cd573092dbf556d861d5ab0cc36a5e47a626a459ef950825ccc",
+      "visual_diner_present": false,
+      "muse_diner_present": false
+    },
+    {
+      "video_id": "kOKWA--uMFc",
+      "requested_ms": 434974,
+      "frame_id": "kOKWA--uMFc_82f6589a55bb0d25b04f20b4a940cbe9d6ea25af725d18140b87da72119243d9_434974",
+      "jpeg_sha256": "e166da903f8a2ce58306e60fd164b731609b892d421ff8d271a1d3712a618db1",
+      "visual_diner_present": true,
+      "muse_diner_present": true
+    },
+    {
+      "video_id": "BZUuzV0TDS4",
+      "requested_ms": 118602,
+      "frame_id": "BZUuzV0TDS4_4772cb81cea54293b67187cbf44b41c84c8ede328c7f02885e084ca18d2bfc56_118602",
+      "jpeg_sha256": "79722dcff52e9cc1392fc6dab30e27b5d998f6c00250752be641579f5d67f3a4",
+      "visual_diner_present": false,
+      "muse_diner_present": false
+    }
+  ]
+}

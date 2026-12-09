@@ -1,0 +1,43 @@
+{
+  "outcome": "At least one person with personal food at a food venue",
+  "reviewer": "Codex visual inspection before reading model labels",
+  "frames": 12,
+  "valid_roster_calls": 12,
+  "valid_meal_calls": 10,
+  "usage_usd": 0.0146652,
+  "charged_bound_usd": 0.0146652,
+  "checks": [
+    {
+      "video_id": "JdgTgi7AcBo",
+      "requested_ms": 324809,
+      "frame_id": "JdgTgi7AcBo_6d59436d7b17bff75a9b94ed3d01935fe2cd5cfad64c2a923a2a9c9146052364_324809",
+      "jpeg_sha256": "0615d4daaca39dfc26d11b4eb5bc724ca1f407f2120fe37ec39c141abcc0f34b",
+      "visual_diner_present": true,
+      "muse_diner_present": true
+    },
+    {
+      "video_id": "1vUtUjoF7Dk",
+      "requested_ms": 221318,
+      "frame_id": "1vUtUjoF7Dk_24ac2b41cbe342e3532c5baba5d040386b9203b2886f67f80c1d07fc3665e467_221318",
+      "jpeg_sha256": "d5323de80194dd76ee6522d10cfa399120dfcdb181f5b7db33a6c4ecddb4a2ac",
+      "visual_diner_present": false,
+      "muse_diner_present": false
+    },
+    {
+      "video_id": "yMBHSlVMMuE",
+      "requested_ms": 43323,
+      "frame_id": "yMBHSlVMMuE_a6a15cf6906c0ac3d4ed8b74b417cad17b9606c7728950e449d4ee19e69309e7_43323",
+      "jpeg_sha256": "4435836f85ff4fad419bde8e8c9d1e6f4343d98af09052da90a1e4a24e984e0e",
+      "visual_diner_present": true,
+      "muse_diner_present": true
+    },
+    {
+      "video_id": "3lNTzCAHogw",
+      "requested_ms": 330425,
+      "frame_id": "3lNTzCAHogw_a7ccbc94750f8b3244b6f33dd4b1ce04f42dd3f762190715c2ce23f209f1f65b_330425",
+      "jpeg_sha256": "68e05dbd68e2cdd245d411f16e32044943af4fe88a2d665af429f38f8c9fbbec",
+      "visual_diner_present": true,
+      "muse_diner_present": true
+    }
+  ]
+}

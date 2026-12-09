@@ -1,9 +1,28 @@
 """Preserve the failed Muse receipt when retrying a gateway error once."""
 
 import base64
+import hashlib
 import json
+import shutil
 from copy import deepcopy
 from io import BytesIO
+
+from mw_youtube.records import save
+
+
+def check_disk(folder):
+    # Reserve headroom for responses and calls already in flight.
+    if shutil.disk_usage(folder).free < 512 * 1024**2:
+        raise OSError("Muse capture paused with less than 512 MiB free")
+
+
+def compact_receipt(call):
+    """Keep the exact request digest after the source image and answer are saved."""
+    request = call / "request.json"
+    if request.exists() and (call / "answer.json").exists():
+        digest = hashlib.sha256(request.read_bytes()).hexdigest()
+        save(call / "request.sha256", digest + "\n")
+        request.unlink(missing_ok=True)
 
 
 def compact_image(messages):

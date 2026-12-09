@@ -39,7 +39,10 @@ FRAME_INDEX = $(SNAPSHOT)/analysis/$(DRAW)/uncoded/$(CITY)_$(YEAR)_street_food_$
 PILOT = $(SNAPSHOT)/analysis/delhi30_apparent_diners/muse
 NEW_CITIES = ho_chi_minh_city london dhaka karachi
 
-.PHONY: muse dining-parties city-discovery
+.PHONY: muse muse-four-cities dining-parties city-discovery
+muse-four-cities:
+	$(MUSE_PYTHON) scripts/code_four_cities.py
+
 muse:
 	@test -n "$(CAP_USD)" || { echo "Set CAP_USD to the authorized cumulative Muse limit."; exit 1; }
 	@test -s "$(FRAME_INDEX)"

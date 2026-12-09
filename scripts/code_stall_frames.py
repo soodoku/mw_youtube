@@ -8,7 +8,7 @@ from pathlib import Path
 from prepare_frame_review import KEY, META, prepare, table
 
 from mw_youtube.codebook import book_sha, frozen_context, prompt, schema, validate
-from mw_youtube.muse import complete
+from mw_youtube.muse import check_disk, compact_receipt, complete
 from mw_youtube.records import save
 
 
@@ -35,6 +35,7 @@ def run(folder, out, cap, ledger=None, only=None):
     for row in rows:
         if only is not None and row["jpeg"] not in only:
             continue
+        check_disk(folder)
         image = base64.b64encode((folder / row["jpeg"]).read_bytes()).decode("ascii")
         content = [
             {"type": "text", "text": instruction},
@@ -79,6 +80,7 @@ def run(folder, out, cap, ledger=None, only=None):
             json.dumps({"frame": frame, "sightings": answer["sightings"]}, indent=2)
             + "\n",
         )
+        compact_receipt(call)
     if only is not None:
         return
     table(

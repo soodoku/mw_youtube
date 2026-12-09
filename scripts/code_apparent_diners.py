@@ -11,7 +11,7 @@ from pathlib import Path
 
 from mw_youtube.codebook import choices, object_schema
 from mw_youtube.design import CONFIG
-from mw_youtube.muse import complete
+from mw_youtube.muse import check_disk, compact_receipt, complete
 from mw_youtube.records import read, save
 
 BOOK = json.loads((CONFIG / "apparent_diner.json").read_text())
@@ -80,6 +80,7 @@ def run(snapshot, data, cap, workers, pilot=None):
             return
         if not people:
             return
+        check_disk(snapshot)
         raw = (snapshot / "frames/per_minute" / vid / name).read_bytes()
         if hashlib.sha256(raw).hexdigest() != frame["jpeg_sha256"]:
             raise ValueError(f"Image changed for {frame['frame_id']}")
@@ -125,8 +126,10 @@ def run(snapshot, data, cap, workers, pilot=None):
             + "\n",
         )
 
+        compact_receipt(call)
+
     def annotate(frame):
-        # A second worker seeing an in-flight identical Muse request must wait for its receipt.
+        # Concurrent workers must wait for the first receipt for this frame.
         locks = root / "frame_locks"
         locks.mkdir(exist_ok=True)
         with (locks / frame["frame_id"]).open("a") as handle:
