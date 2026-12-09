@@ -1,0 +1,31 @@
+{
+  "video_id": "JOne_0iG-Jw",
+  "seed": "20261121",
+  "duration": "29781/1000",
+  "per_interval": 1,
+  "capture_method": "chrome",
+  "source_sha256": null,
+  "first_time": null,
+  "source": {
+    "watch_url": "https://www.youtube.com/watch?v=JOne_0iG-Jw",
+    "opened_utc": "2026-12-09T06:29:11.978721+00:00",
+    "browser_version": "158.0.8127.108"
+  },
+  "moments": [
+    {
+      "interval": 0,
+      "rank": 1,
+      "requested_ms": 5973
+    },
+    {
+      "interval": 1,
+      "rank": 1,
+      "requested_ms": 11730
+    },
+    {
+      "interval": 2,
+      "rank": 1,
+      "requested_ms": 26953
+    }
+  ]
+}
