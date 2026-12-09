@@ -1,44 +1,49 @@
 {
-  "manifest": "verified_so_far.csv",
-  "status": "provisional",
-  "uploads": 71,
-  "channels": 54,
-  "single_upload_channels": 47,
+  "manifest": "selected.csv",
+  "status": "frozen",
+  "uploads": 100,
+  "channels": 75,
+  "single_upload_channels": 66,
   "study_cities": {
-    "london": 71
+    "london": 100
   },
-  "reviewed_locations": 71,
-  "publisher_coordinates": 33,
-  "publication_dates": "2025-01-02 to 2025-12-31 (64 distinct dates)",
+  "reviewed_locations": 100,
+  "publisher_coordinates": 46,
+  "publication_dates": "2025-01-02 to 2025-12-31 (88 distinct dates)",
   "publication_quarters": {
-    "2025 Q1": 19,
-    "2025 Q2": 10,
-    "2025 Q3": 23,
-    "2025 Q4": 19
+    "2025 Q1": 28,
+    "2025 Q2": 15,
+    "2025 Q3": 32,
+    "2025 Q4": 25
   },
-  "recording_dates_supplied": 6,
-  "recording_dates": "2024-12-23 to 2025-12-06 (6 distinct dates)",
+  "recording_dates_supplied": 10,
+  "recording_dates": "2024-05-15 to 2025-12-06 (10 distinct dates)",
   "metadata_retrieved": "2026-12-06",
-  "median_views": 12187,
+  "median_views": 20711.5,
   "channel_counts": [
     {
       "channel_id": "UCx2dN6eNQNNjA8aJ6TElW5A",
       "channel_title": "Robbie Thompson",
-      "uploads": 6
-    },
-    {
-      "channel_id": "UCRRZ8-EpgTApAd_A23XgFRA",
-      "channel_title": "LONDON WALK",
-      "uploads": 5
+      "uploads": 7
     },
     {
       "channel_id": "UCxymB1ygQMAlAJC4HYTDNEw",
       "channel_title": "Eating With Tod",
-      "uploads": 4
+      "uploads": 7
+    },
+    {
+      "channel_id": "UCRRZ8-EpgTApAd_A23XgFRA",
+      "channel_title": "LONDON WALK",
+      "uploads": 6
     },
     {
       "channel_id": "UCdNO3SSyxVGqW-xKmIVv9pQ",
       "channel_title": "settime2588",
+      "uploads": 3
+    },
+    {
+      "channel_id": "UCxH12tSiXAE8d5qB0vOT7yA",
+      "channel_title": "Jack's Dining Room ",
       "uploads": 3
     },
     {
@@ -47,18 +52,28 @@
       "uploads": 2
     },
     {
+      "channel_id": "UCJrfTra9k7SDWdmnXKYWB-Q",
+      "channel_title": "CharlieVlogs",
+      "uploads": 2
+    },
+    {
+      "channel_id": "UCoDQDUyt7kMkC7KWxO0UwkQ",
+      "channel_title": "Life in England",
+      "uploads": 2
+    },
+    {
       "channel_id": "UCoc6QtnbBC58eOSe6riOk0Q",
       "channel_title": "Jawad Vlogs",
       "uploads": 2
     },
     {
-      "channel_id": "UCxH12tSiXAE8d5qB0vOT7yA",
-      "channel_title": "Jack's Dining Room ",
-      "uploads": 2
-    },
-    {
       "channel_id": "UC-MTBuDGBnBcOIUCTNfV_zA",
       "channel_title": "Explore Plenty",
+      "uploads": 1
+    },
+    {
+      "channel_id": "UC075crivpU2bo1HwIBfPK8w",
+      "channel_title": "Bihari Samosa Ghantawala UK",
       "uploads": 1
     },
     {
@@ -97,6 +112,16 @@
       "uploads": 1
     },
     {
+      "channel_id": "UC9-3c4LzdzT_HvW3Xuti9wg",
+      "channel_title": "Calfreezy",
+      "uploads": 1
+    },
+    {
+      "channel_id": "UC907ZQxZbx9zYr22u-Nw7ZA",
+      "channel_title": "Foodie Maabeta ",
+      "uploads": 1
+    },
+    {
       "channel_id": "UCA8DJgOQSLT9DqW2DSr_Nfg",
       "channel_title": "Mez Walks",
       "uploads": 1
@@ -112,8 +137,23 @@
       "uploads": 1
     },
     {
+      "channel_id": "UCBvZ2hEzZZaWAIrUHVN6YUw",
+      "channel_title": "LONDON CITY WALK",
+      "uploads": 1
+    },
+    {
       "channel_id": "UCCcOsBkDOx4et_-ICCXSmAQ",
       "channel_title": "Walk&Explore",
+      "uploads": 1
+    },
+    {
+      "channel_id": "UCDogdKl7t7NHzQ95aEwkdMw",
+      "channel_title": "Sidemen",
+      "uploads": 1
+    },
+    {
+      "channel_id": "UCF-TS99Klf4nig4HAz2gC8w",
+      "channel_title": "Tuna Tavus",
       "uploads": 1
     },
     {
@@ -132,8 +172,8 @@
       "uploads": 1
     },
     {
-      "channel_id": "UCJrfTra9k7SDWdmnXKYWB-Q",
-      "channel_title": "CharlieVlogs",
+      "channel_id": "UCJQVsC3XcvuRMRr-jD_kTPw",
+      "channel_title": "Lisa Nguyen",
       "uploads": 1
     },
     {
@@ -147,8 +187,18 @@
       "uploads": 1
     },
     {
+      "channel_id": "UCMhDk2qIKoE7bVht4GeQ8Lg",
+      "channel_title": "Travel For Phoebe",
+      "uploads": 1
+    },
+    {
       "channel_id": "UCMwag_SGNBGPFQOhaZ8hAdQ",
       "channel_title": "Aziza Francienne",
+      "uploads": 1
+    },
+    {
+      "channel_id": "UCN71auqxk3nLdWgdV1Cxosg",
+      "channel_title": "Nik Of Time",
       "uploads": 1
     },
     {
@@ -159,6 +209,21 @@
     {
       "channel_id": "UCQC6o76cjxFEURnk05hKjXw",
       "channel_title": "London Sights & sound",
+      "uploads": 1
+    },
+    {
+      "channel_id": "UCQXwzONaO6QAZHuMI-yLmTw",
+      "channel_title": "Feed the Lion",
+      "uploads": 1
+    },
+    {
+      "channel_id": "UCSMkGRfJXJn_dF5zo6Fpd8g",
+      "channel_title": "Tom Ryan-Elliott",
+      "uploads": 1
+    },
+    {
+      "channel_id": "UCTP2_Bz93MBU3HdQwXQXtQA",
+      "channel_title": "Travels in India, London & the UK",
       "uploads": 1
     },
     {
@@ -192,6 +257,11 @@
       "uploads": 1
     },
     {
+      "channel_id": "UCYo2w22QEi53lBAEPIUDDhg",
+      "channel_title": "Valerie from Goa to London ",
+      "uploads": 1
+    },
+    {
       "channel_id": "UCZ6j-VIgS-Xxi5e9TuMxP1w",
       "channel_title": "AdilMeetsUK",
       "uploads": 1
@@ -199,6 +269,11 @@
     {
       "channel_id": "UCZmFukzOKESIwAjGDz_63HQ",
       "channel_title": "TasteMyExperience",
+      "uploads": 1
+    },
+    {
+      "channel_id": "UCZtbVbYo1yLsPy0r2WstIDQ",
+      "channel_title": "Volpe Drunk and Hungry",
       "uploads": 1
     },
     {
@@ -214,6 +289,11 @@
     {
       "channel_id": "UCdssFF3vBUvEjD2rqC_LO-g",
       "channel_title": "Divyansh Dimri ",
+      "uploads": 1
+    },
+    {
+      "channel_id": "UCeTwph-EkYSQbB1-G9QH5tg",
+      "channel_title": "Quizine TV",
       "uploads": 1
     },
     {
@@ -237,6 +317,11 @@
       "uploads": 1
     },
     {
+      "channel_id": "UChME7blpRpX1ViN-oPBpNmw",
+      "channel_title": "Zeliha Akpinar",
+      "uploads": 1
+    },
+    {
       "channel_id": "UCi8pJEzg93mZOxNjboKj97g",
       "channel_title": "Ndewalks Tour",
       "uploads": 1
@@ -247,8 +332,8 @@
       "uploads": 1
     },
     {
-      "channel_id": "UCoDQDUyt7kMkC7KWxO0UwkQ",
-      "channel_title": "Life in England",
+      "channel_id": "UCoorvG4f0ILFoYJC9OM2R8Q",
+      "channel_title": "Aashi Adani",
       "uploads": 1
     },
     {
@@ -259,6 +344,16 @@
     {
       "channel_id": "UCqFLuNDSNJTufo9aSUdeWlA",
       "channel_title": "Jay Jetalpuriya",
+      "uploads": 1
+    },
+    {
+      "channel_id": "UCtXPXuq8jn7CbsREJUSu-1g",
+      "channel_title": "Paseos guiados",
+      "uploads": 1
+    },
+    {
+      "channel_id": "UCtfXgNnA-QcxjHJjk5wXLFg",
+      "channel_title": "Karl Rock",
       "uploads": 1
     },
     {
@@ -289,6 +384,16 @@
     {
       "channel_id": "UCx5qwQkXw6y7BWg3zPwEKCA",
       "channel_title": "Subrosis Travel",
+      "uploads": 1
+    },
+    {
+      "channel_id": "UCy96k8QDDM2cNeLl3Pch_lA",
+      "channel_title": "The Familee ",
+      "uploads": 1
+    },
+    {
+      "channel_id": "UCzC0jprpiPu0jTzPPtRtq9A",
+      "channel_title": "Chipmunk On The Hunt",
       "uploads": 1
     }
   ]

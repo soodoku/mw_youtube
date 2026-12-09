@@ -1,25 +1,25 @@
 {
-  "manifest": "verified_so_far.csv",
-  "status": "provisional",
-  "uploads": 85,
-  "channels": 69,
-  "single_upload_channels": 60,
+  "manifest": "selected.csv",
+  "status": "frozen",
+  "uploads": 100,
+  "channels": 79,
+  "single_upload_channels": 66,
   "study_cities": {
-    "dhaka": 85
+    "dhaka": 100
   },
-  "reviewed_locations": 85,
-  "publisher_coordinates": 34,
-  "publication_dates": "2025-01-05 to 2025-12-27 (79 distinct dates)",
+  "reviewed_locations": 100,
+  "publisher_coordinates": 39,
+  "publication_dates": "2025-01-05 to 2025-12-27 (88 distinct dates)",
   "publication_quarters": {
-    "2025 Q1": 25,
-    "2025 Q2": 15,
-    "2025 Q3": 27,
-    "2025 Q4": 18
+    "2025 Q1": 30,
+    "2025 Q2": 18,
+    "2025 Q3": 28,
+    "2025 Q4": 24
   },
-  "recording_dates_supplied": 12,
-  "recording_dates": "2025-01-28 to 2025-12-26 (12 distinct dates)",
+  "recording_dates_supplied": 13,
+  "recording_dates": "2025-01-24 to 2025-12-26 (13 distinct dates)",
   "metadata_retrieved": "2026-12-06",
-  "median_views": 3199,
+  "median_views": 3217.0,
   "channel_counts": [
     {
       "channel_id": "UCso-oGQF6bi2QfClKEZD59Q",
@@ -27,9 +27,19 @@
       "uploads": 8
     },
     {
+      "channel_id": "UCrv27X4vzPsJOJ-3mNX5msw",
+      "channel_title": "Tasty Twesty Foods",
+      "uploads": 3
+    },
+    {
       "channel_id": "UCt_Dw3Gbxfa7JMQ2gyY7VzQ",
       "channel_title": "Food River BD",
       "uploads": 3
+    },
+    {
+      "channel_id": "UCH7LmEpkmICUY0m3eqn-J8Q",
+      "channel_title": "Foodeo Mehedi ",
+      "uploads": 2
     },
     {
       "channel_id": "UCV8d4WeIcR4CWwkaeHm_wFw",
@@ -37,8 +47,23 @@
       "uploads": 2
     },
     {
+      "channel_id": "UCW7KIv2lnlH4of-S2ABpbjw",
+      "channel_title": "KHAI-DAI.COM",
+      "uploads": 2
+    },
+    {
       "channel_id": "UCY4GKldwe6pGsbSlE1PlWsw",
       "channel_title": "Alvee From AR Vlogs ",
+      "uploads": 2
+    },
+    {
+      "channel_id": "UCdKwEo2tROWTePNFTOsS_Mg",
+      "channel_title": "Jamai Tea Stall",
+      "uploads": 2
+    },
+    {
+      "channel_id": "UCia3ELvU4oe708Ri4W93fFw",
+      "channel_title": "Food Test ",
       "uploads": 2
     },
     {
@@ -62,9 +87,9 @@
       "uploads": 2
     },
     {
-      "channel_id": "UCrv27X4vzPsJOJ-3mNX5msw",
-      "channel_title": "Tasty Twesty Foods",
-      "uploads": 2
+      "channel_id": "UC-UxB-tg5FunqgX7ysxUzcA",
+      "channel_title": "Ador-Shohag (\u0986\u09a6\u09b0-\u09b8\u09cb\u09b9\u09be\u0997)",
+      "uploads": 1
     },
     {
       "channel_id": "UC-_I6htP045DNrf1PpLn3mQ",
@@ -97,6 +122,11 @@
       "uploads": 1
     },
     {
+      "channel_id": "UC6NWNWuWfAdmLOwVHDLaNTw",
+      "channel_title": "Randorama BD",
+      "uploads": 1
+    },
+    {
       "channel_id": "UC8XpiWlhDoOnL1NX1u2KBEQ",
       "channel_title": "\u0e1b\u0e31\u0e01\u0e2b\u0e21\u0e38\u0e14\u0e0a\u0e32\u0e41\u0e19\u0e25",
       "uploads": 1
@@ -107,8 +137,18 @@
       "uploads": 1
     },
     {
+      "channel_id": "UCAqJAdXi4OLODa1BSfAW83Q",
+      "channel_title": "\u0995\u09ab\u09bf \u09ad\u09be\u0987 ",
+      "uploads": 1
+    },
+    {
       "channel_id": "UCB_oiz-VzqqJ9iMWGjMp4rQ",
       "channel_title": "Tasty Food Show",
+      "uploads": 1
+    },
+    {
+      "channel_id": "UCBxKv9oTfRsmwMUo0C8h0aw",
+      "channel_title": "Tanvir LIVE",
       "uploads": 1
     },
     {
@@ -117,8 +157,8 @@
       "uploads": 1
     },
     {
-      "channel_id": "UCH7LmEpkmICUY0m3eqn-J8Q",
-      "channel_title": "Foodeo Mehedi ",
+      "channel_id": "UCDuANcv58IGY9IyyWRJ77mQ",
+      "channel_title": "Projonmo24",
       "uploads": 1
     },
     {
@@ -152,6 +192,11 @@
       "uploads": 1
     },
     {
+      "channel_id": "UCRGJN1NQt2OD6hLL54srbGw",
+      "channel_title": "Fooddi Bhai ",
+      "uploads": 1
+    },
+    {
       "channel_id": "UCRH1ULkQiddbu6iVbr6TkHw",
       "channel_title": "Theo Stories",
       "uploads": 1
@@ -164,11 +209,6 @@
     {
       "channel_id": "UCUZG3El7ErlK3h_HgQeQsbA",
       "channel_title": "JUMAN EARTH WALKS TOUR",
-      "uploads": 1
-    },
-    {
-      "channel_id": "UCW7KIv2lnlH4of-S2ABpbjw",
-      "channel_title": "KHAI-DAI.COM",
       "uploads": 1
     },
     {
@@ -217,8 +257,8 @@
       "uploads": 1
     },
     {
-      "channel_id": "UCdKwEo2tROWTePNFTOsS_Mg",
-      "channel_title": "Jamai Tea Stall",
+      "channel_id": "UCdHqyctJD7m9ezl3RSFsURQ",
+      "channel_title": "Ride&Life",
       "uploads": 1
     },
     {
@@ -267,11 +307,6 @@
       "uploads": 1
     },
     {
-      "channel_id": "UCia3ELvU4oe708Ri4W93fFw",
-      "channel_title": "Food Test ",
-      "uploads": 1
-    },
-    {
       "channel_id": "UCjGGJqmIwvuo7GoLd2XgVdg",
       "channel_title": "Rayan46official ",
       "uploads": 1
@@ -294,6 +329,16 @@
     {
       "channel_id": "UClpHYtDe9svDu7nIU06C44A",
       "channel_title": "Sadman shamin",
+      "uploads": 1
+    },
+    {
+      "channel_id": "UCmcdC-7_EhcjiNweI5TJ-VQ",
+      "channel_title": "Open Barta / \u0993\u09aa\u09c7\u09a8 \u09ac\u09be\u09b0\u09cd\u09a4\u09be",
+      "uploads": 1
+    },
+    {
+      "channel_id": "UCmj0VHqk4jfOilwGu9lFPUA",
+      "channel_title": "Shifa's Father ",
       "uploads": 1
     },
     {
@@ -339,6 +384,11 @@
     {
       "channel_id": "UCvMImcd0p_4vKGVeXysFRyA",
       "channel_title": "Food FM",
+      "uploads": 1
+    },
+    {
+      "channel_id": "UCwA1m9qTE60i0UZoNYYZVLg",
+      "channel_title": "Crazy Life",
       "uploads": 1
     },
     {

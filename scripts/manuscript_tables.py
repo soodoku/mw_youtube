@@ -72,19 +72,31 @@ def generate(snapshot, target, out):
             + r" \\"
         )
     sample = []
-    for label, value in [
-        ("Eligible videos", summary["uploads"]),
-        ("Distinct channels", summary["channels"]),
-        ("Channels contributing one video", summary["single_upload_channels"]),
-        ("Videos with publisher coordinates", summary["publisher_coordinates"]),
-        ("Videos with a reported filming date", summary["recording_dates_supplied"]),
-        (
-            "Distinct publication dates",
-            len({r["published_utc"][:10] for r in selected}),
-        ),
-        ("Sampled images", f"{sum(counts.values()):,}"),
-    ]:
-        sample.append(f"{label} & {value}" + r" \\")
+    channels = set()
+    videos = set()
+    filming_dates = 0
+    for city in ("delhi", "dhaka", "ho_chi_minh_city", "karachi", "london"):
+        folder = snapshot.with_name(city + snapshot.name.removeprefix("delhi"))
+        size = target if city == "delhi" else 100
+        selection = folder / "runs" / f"{city}{size}_per_minute" / "selected.csv"
+        city_rows = read(selection)
+        stats = profile(selection, folder / "video_metadata.jsonl")
+        ids = {r["video_id"] for r in city_rows}
+        if len(ids) != size or videos & ids or stats["study_cities"] != {city: size}:
+            raise ValueError(f"Unexpected size, city or overlap in {selection}")
+        videos.update(ids)
+        channels.update(r["channel_id"] for r in stats["channel_counts"])
+        filming_dates += stats["recording_dates_supplied"]
+        values = [
+            city.replace("_", " ").title(),
+            size,
+            stats["channels"],
+            stats["single_upload_channels"],
+            len({r["published_utc"][:10] for r in city_rows}),
+            stats["recording_dates_supplied"],
+            stats["publisher_coordinates"],
+        ]
+        sample.append(" & ".join(map(str, values)) + r" \\")
     published = sorted(r["published_utc"][:10] for r in selected)
     without_both = estimates["apparent_diner", "exclude_both", "readable"]
     confirmed_roles = estimates[
@@ -116,6 +128,9 @@ def generate(snapshot, target, out):
         FirstDate=published[0],
         LastDate=published[-1],
         CurrentUploads=summary["uploads"],
+        AllCityUploads=len(videos),
+        AllCityChannels=len(channels),
+        FilmingDatesSupplied=filming_dates,
         SampleChannels=summary["channels"],
         LargestChannelUploads=summary["channel_counts"][0]["uploads"],
         PartyReviewUploads=len(read(pilot)),
@@ -191,6 +206,7 @@ def generate(snapshot, target, out):
         if (row["roles"], row["venue"], row["frame_quality"])
         == ("everyone", "all", "readable")
     )
+    english_share = 100 * weight(english_positive) / weight(english_opportunities)
     macros.update(
         EnglishUploads=len(english_ids),
         EnglishAndHindi=sum(langs == {"en", "hi"} for langs in languages.values()),
@@ -198,7 +214,7 @@ def generate(snapshot, target, out):
         EnglishDinerShare=f"{english_diners['percent_women']:.1f}",
         EnglishShared=len(english_positive),
         EnglishOpportunities=len(english_opportunities),
-        EnglishPartyShare=f"{100 * weight(english_positive) / weight(english_opportunities):.1f}",
+        EnglishPartyShare=f"{english_share:.1f}",
     )
 
     small_numbers = "zero one two three four five six seven eight nine".split()
@@ -218,9 +234,8 @@ def generate(snapshot, target, out):
         OtherPartyShare=f"{100 * weight(remaining_yes) / weight(remainder):.1f}",
         AmongMixedShare=f"{100 * weight(positive) / weight(mixed):.1f}",
     )
-    macros["TogetherAllMealsPercent"] = (
-        f"{float(party['everyone', 'one_or_more', 'same_party']['weighted_percent']):.1f}"
-    )
+    all_meals_share = party["everyone", "one_or_more", "same_party"]["weighted_percent"]
+    macros["TogetherAllMealsPercent"] = f"{float(all_meals_share):.1f}"
     macros["ProjectedInternationalImages"] = (
         f"{round(400 * sum(counts.values()) / len(counts)):,}"
     )

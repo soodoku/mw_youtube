@@ -1,0 +1,46 @@
+{
+  "video_id": "Q-CP28An1AE",
+  "seed": "20261121",
+  "duration": "338941/1000",
+  "per_interval": 2,
+  "capture_method": "chrome",
+  "source_sha256": null,
+  "first_time": null,
+  "source": {
+    "watch_url": "https://www.youtube.com/watch?v=Q-CP28An1AE",
+    "opened_utc": "2026-12-09T18:15:38.051721+00:00",
+    "browser_version": "158.0.8127.108"
+  },
+  "moments": [
+    {
+      "interval": 0,
+      "rank": 1,
+      "requested_ms": 11329
+    },
+    {
+      "interval": 0,
+      "rank": 2,
+      "requested_ms": 14986
+    },
+    {
+      "interval": 1,
+      "rank": 1,
+      "requested_ms": 190229
+    },
+    {
+      "interval": 1,
+      "rank": 2,
+      "requested_ms": 140739
+    },
+    {
+      "interval": 2,
+      "rank": 1,
+      "requested_ms": 299089
+    },
+    {
+      "interval": 2,
+      "rank": 2,
+      "requested_ms": 249950
+    }
+  ]
+}

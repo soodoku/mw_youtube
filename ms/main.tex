@@ -56,24 +56,28 @@ Let \(W_{vf}\) and \(M_{vf}\) count sightings coded as women and men in frame \(
 For dining parties, the numerator counts frames showing at least one woman and one man visibly sharing a meal. The primary denominator counts frames with at least two classified diners. We also report the share among frames with at least one classified diner and among frames already showing both a woman and a man eating. Each frame counts once regardless of party size. We calculate the measures within city. Comparisons across cities use the same dining and role definitions, with sensitivity checks for uploads found through English searches and for the channel contributing the most positive frames.
 
 \section{Results}
-\subsection{Delhi sample}
-The \Searches{} searches for Delhi returned \Hits{} matches covering \Candidates{} distinct uploads from \CandidateChannels{} channels. The \CurrentUploads{} sampled videos came from \SampleChannels{} channels and yielded \PilotFrames{} images (Table~\ref{tab:sample}). Dilsefoodie Official contributed \LargestChannelUploads{} videos.
+\subsection{Sample composition}
+The five cities contributed \AllCityUploads{} videos from \AllCityChannels{} distinct channels (Table~\ref{tab:sample}). Each upload has a publication date, but creators supplied filming dates for only \FilmingDatesSupplied{} uploads. We therefore use publication dates to describe the sample's coverage over the year.
 
 \begin{table}[htbp]
 \centering
-\caption{Delhi street-food videos published in 2025}
+\caption{Street-food videos published in 2025, by city}
 \label{tab:sample}
 \small
-\begin{tabular}{@{}lr@{}}
-\toprule Sample characteristic & Delhi\\
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+ & & & One-video & Publication & Filming & \\
+City & Videos & Channels & channels & dates & date given & Geotagged\\
 \midrule
 \tableinput generated/sample.tex
 \bottomrule
 \end{tabular}
 
 \smallskip
-\begin{minipage}{.93\linewidth}\footnotesize Publication dates range from \FirstDate{} to \LastDate{} (UTC). Publishers supplied no filming dates. Reviewers located each venue using publisher information and footage.\end{minipage}
+\begin{minipage}{.93\linewidth}\footnotesize Channels and distinct publication dates (UTC) are counted within each city. The last two columns count videos for which the publisher supplied a filming date or geographic coordinates, respectively. Reviewers located each venue using publisher information and footage.\end{minipage}
 \end{table}
+
+In Delhi, \Searches{} searches returned \Hits{} matches covering \Candidates{} distinct uploads from \CandidateChannels{} channels. The \CurrentUploads{} sampled videos yielded \PilotFrames{} images. Dilsefoodie Official contributed \LargestChannelUploads{} videos.
 
 \subsection{Women among visible people and diners}
 Women accounted for \OverallShare\% of classified adolescent and adult sightings across all activities (Table~\ref{tab:diners}). In a further \VisibleUnclear{} sightings, apparent gender was unclear. Among people who appeared to be eating at a food venue, the model identified \PilotWomen{} women and \PilotMen{} men. Women accounted for \RawShare\% of these sightings before time weighting and \PilotWomenShare\% after weighting. A further \UnclearGender{} diner sightings had unclear gender and \UnclearAge{} had unclear age. The denominator includes adolescents and adults who could be classified as women or men.

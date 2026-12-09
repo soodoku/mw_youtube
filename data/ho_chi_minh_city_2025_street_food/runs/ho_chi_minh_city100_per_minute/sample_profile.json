@@ -1,25 +1,25 @@
 {
-  "manifest": "verified_so_far.csv",
-  "status": "provisional",
-  "uploads": 97,
-  "channels": 72,
-  "single_upload_channels": 59,
+  "manifest": "selected.csv",
+  "status": "frozen",
+  "uploads": 100,
+  "channels": 73,
+  "single_upload_channels": 58,
   "study_cities": {
-    "ho_chi_minh_city": 97
+    "ho_chi_minh_city": 100
   },
-  "reviewed_locations": 97,
+  "reviewed_locations": 100,
   "publisher_coordinates": 27,
-  "publication_dates": "2025-01-08 to 2025-12-31 (83 distinct dates)",
+  "publication_dates": "2025-01-08 to 2025-12-31 (87 distinct dates)",
   "publication_quarters": {
-    "2025 Q1": 28,
+    "2025 Q1": 27,
     "2025 Q2": 23,
-    "2025 Q3": 22,
-    "2025 Q4": 24
+    "2025 Q3": 25,
+    "2025 Q4": 25
   },
-  "recording_dates_supplied": 4,
-  "recording_dates": "2023-12-27 to 2025-08-09 (4 distinct dates)",
+  "recording_dates_supplied": 5,
+  "recording_dates": "2023-12-27 to 2025-08-09 (5 distinct dates)",
   "metadata_retrieved": "2026-12-06",
-  "median_views": 9511,
+  "median_views": 10129.5,
   "channel_counts": [
     {
       "channel_id": "UCaaPXM5X3Y-JYRje_AsE7nw",
@@ -32,13 +32,13 @@
       "uploads": 5
     },
     {
-      "channel_id": "UC6oN6JQYskroabAvCCtULbQ",
-      "channel_title": "Street Food Review",
-      "uploads": 3
+      "channel_id": "UCcmQw_3sz5oXxDPy3xcampA",
+      "channel_title": "Ti\u1ec3u Sanh Ph\u00e0m \u0102n",
+      "uploads": 4
     },
     {
-      "channel_id": "UCB_Uip4N7tTs7caTpdU6mzw",
-      "channel_title": "TRAVEL VIETNAM 4K",
+      "channel_id": "UC6oN6JQYskroabAvCCtULbQ",
+      "channel_title": "Street Food Review",
       "uploads": 3
     },
     {
@@ -47,23 +47,33 @@
       "uploads": 3
     },
     {
-      "channel_id": "UCcmQw_3sz5oXxDPy3xcampA",
-      "channel_title": "Ti\u1ec3u Sanh Ph\u00e0m \u0102n",
-      "uploads": 3
-    },
-    {
       "channel_id": "UCfNaGmiVzcAemwe70TZe7Gg",
       "channel_title": "Vietnam Street Food",
       "uploads": 3
     },
     {
-      "channel_id": "UCK1b1IFoXmSLDvTrfTUNEhA",
-      "channel_title": "PM FOOD TRAVEL",
+      "channel_id": "UCB_Uip4N7tTs7caTpdU6mzw",
+      "channel_title": "TRAVEL VIETNAM 4K",
+      "uploads": 2
+    },
+    {
+      "channel_id": "UCIcXtwE6hKmHYB6kEz0oSfg",
+      "channel_title": "Ng\u1ecdc S\u00e0i G\u00f2n Ph\u1ed1",
+      "uploads": 2
+    },
+    {
+      "channel_id": "UCMILtlebIQLAYsMriGsO7-g",
+      "channel_title": "JHPLiving",
       "uploads": 2
     },
     {
       "channel_id": "UCVso5jEGkxZ_8HFEUrPG5_A",
       "channel_title": "H\u1ea2I VI VU ( \u01af\u1edbc M\u01a1 V\u00f2ng Quanh Th\u1ebf Gian )",
+      "uploads": 2
+    },
+    {
+      "channel_id": "UCZbulG3uC-DIZogvCrqRasA",
+      "channel_title": "S\u00e0i G\u00f2n \u0102n G\u00ec",
       "uploads": 2
     },
     {
@@ -99,11 +109,6 @@
     {
       "channel_id": "UC62ve7o9ZhpCcutx0b_0aVw",
       "channel_title": "T\u00da HI\u1ec6U TR\u01af\u1edeNG OFFICIAL",
-      "uploads": 1
-    },
-    {
-      "channel_id": "UC7bj5lkGqbpOwfoKpLAImuw",
-      "channel_title": "\u0110i \u0102n Th\u00f4i Official",
       "uploads": 1
     },
     {
@@ -192,8 +197,8 @@
       "uploads": 1
     },
     {
-      "channel_id": "UCIcXtwE6hKmHYB6kEz0oSfg",
-      "channel_title": "Ng\u1ecdc S\u00e0i G\u00f2n Ph\u1ed1",
+      "channel_id": "UCIY2rqQA9gSeSW_BSRkewpQ",
+      "channel_title": "JC Production (Travel Journal)",
       "uploads": 1
     },
     {
@@ -212,18 +217,18 @@
       "uploads": 1
     },
     {
-      "channel_id": "UCMILtlebIQLAYsMriGsO7-g",
-      "channel_title": "JHPLiving",
+      "channel_id": "UCJurhhDldikotzxxkYbPBpA",
+      "channel_title": "\u0110i \u0110\u00e2u",
+      "uploads": 1
+    },
+    {
+      "channel_id": "UCK1b1IFoXmSLDvTrfTUNEhA",
+      "channel_title": "PM FOOD TRAVEL",
       "uploads": 1
     },
     {
       "channel_id": "UCOivfwjs6pg624R9bGvsYuA",
       "channel_title": "Jess and Dave",
-      "uploads": 1
-    },
-    {
-      "channel_id": "UCP33utDHhNj5xJDiaB9fq0g",
-      "channel_title": "Thailand and more",
       "uploads": 1
     },
     {
@@ -269,11 +274,6 @@
     {
       "channel_id": "UCYss76Y-JqrXBn5JvLtT4lw",
       "channel_title": "\u0110\u01b0\u0301c D\u01b0\u01a1ng Vlog",
-      "uploads": 1
-    },
-    {
-      "channel_id": "UCZbulG3uC-DIZogvCrqRasA",
-      "channel_title": "S\u00e0i G\u00f2n \u0102n G\u00ec",
       "uploads": 1
     },
     {
@@ -324,6 +324,11 @@
     {
       "channel_id": "UCnhyfSz3yZ7K_23ewg7oHaw",
       "channel_title": "Borderless Dreams",
+      "uploads": 1
+    },
+    {
+      "channel_id": "UCo4K5kzinPI9AHRDp_V4T0w",
+      "channel_title": "Chad Kubanoff Vlog",
       "uploads": 1
     },
     {
