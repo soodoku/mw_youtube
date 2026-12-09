@@ -1,0 +1,18 @@
+{
+  "resource": "search",
+  "params": {
+    "part": "snippet",
+    "type": "video",
+    "order": "relevance",
+    "regionCode": "PK",
+    "safeSearch": "moderate",
+    "maxResults": 25,
+    "q": "کراچی کھانے کا ٹھیلا",
+    "relevanceLanguage": "ur",
+    "videoDuration": "long",
+    "publishedAfter": "2025-07-01T00:00:00Z",
+    "publishedBefore": "2025-09-30T23:59:59Z"
+  },
+  "retrieved_utc": "2026-12-07T15:26:19.901959+00:00",
+  "items": []
+}

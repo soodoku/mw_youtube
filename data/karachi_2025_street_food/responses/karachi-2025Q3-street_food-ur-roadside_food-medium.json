@@ -1,0 +1,102 @@
+{
+  "resource": "search",
+  "params": {
+    "part": "snippet",
+    "type": "video",
+    "order": "relevance",
+    "regionCode": "PK",
+    "safeSearch": "moderate",
+    "maxResults": 25,
+    "q": "کراچی سڑک کنارے کھانا",
+    "relevanceLanguage": "ur",
+    "videoDuration": "medium",
+    "publishedAfter": "2025-07-01T00:00:00Z",
+    "publishedBefore": "2025-09-30T23:59:59Z"
+  },
+  "retrieved_utc": "2026-12-07T15:26:20.388313+00:00",
+  "items": [
+    {
+      "kind": "youtube#searchResult",
+      "etag": "98MtTAP0SFtYeIqMPKa3fdlqf40",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "nsVHNf4YVRs"
+      },
+      "snippet": {
+        "publishedAt": "2025-08-29T04:41:08Z",
+        "channelId": "UCwxiFnd98CtVo-ZJysOdSZQ",
+        "title": "✨ Amin Khan Shinwari Hotel Chakwal | Karahi, Tikka Boti &amp; Azadi Special",
+        "description": "امین خان شنواری ہوٹل اینڈ ریسٹورنٹ، راولپنڈی روڈ چکوال پر واقع ہے اور اپنی مزیدار کڑاہی، تکہ بوٹی اور دیگر لذیذ پکوانوں کی وجہ ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/nsVHNf4YVRs/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/nsVHNf4YVRs/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/nsVHNf4YVRs/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/nsVHNf4YVRs/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/nsVHNf4YVRs/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Chakwal Plus",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-08-29T04:41:08Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "ruZzxWk4haTN4Npf1vr_9nWI7Fo",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "i4HEgxVClX0"
+      },
+      "snippet": {
+        "publishedAt": "2025-09-01T16:56:07Z",
+        "channelId": "UC9wLzD0Pibuj94vp2tg7CCw",
+        "title": "Flood Victims Abandoned: Old Woman Cries as No Government Help Reaches Them",
+        "description": "Flood Victims Abandoned: Old Woman Cries as No Government Help Reaches Them This video shows the heartbreaking story of ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/i4HEgxVClX0/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/i4HEgxVClX0/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/i4HEgxVClX0/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/i4HEgxVClX0/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          }
+        },
+        "channelTitle": "Sheikhupura Times",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-09-01T16:56:07Z"
+      }
+    }
+  ]
+}

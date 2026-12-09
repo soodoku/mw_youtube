@@ -1,0 +1,63 @@
+{
+  "resource": "search",
+  "params": {
+    "part": "snippet",
+    "type": "video",
+    "order": "relevance",
+    "regionCode": "PK",
+    "safeSearch": "moderate",
+    "maxResults": 25,
+    "q": "کراچی کھانے کا ٹھیلا",
+    "relevanceLanguage": "ur",
+    "videoDuration": "short",
+    "publishedAfter": "2025-07-01T00:00:00Z",
+    "publishedBefore": "2025-09-30T23:59:59Z"
+  },
+  "retrieved_utc": "2026-12-07T15:26:19.510159+00:00",
+  "items": [
+    {
+      "kind": "youtube#searchResult",
+      "etag": "7AS9QadFfXkhbwAAke22_ZgSeUA",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "aYNuegTNw5s"
+      },
+      "snippet": {
+        "publishedAt": "2025-07-09T14:08:35Z",
+        "channelId": "UCuyI3ABGiaFCG5eQUNuYcbg",
+        "title": "Traditional Môt – A Hidden Gem from Bannu!#streetfood #Mot #food #pakistan #indianfood",
+        "description": "Discover the rich flavors of Môt — a traditional and rare dish from Bannu, Pakistan. Made with tender meat, local spices, and ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/aYNuegTNw5s/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/aYNuegTNw5s/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/aYNuegTNw5s/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/aYNuegTNw5s/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/aYNuegTNw5s/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Khan 4kWalks ",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-07-09T14:08:35Z"
+      }
+    }
+  ]
+}

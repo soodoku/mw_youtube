@@ -1,0 +1,1089 @@
+{
+  "resource": "search",
+  "params": {
+    "part": "snippet",
+    "type": "video",
+    "order": "relevance",
+    "regionCode": "PK",
+    "safeSearch": "moderate",
+    "maxResults": 25,
+    "q": "Karachi street food",
+    "relevanceLanguage": "en",
+    "videoDuration": "medium",
+    "publishedAfter": "2025-10-01T00:00:00Z",
+    "publishedBefore": "2025-12-31T23:59:59Z"
+  },
+  "retrieved_utc": "2026-12-07T15:26:21.372999+00:00",
+  "items": [
+    {
+      "kind": "youtube#searchResult",
+      "etag": "XJWB9x6o5kTkBdvBxK21HV-fsUA",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "JfILOWFkI5Y"
+      },
+      "snippet": {
+        "publishedAt": "2025-10-12T08:08:11Z",
+        "channelId": "UC9yPRZdve-NMtPOjSNTlYjw",
+        "title": "STREET DAAL KACHORI IN BIHAR COLONY KARACHI 🔥😋 Pakistani Street Food Cooking | Famous Kachori Wala",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/JfILOWFkI5Y/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/JfILOWFkI5Y/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/JfILOWFkI5Y/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/JfILOWFkI5Y/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/JfILOWFkI5Y/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Crazy Foodies Hut",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-10-12T08:08:11Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "WpfUUOZtrW704526St7n206Vbcg",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "L9_nDXgCYXM"
+      },
+      "snippet": {
+        "publishedAt": "2025-10-07T13:00:39Z",
+        "channelId": "UCC9YHi71BdSqqmNDDHriIMw",
+        "title": "MOST POPULAR NIGHT TIME STREET FOOD IN KARACHI | GHOUSIA CHARGHA | CHICKEN SHAWARMA |  BHEL PURI",
+        "description": "MOST POPULAR NIGHT TIME STREET FOOD IN KARACHI | GHOUSIA CHARGHA | CHICKEN SHAWARMA | BHEL PURI In this ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/L9_nDXgCYXM/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/L9_nDXgCYXM/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/L9_nDXgCYXM/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/L9_nDXgCYXM/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/L9_nDXgCYXM/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Saqib Mobeen",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-10-07T13:00:39Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "MaMHs9pBMObNnEGehkWP3aO_hSM",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "rPjqepdJwoo"
+      },
+      "snippet": {
+        "publishedAt": "2025-12-08T11:15:02Z",
+        "channelId": "UC64oXixJ1zTlzGVY3WK7rEQ",
+        "title": "SPECIAL SPICY SULEMANI TAWA KALEJI FRY - MUTTON LIVER FRIED RECIPE | KARACHI STREET FOOD PAKISTAN!",
+        "description": "Experience the SPECIAL SPICY SULEMANI TAWA KALEJI FRY — Karachi's boldest and most explosive street food. In this video ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/rPjqepdJwoo/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/rPjqepdJwoo/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/rPjqepdJwoo/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/rPjqepdJwoo/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/rPjqepdJwoo/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "PK Food Secrets",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-12-08T11:15:02Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "e0pedYSLkRBVK5E1hMEamPyL9V4",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "mhKoq-GOBDY"
+      },
+      "snippet": {
+        "publishedAt": "2025-10-12T13:31:03Z",
+        "channelId": "UCOn0C5C7fdvjNBfgGSKQ8HA",
+        "title": "Karachi Famous Nalli Bong Paya👌 Noman Qureshi Nalli Bong Paya | Number one Nalli Paya | Lajawab But😋",
+        "description": "Karachi Famous Nalli Bong Paya   Noman Qureshi Nalli Bong Paya | Number one Nalli Paya | Lajawab But   PIB colony bus ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/mhKoq-GOBDY/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/mhKoq-GOBDY/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/mhKoq-GOBDY/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/mhKoq-GOBDY/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/mhKoq-GOBDY/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "NoorRickshawWala",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-10-12T13:31:03Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "Mtc0SGKRxK2CBS4ep6w_Anwk1Qg",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "jEhh_LQ3WT8"
+      },
+      "snippet": {
+        "publishedAt": "2025-11-14T14:21:26Z",
+        "channelId": "UCvwyFqbISH8SW3Hn_7-LOmQ",
+        "title": "Landhi Famous Dhaga Roll | Karachi Food Explorer | Landhi Food Street| Walking Video@pakamazingplus ",
+        "description": "viral #viralvideo #trending #streetfood #foodvlogpakistan #vlog #vlogs #vlogging #foodie #food #karachifood #youtube #youtuber ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/jEhh_LQ3WT8/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/jEhh_LQ3WT8/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/jEhh_LQ3WT8/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/jEhh_LQ3WT8/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          }
+        },
+        "channelTitle": "Pak Amazing Plus",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-11-14T14:21:26Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "tuemNGCShxWbB6QiccqIFbmWpEI",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "ehchIbfD-HI"
+      },
+      "snippet": {
+        "publishedAt": "2025-12-20T06:49:58Z",
+        "channelId": "UCyTruvc2q__auWV_jr4tByQ",
+        "title": "“Lyari Mein Dhurandharā Movie Ka Asar 😱 | Karachi Street Food Vlog”",
+        "description": "A stunning street food vlog from the streets of Lyari ❤️   In this video, we asked the people of Lyari about the Indian movie ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/ehchIbfD-HI/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/ehchIbfD-HI/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/ehchIbfD-HI/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/ehchIbfD-HI/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/ehchIbfD-HI/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "NafeesJJ",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-12-20T06:49:58Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "klXWRRMSzCX-bBbcYr1Pi1Jc-Mg",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "Z616Aya4Jb0"
+      },
+      "snippet": {
+        "publishedAt": "2025-10-19T09:39:08Z",
+        "channelId": "UCBlDXqOm7wgcFZhLd67eiWg",
+        "title": "Desi Nashta at Banaras Karachi | Traditional Breakfast Street Food Pakistan",
+        "description": "Start your day with the most delicious Desi Nashta at Banaras, Karachi! From crispy puris to spicy chana and halwa, this spot ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/Z616Aya4Jb0/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/Z616Aya4Jb0/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/Z616Aya4Jb0/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/Z616Aya4Jb0/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          }
+        },
+        "channelTitle": "Rashid Hasan Vlogs",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-10-19T09:39:08Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "VIjnmMWP752L9w80wlFbePRE6dQ",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "QYJxUzrVMRk"
+      },
+      "snippet": {
+        "publishedAt": "2025-12-02T14:00:46Z",
+        "channelId": "UCLuKqnop9WjT2ca57kBUqHw",
+        "title": "“40-Year Legendary Qureshi Paya | Best Karachi Breakfast | Adnan Qureshi Original Taste”",
+        "description": "40-Year Legendary Qureshi Paya | Best Karachi Breakfast | Adnan Qureshi Original Taste” ⸻ YouTube Description (English): ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/QYJxUzrVMRk/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/QYJxUzrVMRk/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/QYJxUzrVMRk/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/QYJxUzrVMRk/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/QYJxUzrVMRk/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Proud off Pakistan ",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-12-02T14:00:46Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "3gLQRz-UiNa7eOuQ4FhThGwsWbU",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "8a72u0U3PN8"
+      },
+      "snippet": {
+        "publishedAt": "2025-10-10T13:08:08Z",
+        "channelId": "UCg3soi6DfJ-s7mF0C2V3M_A",
+        "title": "Raju Rocket Daal Chawal Wala | People are Crazy for Dal Rice | Karachi Street Food",
+        "description": "Raju Rocket Daal Chawal Wala, Most Famous And Viral Street Food Vendors In Karachi. Gujarati Memon Style Daal Chawal.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/8a72u0U3PN8/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/8a72u0U3PN8/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/8a72u0U3PN8/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/8a72u0U3PN8/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/8a72u0U3PN8/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Rashida Hussain",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-10-10T13:08:08Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "yE7RyVnFpWqG-nJXCJwKw3b7chk",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "G9_PJzjD7HU"
+      },
+      "snippet": {
+        "publishedAt": "2025-10-23T13:00:38Z",
+        "channelId": "UCC9YHi71BdSqqmNDDHriIMw",
+        "title": "THE MOST POPULAR STREET FOOD | A ONE CHAPLI KABAB | BABA PULAO | MAMU BIRYANI IN JOHAR ",
+        "description": "THE MOST POPULAR STREET FOOD | A ONE CHAPLI KABAB | BABA PULAO | MAMU BIRYANI IN JOHAR Today, we had ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/G9_PJzjD7HU/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/G9_PJzjD7HU/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/G9_PJzjD7HU/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/G9_PJzjD7HU/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/G9_PJzjD7HU/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Saqib Mobeen",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-10-23T13:00:38Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "oBjdhUTctts90cDQVYoK5CLRtTg",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "VQm7eu4PUcA"
+      },
+      "snippet": {
+        "publishedAt": "2025-10-27T07:57:04Z",
+        "channelId": "UC-eA1zJFFW2ZjL5qpBqcnLQ",
+        "title": "Street Food Tour: Karachi&#39;s Best Late-Night Eats - How They Make Legendary Pakistan&#39;s Street Food.",
+        "description": "afghancuisine #streetfood #foodie #kharadar #alrehmanbiryani Hi, I am on YouTube now! Do subscribe to my channel and ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/VQm7eu4PUcA/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/VQm7eu4PUcA/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/VQm7eu4PUcA/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/VQm7eu4PUcA/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/VQm7eu4PUcA/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Chalte Chalte VLOG",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-10-27T07:57:04Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "JOuUvQd6vuI2USOjaXhUrpZ0ATc",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "uvmBWPCAEPw"
+      },
+      "snippet": {
+        "publishedAt": "2025-12-02T14:01:43Z",
+        "channelId": "UCW9Mup5j2MeF3LYu31-Ik9Q",
+        "title": "Karachi&#39;s Cheapest &amp; Most Unique Street Food | Orangi Town&#39;s Viral Bhapa Pitha, Dal Kachori &amp; More",
+        "description": "KarachiStreetFood #OrangiTownFood #PakistaniStreetFood Explore the vibrant and incredibly affordable street food scene of ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/uvmBWPCAEPw/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/uvmBWPCAEPw/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/uvmBWPCAEPw/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/uvmBWPCAEPw/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          }
+        },
+        "channelTitle": "Karachi Diary",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-12-02T14:01:43Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "gpmJNqn1tNeMKgeV-PCfHZKFhQY",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "4Ty22NCaBsU"
+      },
+      "snippet": {
+        "publishedAt": "2025-10-30T09:17:41Z",
+        "channelId": "UCfGBuOsWXbIYY_ccgpbCIEg",
+        "title": "Karachi&#39;s Best Golden Fried Fish In Coal &amp; Mustard Oil Nawaz Fish Fry City Court Old City Area",
+        "description": "Karachi's Best Golden Fried Fish In Coal & Mustard Oil Nawaz Fish Fry City Court Old City Area I've had fish from lots of places in ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/4Ty22NCaBsU/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/4Ty22NCaBsU/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/4Ty22NCaBsU/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/4Ty22NCaBsU/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/4Ty22NCaBsU/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Street Food Network pk",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-10-30T09:17:41Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "x4qBANFsupTfhSgIKRaFNPOlk-Y",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "UK7daTSu7nI"
+      },
+      "snippet": {
+        "publishedAt": "2025-11-02T12:06:03Z",
+        "channelId": "UCg3soi6DfJ-s7mF0C2V3M_A",
+        "title": "Best Reshewala Haleem Biryani | Late Night Street Food Beef Daleem Biryani at Pan Mandi Karachi",
+        "description": "Reshedar Lachhadar Haleem Biryani! Pakistani Street Food Special Hyderabadi Famous Daleem and Beef Biryani at Pan Mandi ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/UK7daTSu7nI/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/UK7daTSu7nI/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/UK7daTSu7nI/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/UK7daTSu7nI/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/UK7daTSu7nI/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Rashida Hussain",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-11-02T12:06:03Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "MmbHEUXDg_uUJqT6dd4Y0hXo0Aw",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "gmJ5J6o2iIk"
+      },
+      "snippet": {
+        "publishedAt": "2025-12-06T16:08:10Z",
+        "channelId": "UCgnM4WaEeqEZsJ37fAZTygg",
+        "title": "I TRAVELED 1000 kilometers to try KARACHI&#39;S Most Famous BIRYANI",
+        "description": "Join me on a food extravaganza as I travel 1000 kilometers to try the best Biryani in Karachi. From flavors to aromas, I am excited ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/gmJ5J6o2iIk/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/gmJ5J6o2iIk/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/gmJ5J6o2iIk/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/gmJ5J6o2iIk/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/gmJ5J6o2iIk/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "ABDUL MALIK FAREED vlogs",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-12-06T16:08:10Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "ZpMR_qMApqQFzhyev0bDR9j2GXw",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "47VseaDYLEU"
+      },
+      "snippet": {
+        "publishedAt": "2025-10-14T16:21:33Z",
+        "channelId": "UCUVgBzCyVnlUlnJsf7Gz9sA",
+        "title": "DEHLI RABRI HOUSE || burns road food street Karachi || special pista rabri || by Akram khan ",
+        "description": "Hello friends! Today we are visiting the famous \"Mashhoor Rabri Wala\" on Karachi's iconic Buns Road - a legendary spot known ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/47VseaDYLEU/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/47VseaDYLEU/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/47VseaDYLEU/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/47VseaDYLEU/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/47VseaDYLEU/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "AKRAM KHAN AATE JATE ",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-10-14T16:21:33Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "2AG2AE9oNldXna6dvF_JWHaGXb0",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "-GUi0VJaAWc"
+      },
+      "snippet": {
+        "publishedAt": "2025-11-18T12:00:00Z",
+        "channelId": "UCNN0zEHMT-gPiZmt2grqrlw",
+        "title": "I Tried Phase 8 Viral Food Tour — Das Numberi Creek Drive &amp; Karachi’s Hidden Gem Café Review! 😱🔥",
+        "description": "I Tried Phase 8 Viral Food Tour — Das Numberi Creek Drive & Karachi's Hidden Gem Café Review! Today I explored Phase 8 ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/-GUi0VJaAWc/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/-GUi0VJaAWc/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/-GUi0VJaAWc/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/-GUi0VJaAWc/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/-GUi0VJaAWc/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Jahangir Bin Abdullah - JBA",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-11-18T12:00:00Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "GEz12SFY3t3SwFCsF-GBjU3N5o4",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "mbC816YM-lQ"
+      },
+      "snippet": {
+        "publishedAt": "2025-11-09T13:44:16Z",
+        "channelId": "UCe01RIUXYRH5nZSJxSICytg",
+        "title": "Famous Chinese Chicken Corn Soup | Street Food | Karachi ",
+        "description": "Cheapest Chicken Corn Soup | Street Food | Karachi Address Famous Chicken Chinese Corn Soup Shah Faisal No. 1 Karachi ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/mbC816YM-lQ/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/mbC816YM-lQ/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/mbC816YM-lQ/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/mbC816YM-lQ/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/mbC816YM-lQ/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "SK Eat Street ",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-11-09T13:44:16Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "JfxDO7T4_nFYLzu35goCsNw1scw",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "FHOJYbOM5a8"
+      },
+      "snippet": {
+        "publishedAt": "2025-11-04T14:26:34Z",
+        "channelId": "UCRXQ8qZ_HYGsiIVhgU2FJLg",
+        "title": "Karachi’s Best SULEMANI KALEJI | Karachi Street Food | Pakistani Street Food",
+        "description": "Karachi's Best SULEMANI KALEJI | Karachi Street Food | Pakistani Street Food Experience the rich, spicy flavors of Sulemani ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/FHOJYbOM5a8/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/FHOJYbOM5a8/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/FHOJYbOM5a8/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/FHOJYbOM5a8/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/FHOJYbOM5a8/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Street On Foods",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-11-04T14:26:34Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "ZUWEjIKzqv01MQIQEB2un0JfwE0",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "LNXiRW5ls84"
+      },
+      "snippet": {
+        "publishedAt": "2025-12-01T07:05:01Z",
+        "channelId": "UCjRA5ZJb_2zXSGwHS-2mvgg",
+        "title": "Unbelievable Rumali Roti Making Process | Pakistan’s Biggest Manda Roti | Street Food Karachi",
+        "description": "Unbelievable Rumali Roti Making Process, Pakistan's Biggest Manda Roti, Street Food Karachi, Pakistani Street Food, Biggest ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/LNXiRW5ls84/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/LNXiRW5ls84/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/LNXiRW5ls84/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/LNXiRW5ls84/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/LNXiRW5ls84/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Foods on street",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-12-01T07:05:01Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "dPikNEdsjxE-s2bcYBWfTj340Vs",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "7QiUGjSznMo"
+      },
+      "snippet": {
+        "publishedAt": "2025-11-26T15:00:30Z",
+        "channelId": "UCA-AG0MjIWqP1wqFS3VoJ3w",
+        "title": "Kharadar Food Street || Non-Stop Food Street of Karachi | Old City Area || Soda,Chaat,100 Gol Gappy",
+        "description": "kharadarfoodstreet #oldcityarea #streetfoodkarachi 🍽️ Kharadar Food Street | Karachi's Oldest & Tastiest Food Hub Welcome to ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/7QiUGjSznMo/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/7QiUGjSznMo/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/7QiUGjSznMo/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/7QiUGjSznMo/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          }
+        },
+        "channelTitle": "Nazish Malang",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-11-26T15:00:30Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "q696hAOEM3yTg5BJD9g6nSorliE",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "3CP4t3RUChc"
+      },
+      "snippet": {
+        "publishedAt": "2025-12-13T15:51:07Z",
+        "channelId": "UCW9Mup5j2MeF3LYu31-Ik9Q",
+        "title": "Korean Hot Pot &amp; Chicken Momos in Karachi | Hussainabad Street Food Tour 2025",
+        "description": "HussainabadFoodStreet #KarachiStreetFood #KoreanHotPot Discover the amazing flavors of Hussainabad Food Street in ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/3CP4t3RUChc/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/3CP4t3RUChc/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/3CP4t3RUChc/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/3CP4t3RUChc/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/3CP4t3RUChc/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Karachi Diary",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-12-13T15:51:07Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "Ei3ij4GJXKSWZ9pgtZ0ZMig_L64",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "kuD-6waaj3M"
+      },
+      "snippet": {
+        "publishedAt": "2025-10-28T11:45:13Z",
+        "channelId": "UCR1h90HSJ5IL2a4BCcui9Gw",
+        "title": "Karachi street food | Pakistan famous street food  | cheap street Food ",
+        "description": "Karachi street food | Pakistan famous street food | cheap street Food #food #indianfood #foodie #review #cooking #pakistanifood ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/kuD-6waaj3M/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/kuD-6waaj3M/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/kuD-6waaj3M/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/kuD-6waaj3M/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          }
+        },
+        "channelTitle": "Food Rastay",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-10-28T11:45:13Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "th2JWpESeZ1hxdfjY1MHyjptfKI",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "wi-k6Gn3b-U"
+      },
+      "snippet": {
+        "publishedAt": "2025-11-01T14:03:14Z",
+        "channelId": "UCsK4hgOsoMFFrG7kRhjdyiA",
+        "title": "1000 Rupes Street Food Challenge in Pakistan-2025ft. Burns Road Karachi !",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/wi-k6Gn3b-U/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/wi-k6Gn3b-U/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/wi-k6Gn3b-U/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/wi-k6Gn3b-U/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          }
+        },
+        "channelTitle": "Mr yousuf vlogs",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-11-01T14:03:14Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "KpkAu4vXaH__Xbom_iT_WcF6qj4",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "2HDwou0Xo4U"
+      },
+      "snippet": {
+        "publishedAt": "2025-10-06T08:30:01Z",
+        "channelId": "UCtm7zs7MFMptEsstwad2R7A",
+        "title": "PAKISTANI&#39;s BEST JAVED NIHARI || KARACHI STREET FOOD|| DESi BEEF NIHARI REVIEW❤",
+        "description": "karachistreetfoods #javednihari #pakistanifood.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/2HDwou0Xo4U/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/2HDwou0Xo4U/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/2HDwou0Xo4U/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/2HDwou0Xo4U/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/2HDwou0Xo4U/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "ridzz vlog 50kviews   4hours",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-10-06T08:30:01Z"
+      }
+    }
+  ]
+}

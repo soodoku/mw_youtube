@@ -1,0 +1,63 @@
+{
+  "resource": "search",
+  "params": {
+    "part": "snippet",
+    "type": "video",
+    "order": "relevance",
+    "regionCode": "PK",
+    "safeSearch": "moderate",
+    "maxResults": 25,
+    "q": "کراچی سڑک کنارے کھانا",
+    "relevanceLanguage": "ur",
+    "videoDuration": "long",
+    "publishedAfter": "2025-10-01T00:00:00Z",
+    "publishedBefore": "2025-12-31T23:59:59Z"
+  },
+  "retrieved_utc": "2026-12-07T15:26:27.171766+00:00",
+  "items": [
+    {
+      "kind": "youtube#searchResult",
+      "etag": "HNeKlJmxR-Ql8rF-gm6RAYeds7o",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "g3l8oCLTiKw"
+      },
+      "snippet": {
+        "publishedAt": "2025-10-29T13:47:59Z",
+        "channelId": "UCFErdWJRyE8exb--bjeE0yw",
+        "title": "Travel to Allah Wali Lake! How to Reach This Stunning Location | Pakistan 🇵🇰 | Super Lahori Vlog",
+        "description": "پاکستان کی کم دیکھی جانے والی اور پراسرار قدرتی جھیل اللہ والی جھیل (Allah Wali Lake) کے ایڈونچر سفر کا مکمل ٹریول گائیڈ!",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/g3l8oCLTiKw/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/g3l8oCLTiKw/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/g3l8oCLTiKw/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/g3l8oCLTiKw/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/g3l8oCLTiKw/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Super lahori",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-10-29T13:47:59Z"
+      }
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "resource": "search",
+  "params": {
+    "part": "snippet",
+    "type": "video",
+    "order": "relevance",
+    "regionCode": "PK",
+    "safeSearch": "moderate",
+    "maxResults": 25,
+    "q": "کراچی کھانے کا ٹھیلا",
+    "relevanceLanguage": "ur",
+    "videoDuration": "medium",
+    "publishedAfter": "2025-10-01T00:00:00Z",
+    "publishedBefore": "2025-12-31T23:59:59Z"
+  },
+  "retrieved_utc": "2026-12-07T15:26:26.328458+00:00",
+  "items": [
+    {
+      "kind": "youtube#searchResult",
+      "etag": "jkpn4jIY3gygrXwadvuj4ZmHUI8",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "OPJ87KTkgAo"
+      },
+      "snippet": {
+        "publishedAt": "2025-12-19T13:01:01Z",
+        "channelId": "UCA-TCJ9hUj0wLm05DKEEjkg",
+        "title": "New business idea in Pakistan 2025 | small factory idea fir ladies | Business for future ",
+        "description": "Don't forget to Like, Share & Subscribe for more business ideas, skill trainings, and earning opportunities. ⸻ Follow My ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/OPJ87KTkgAo/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/OPJ87KTkgAo/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/OPJ87KTkgAo/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/OPJ87KTkgAo/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/OPJ87KTkgAo/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Business for Future",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-12-19T13:01:01Z"
+      }
+    }
+  ]
+}

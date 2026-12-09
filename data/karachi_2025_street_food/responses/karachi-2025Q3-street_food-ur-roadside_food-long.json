@@ -1,0 +1,107 @@
+{
+  "resource": "search",
+  "params": {
+    "part": "snippet",
+    "type": "video",
+    "order": "relevance",
+    "regionCode": "PK",
+    "safeSearch": "moderate",
+    "maxResults": 25,
+    "q": "کراچی سڑک کنارے کھانا",
+    "relevanceLanguage": "ur",
+    "videoDuration": "long",
+    "publishedAfter": "2025-07-01T00:00:00Z",
+    "publishedBefore": "2025-09-30T23:59:59Z"
+  },
+  "retrieved_utc": "2026-12-07T15:26:20.582145+00:00",
+  "items": [
+    {
+      "kind": "youtube#searchResult",
+      "etag": "-FqJE31KUgGzEtCI4RcBucX6Y4E",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "hWTD9e6FCTg"
+      },
+      "snippet": {
+        "publishedAt": "2025-07-03T05:13:29Z",
+        "channelId": "UCFErdWJRyE8exb--bjeE0yw",
+        "title": "Nazan Valley | Saif ul Malouk Lake| Very beautiful lake| 4 hours trek to Ansu Lake from this Lake 🇵🇰",
+        "description": "وادی کاغان کے دل ناران ویلی (Naran Valley) اور پاکستان کی سب سے مشہور اور پراسرار جھیل جھیل سیف الملوک (Lake Saif-ul-Malook) ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/hWTD9e6FCTg/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/hWTD9e6FCTg/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/hWTD9e6FCTg/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/hWTD9e6FCTg/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/hWTD9e6FCTg/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Super lahori",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-07-03T05:13:29Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "yssoJFS1wm7ywYELZOZz3yQl1IM",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "t4W5UFwldDU"
+      },
+      "snippet": {
+        "publishedAt": "2025-09-17T05:24:30Z",
+        "channelId": "UCFErdWJRyE8exb--bjeE0yw",
+        "title": "Kashmir Vlog | &quot;Taobat azad kashmir vlog | Taobat neelum valley | Taobat Kashmir&quot; | Super Lahori",
+        "description": "آزاد کشمیر (نیلم ویلی) کے آخری اور سب سے جنت نظیر سرحدی گاؤں تاؤبٹ (Taobat) کا مکمل ٹریول گائیڈ! 🏔️       اس ویڈیو میں ہم ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/t4W5UFwldDU/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/t4W5UFwldDU/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/t4W5UFwldDU/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/t4W5UFwldDU/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/t4W5UFwldDU/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Super lahori",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-09-17T05:24:30Z"
+      }
+    }
+  ]
+}

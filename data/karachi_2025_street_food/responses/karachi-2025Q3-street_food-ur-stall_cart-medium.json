@@ -1,0 +1,107 @@
+{
+  "resource": "search",
+  "params": {
+    "part": "snippet",
+    "type": "video",
+    "order": "relevance",
+    "regionCode": "PK",
+    "safeSearch": "moderate",
+    "maxResults": 25,
+    "q": "کراچی کھانے کا ٹھیلا",
+    "relevanceLanguage": "ur",
+    "videoDuration": "medium",
+    "publishedAfter": "2025-07-01T00:00:00Z",
+    "publishedBefore": "2025-09-30T23:59:59Z"
+  },
+  "retrieved_utc": "2026-12-07T15:26:19.712348+00:00",
+  "items": [
+    {
+      "kind": "youtube#searchResult",
+      "etag": "un1NGyOWDZMYMppa_nGIdWuXLVY",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "dhYAbamDEMM"
+      },
+      "snippet": {
+        "publishedAt": "2025-08-19T14:13:53Z",
+        "channelId": "UCLCgZO2g9aPWyU2FWwAQTig",
+        "title": "🍟 French Fries Business in Pakistan | Chips Business | 3,000 – 5,000 PKR Daily Profit",
+        "description": "French Fries Business in Pakistan | Chips Business | 3000 – 5000 PKR Daily Profit Thinking of starting a small food business in ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/dhYAbamDEMM/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/dhYAbamDEMM/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/dhYAbamDEMM/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/dhYAbamDEMM/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/dhYAbamDEMM/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Business & Travel Ideas",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-08-19T14:13:53Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "S4kb05tcNDO-iIN85s_9Tr8D4pM",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "RRuZu7Xn7aQ"
+      },
+      "snippet": {
+        "publishedAt": "2025-07-22T10:37:01Z",
+        "channelId": "UCYPebwQDecmLYhBUFJ-7ROA",
+        "title": "Raju Rocket 🚀 Daal Chawal 😋",
+        "description": "Video Description – Daal Chawal at Raju Rocket, Tariq Road Step into the bustling heart of Karachi's Tariq Road, right near the ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/RRuZu7Xn7aQ/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/RRuZu7Xn7aQ/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/RRuZu7Xn7aQ/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/RRuZu7Xn7aQ/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/RRuZu7Xn7aQ/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Umair Rafiq Vlogs",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-07-22T10:37:01Z"
+      }
+    }
+  ]
+}
