@@ -1,0 +1,91 @@
+{
+  "video_id": "IZLNxnaP_xY",
+  "seed": "20261121",
+  "duration": "899201/1000",
+  "per_interval": 5,
+  "capture_method": "chrome",
+  "source_sha256": null,
+  "first_time": null,
+  "source": {
+    "watch_url": "https://www.youtube.com/watch?v=IZLNxnaP_xY",
+    "opened_utc": "2026-12-09T07:03:07.373721+00:00",
+    "browser_version": "158.0.8127.108"
+  },
+  "moments": [
+    {
+      "interval": 0,
+      "rank": 1,
+      "requested_ms": 234636
+    },
+    {
+      "interval": 0,
+      "rank": 2,
+      "requested_ms": 23658
+    },
+    {
+      "interval": 0,
+      "rank": 3,
+      "requested_ms": 118085
+    },
+    {
+      "interval": 0,
+      "rank": 4,
+      "requested_ms": 204910
+    },
+    {
+      "interval": 0,
+      "rank": 5,
+      "requested_ms": 181698
+    },
+    {
+      "interval": 1,
+      "rank": 1,
+      "requested_ms": 466285
+    },
+    {
+      "interval": 1,
+      "rank": 2,
+      "requested_ms": 542931
+    },
+    {
+      "interval": 1,
+      "rank": 3,
+      "requested_ms": 432812
+    },
+    {
+      "interval": 1,
+      "rank": 4,
+      "requested_ms": 529373
+    },
+    {
+      "interval": 1,
+      "rank": 5,
+      "requested_ms": 304168
+    },
+    {
+      "interval": 2,
+      "rank": 1,
+      "requested_ms": 866585
+    },
+    {
+      "interval": 2,
+      "rank": 2,
+      "requested_ms": 714820
+    },
+    {
+      "interval": 2,
+      "rank": 3,
+      "requested_ms": 855962
+    },
+    {
+      "interval": 2,
+      "rank": 4,
+      "requested_ms": 650512
+    },
+    {
+      "interval": 2,
+      "rank": 5,
+      "requested_ms": 683555
+    }
+  ]
+}

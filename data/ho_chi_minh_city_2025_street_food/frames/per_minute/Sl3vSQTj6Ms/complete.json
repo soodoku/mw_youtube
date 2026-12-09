@@ -1,0 +1,72 @@
+{
+  "finished_utc": "2026-12-09T07:01:45.945610+00:00",
+  "plan_sha256": "cc7f86773dbc4d46676ee726d360fd6a0880fef1acbdab003a5901201efa6897",
+  "frames": [
+    {
+      "interval": 0,
+      "rank": 2,
+      "requested_ms": 56576,
+      "file": "i0_r2.jpg",
+      "sha256": "4c28647f1dde5c08606cefbaf36802f8c740eaea2b4122eb75db1272b8d32a5e",
+      "player_time_s": 56.576,
+      "pts": null,
+      "time_base": null,
+      "browser_session": "attached_premium"
+    },
+    {
+      "interval": 0,
+      "rank": 1,
+      "requested_ms": 58101,
+      "file": "i0_r1.jpg",
+      "sha256": "195356a6b5a0bd8cacc0a93bd741249f72372e68fbfe757f8d413c7dc7c95ff2",
+      "player_time_s": 58.101,
+      "pts": null,
+      "time_base": null,
+      "browser_session": "attached_premium"
+    },
+    {
+      "interval": 1,
+      "rank": 2,
+      "requested_ms": 96292,
+      "file": "i1_r2.jpg",
+      "sha256": "1a30e8856eed6dcf19396b191f4a409599f02c8a90641234004eb8b0c0bc30ba",
+      "player_time_s": 96.292,
+      "pts": null,
+      "time_base": null,
+      "browser_session": "attached_premium"
+    },
+    {
+      "interval": 1,
+      "rank": 1,
+      "requested_ms": 132086,
+      "file": "i1_r1.jpg",
+      "sha256": "dc422ae09517325cc29a15344d4f624b8500cc88c21efa0e9c8ef13c729e8379",
+      "player_time_s": 132.086,
+      "pts": null,
+      "time_base": null,
+      "browser_session": "attached_premium"
+    },
+    {
+      "interval": 2,
+      "rank": 2,
+      "requested_ms": 234676,
+      "file": "i2_r2.jpg",
+      "sha256": "a58e076450584fc9b38836a34f366306e71dccaafcb13f7cc94b32ca545249f7",
+      "player_time_s": 234.676,
+      "pts": null,
+      "time_base": null,
+      "browser_session": "attached_premium"
+    },
+    {
+      "interval": 2,
+      "rank": 1,
+      "requested_ms": 234999,
+      "file": "i2_r1.jpg",
+      "sha256": "9d22c528a22310f96d1de08de016508e4565fd2f6948ecb2e5af82183879bff5",
+      "player_time_s": 234.999,
+      "pts": null,
+      "time_base": null,
+      "browser_session": "attached_premium"
+    }
+  ]
+}
