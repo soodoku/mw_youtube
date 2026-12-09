@@ -38,7 +38,7 @@ def compact_image(messages):
     uri = part["image_url"]["url"]
     raw = base64.b64decode(uri.removeprefix("data:image/jpeg;base64,"), validate=True)
     with Image.open(BytesIO(raw)) as image:
-        for quality in (90, 85, 80, 75, 70):
+        for quality in range(90, 19, -5):
             encoded = BytesIO()
             image.save(encoded, format="JPEG", quality=quality, optimize=True)
             # Leave room for the Base64 expansion, publisher context, roster and output.
