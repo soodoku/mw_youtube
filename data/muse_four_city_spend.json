@@ -1,0 +1,50 @@
+{
+  "model": "muse-spark-1.3-contributor",
+  "total": {
+    "images": 5013,
+    "nonempty_images": 3956,
+    "unanswered_calls": 53,
+    "estimated_usage_usd": 4.742369352,
+    "unanswered_reserve_usd": 2.2344756,
+    "upper_bound_usd": 6.976844952,
+    "cap_usd": 8.0
+  },
+  "by_city": {
+    "dhaka": {
+      "images": 921,
+      "nonempty_images": 753,
+      "unanswered_calls": 12,
+      "estimated_usage_usd": 0.8780841,
+      "unanswered_reserve_usd": 0.4787438,
+      "upper_bound_usd": 1.3568279,
+      "cap_usd": 1.46
+    },
+    "ho_chi_minh_city": {
+      "images": 1281,
+      "nonempty_images": 899,
+      "unanswered_calls": 15,
+      "estimated_usage_usd": 1.092163436,
+      "unanswered_reserve_usd": 0.7163642,
+      "upper_bound_usd": 1.808527636,
+      "cap_usd": 2.06
+    },
+    "karachi": {
+      "images": 1368,
+      "nonempty_images": 1118,
+      "unanswered_calls": 12,
+      "estimated_usage_usd": 1.3384734,
+      "unanswered_reserve_usd": 0.4585079,
+      "upper_bound_usd": 1.7969813000000001,
+      "cap_usd": 2.19
+    },
+    "london": {
+      "images": 1443,
+      "nonempty_images": 1186,
+      "unanswered_calls": 14,
+      "estimated_usage_usd": 1.433648416,
+      "unanswered_reserve_usd": 0.5808597,
+      "upper_bound_usd": 2.014508116,
+      "cap_usd": 2.29
+    }
+  }
+}

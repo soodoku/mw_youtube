@@ -72,6 +72,12 @@ def generate(snapshot, target, out):
             + r" \\"
         )
     sample = []
+    city_diners = []
+    city_parties = []
+    diner_shares = {}
+    shared_frames = 0
+    shared_videos = 0
+    opportunities_total = 0
     channels = set()
     videos = set()
     publication_days = set()
@@ -117,6 +123,55 @@ def generate(snapshot, target, out):
             stats["recording_dates_supplied"],
             stats["publisher_coordinates"],
         ]
+        city_data = folder / "analysis" / f"{city}{size}_apparent_diners" / "muse"
+        scene_rows = read(city_data / "frames.csv")
+        if (
+            {r["video_id"] for r in scene_rows} != ids
+            or len({r["frame_id"] for r in scene_rows}) != city_images
+            or len(scene_rows) != city_images
+        ):
+            raise ValueError(f"Incomplete coded selection in {city_data}")
+        estimates_by_scope = {
+            (r["population"], r["roles"]): r
+            for r in read(city_data / "estimates.csv")
+            if r["venue"] == "all" and r["frame_quality"] == "readable"
+        }
+        diners = estimates_by_scope["apparent_diner", "everyone"]
+        diner_shares[city] = float(diners["percent_women"])
+        all_share = estimates_by_scope["all_visible", "everyone"]["percent_women"]
+        filtered = estimates_by_scope["apparent_diner", "exclude_both"]["percent_women"]
+        cells = [
+            values[0],
+            f"{float(all_share):.1f}",
+            str(diners["n_women"]),
+            str(diners["n_men"]),
+            f"{diner_shares[city]:.1f}",
+            f"{float(diners['video_low95']):.1f}--{float(diners['video_high95']):.1f}",
+            f"{float(filtered):.1f}",
+        ]
+        city_diners.append(" & ".join(cells) + r" \\")
+        party_rows = {
+            (r["roles"], r["event"]): r
+            for r in read(city_data / "party_estimates.csv")
+            if r["denominator"] == "two_or_more"
+        }
+        same = party_rows["everyone", "same_party"]
+        shared_frames += int(same["event_frames"])
+        shared_videos += int(same["event_videos"])
+        opportunities_total += int(same["eligible_frames"])
+        mixed = party_rows["everyone", "mixed_in_frame"]
+        remaining = party_rows["exclude_both", "same_party"]
+        cells = [
+            values[0],
+            same["eligible_frames"],
+            mixed["event_frames"],
+            same["event_frames"],
+            same["event_videos"],
+            f"{float(same['weighted_percent']):.1f}",
+            f"{float(same['video_low95']):.1f}--{float(same['video_high95']):.1f}",
+            f"{float(remaining['weighted_percent']):.1f}",
+        ]
+        city_parties.append(" & ".join(cells) + r" \\")
         sample.append(" & ".join(map(str, values)) + r" \\")
     published = sorted(r["published_utc"][:10] for r in selected)
     without_both = estimates["apparent_diner", "exclude_both", "readable"]
@@ -150,6 +205,9 @@ def generate(snapshot, target, out):
         LastDate=published[-1],
         CurrentUploads=summary["uploads"],
         AllCityUploads=len(videos),
+        SharedAcrossCities=shared_frames,
+        SharedVideoTotal=shared_videos,
+        OpportunitiesAcrossCities=opportunities_total,
         AllPublicationDays=len(publication_days),
         AllCityChannels=len(channels),
         AllCityImages=f"{image_total:,}",
@@ -236,6 +294,11 @@ def generate(snapshot, target, out):
         EnglishPartyShare=f"{english_share:.1f}",
     )
 
+    for direction, choose in [("Lowest", min), ("Highest", max)]:
+        city = choose(diner_shares, key=diner_shares.get)
+        macros[direction + "City"] = city.replace("_", " ").title()
+        macros[direction + "DinerShare"] = f"{diner_shares[city]:.1f}"
+
     small_numbers = "zero one two three four five six seven eight nine".split()
     for name in ("NestedFrames", "NestedVideos"):
         n = macros[name]
@@ -255,22 +318,14 @@ def generate(snapshot, target, out):
     )
     all_meals_share = party["everyone", "one_or_more", "same_party"]["weighted_percent"]
     macros["TogetherAllMealsPercent"] = f"{float(all_meals_share):.1f}"
-    macros["ProjectedInternationalImages"] = (
-        f"{round(400 * sum(counts.values()) / len(counts)):,}"
-    )
-    macros["ProjectedQualifyingPerCity"] = round(
-        100
-        * sum(counts.values())
-        / len(counts)
-        * int(macros["AllOpportunity"])
-        / len(read(party_data / "frames.csv"))
-    )
     out.mkdir(parents=True, exist_ok=True)
     save(
         out / "numbers.tex",
         "".join(f"\\newcommand{{\\{k}}}{{{v}}}\n" for k, v in macros.items()),
     )
     save(out / "results.tex", "\n".join(body) + "\n")
+    save(out / "city_parties.tex", "\n".join(city_parties) + "\n")
+    save(out / "city_diners.tex", "\n".join(city_diners) + "\n")
     save(out / "sample.tex", "\n".join(sample) + "\n")
 
 
