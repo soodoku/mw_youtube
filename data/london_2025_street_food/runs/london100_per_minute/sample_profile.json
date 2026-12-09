@@ -1,49 +1,79 @@
 {
   "manifest": "verified_so_far.csv",
   "status": "provisional",
-  "uploads": 46,
-  "channels": 38,
-  "single_upload_channels": 34,
+  "uploads": 71,
+  "channels": 54,
+  "single_upload_channels": 47,
   "study_cities": {
-    "london": 46
+    "london": 71
   },
-  "reviewed_locations": 46,
-  "publisher_coordinates": 24,
-  "publication_dates": "2025-01-02 to 2025-12-31 (39 distinct dates)",
+  "reviewed_locations": 71,
+  "publisher_coordinates": 33,
+  "publication_dates": "2025-01-02 to 2025-12-31 (64 distinct dates)",
   "publication_quarters": {
-    "2025 Q1": 11,
-    "2025 Q2": 8,
-    "2025 Q3": 16,
-    "2025 Q4": 11
+    "2025 Q1": 19,
+    "2025 Q2": 10,
+    "2025 Q3": 23,
+    "2025 Q4": 19
   },
-  "recording_dates_supplied": 5,
-  "recording_dates": "2025-01-24 to 2025-12-06 (5 distinct dates)",
+  "recording_dates_supplied": 6,
+  "recording_dates": "2024-12-23 to 2025-12-06 (6 distinct dates)",
   "metadata_retrieved": "2026-12-06",
-  "median_views": 11093.0,
+  "median_views": 12187,
   "channel_counts": [
     {
       "channel_id": "UCx2dN6eNQNNjA8aJ6TElW5A",
       "channel_title": "Robbie Thompson",
-      "uploads": 4
+      "uploads": 6
     },
     {
       "channel_id": "UCRRZ8-EpgTApAd_A23XgFRA",
       "channel_title": "LONDON WALK",
-      "uploads": 3
+      "uploads": 5
     },
     {
       "channel_id": "UCxymB1ygQMAlAJC4HYTDNEw",
       "channel_title": "Eating With Tod",
-      "uploads": 3
+      "uploads": 4
     },
     {
       "channel_id": "UCdNO3SSyxVGqW-xKmIVv9pQ",
       "channel_title": "settime2588",
+      "uploads": 3
+    },
+    {
+      "channel_id": "UCDFwzav9y6jSFwZDr5EPHuA",
+      "channel_title": "Harrison Webb",
       "uploads": 2
+    },
+    {
+      "channel_id": "UCoc6QtnbBC58eOSe6riOk0Q",
+      "channel_title": "Jawad Vlogs",
+      "uploads": 2
+    },
+    {
+      "channel_id": "UCxH12tSiXAE8d5qB0vOT7yA",
+      "channel_title": "Jack's Dining Room ",
+      "uploads": 2
+    },
+    {
+      "channel_id": "UC-MTBuDGBnBcOIUCTNfV_zA",
+      "channel_title": "Explore Plenty",
+      "uploads": 1
     },
     {
       "channel_id": "UC2PCJ_VYbZ-DrWMrcva4F3g",
       "channel_title": "jenna \ud83c\udf63",
+      "uploads": 1
+    },
+    {
+      "channel_id": "UC2mjrp_UEjjx-c3dc-BtnZw",
+      "channel_title": "Go Halal Or Go Home",
+      "uploads": 1
+    },
+    {
+      "channel_id": "UC2n4MvLJDH2-GWzjJrC58Zw",
+      "channel_title": "Love and London",
       "uploads": 1
     },
     {
@@ -52,8 +82,23 @@
       "uploads": 1
     },
     {
+      "channel_id": "UC3qDQSJIv9USU7usXvlTh7w",
+      "channel_title": "World-foods ",
+      "uploads": 1
+    },
+    {
+      "channel_id": "UC59wFhNHJh29VrvdmeA2nEg",
+      "channel_title": "Naick & Kim",
+      "uploads": 1
+    },
+    {
       "channel_id": "UC7VD8DxMwWPhf8_EXYzVCBg",
       "channel_title": "LONDON WALKS 4K",
+      "uploads": 1
+    },
+    {
+      "channel_id": "UCA8DJgOQSLT9DqW2DSr_Nfg",
+      "channel_title": "Mez Walks",
       "uploads": 1
     },
     {
@@ -62,8 +107,13 @@
       "uploads": 1
     },
     {
-      "channel_id": "UCDFwzav9y6jSFwZDr5EPHuA",
-      "channel_title": "Harrison Webb",
+      "channel_id": "UCBVdfvGxjyPSwwZv55Xs7BQ",
+      "channel_title": "The Greek Eats",
+      "uploads": 1
+    },
+    {
+      "channel_id": "UCCcOsBkDOx4et_-ICCXSmAQ",
+      "channel_title": "Walk&Explore",
       "uploads": 1
     },
     {
@@ -157,13 +207,38 @@
       "uploads": 1
     },
     {
+      "channel_id": "UCamdvUq4-BoneYsHZt0Agrw",
+      "channel_title": "KarissaEats",
+      "uploads": 1
+    },
+    {
       "channel_id": "UCdssFF3vBUvEjD2rqC_LO-g",
       "channel_title": "Divyansh Dimri ",
       "uploads": 1
     },
     {
+      "channel_id": "UCfCF23g6ZZS0UVGYpcjh2cw",
+      "channel_title": "BIR RAMGARHIA ",
+      "uploads": 1
+    },
+    {
+      "channel_id": "UCfYht112Gzf8w1xcDaMSamw",
+      "channel_title": "kidney beans global",
+      "uploads": 1
+    },
+    {
       "channel_id": "UCgSbQf3l5NFRoVphBAiHg1A",
       "channel_title": "Anu\u2019s Travel & Lifestyle Vlog ",
+      "uploads": 1
+    },
+    {
+      "channel_id": "UCh8gHdtzO2tXd593_bjErWg",
+      "channel_title": "Doobydobap",
+      "uploads": 1
+    },
+    {
+      "channel_id": "UCi8pJEzg93mZOxNjboKj97g",
+      "channel_title": "Ndewalks Tour",
       "uploads": 1
     },
     {
@@ -174,11 +249,6 @@
     {
       "channel_id": "UCoDQDUyt7kMkC7KWxO0UwkQ",
       "channel_title": "Life in England",
-      "uploads": 1
-    },
-    {
-      "channel_id": "UCoc6QtnbBC58eOSe6riOk0Q",
-      "channel_title": "Jawad Vlogs",
       "uploads": 1
     },
     {
@@ -197,6 +267,21 @@
       "uploads": 1
     },
     {
+      "channel_id": "UCugS7H3Td-KjXIEr7w5MnCg",
+      "channel_title": "Muskan\u2019s Lifestyle Diary",
+      "uploads": 1
+    },
+    {
+      "channel_id": "UCvnq3GtSKCHDroU-E1TBxTw",
+      "channel_title": "London Tamil Bro",
+      "uploads": 1
+    },
+    {
+      "channel_id": "UCwe-RwZe-Bg6YC4xh8DKSfg",
+      "channel_title": "Shahji Global",
+      "uploads": 1
+    },
+    {
       "channel_id": "UCwz9frkivly7PamIfzOWCwA",
       "channel_title": "UNCLE BENJI TV",
       "uploads": 1
@@ -204,11 +289,6 @@
     {
       "channel_id": "UCx5qwQkXw6y7BWg3zPwEKCA",
       "channel_title": "Subrosis Travel",
-      "uploads": 1
-    },
-    {
-      "channel_id": "UCxH12tSiXAE8d5qB0vOT7yA",
-      "channel_title": "Jack's Dining Room ",
       "uploads": 1
     }
   ]

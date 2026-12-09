@@ -1,54 +1,69 @@
 {
   "manifest": "verified_so_far.csv",
   "status": "provisional",
-  "uploads": 67,
-  "channels": 54,
-  "single_upload_channels": 44,
+  "uploads": 97,
+  "channels": 72,
+  "single_upload_channels": 59,
   "study_cities": {
-    "ho_chi_minh_city": 67
+    "ho_chi_minh_city": 97
   },
-  "reviewed_locations": 67,
-  "publisher_coordinates": 18,
-  "publication_dates": "2025-01-15 to 2025-12-31 (61 distinct dates)",
+  "reviewed_locations": 97,
+  "publisher_coordinates": 27,
+  "publication_dates": "2025-01-08 to 2025-12-31 (83 distinct dates)",
   "publication_quarters": {
-    "2025 Q1": 17,
-    "2025 Q2": 14,
-    "2025 Q3": 17,
-    "2025 Q4": 19
+    "2025 Q1": 28,
+    "2025 Q2": 23,
+    "2025 Q3": 22,
+    "2025 Q4": 24
   },
-  "recording_dates_supplied": 3,
-  "recording_dates": "2023-12-27 to 2025-08-09 (3 distinct dates)",
+  "recording_dates_supplied": 4,
+  "recording_dates": "2023-12-27 to 2025-08-09 (4 distinct dates)",
   "metadata_retrieved": "2026-12-06",
-  "median_views": 6652,
+  "median_views": 9511,
   "channel_counts": [
-    {
-      "channel_id": "UCONojYxqNuHhMoQCRyhGvUQ",
-      "channel_title": "\u0102n V\u1eb7t S\u00e0i G\u00f2n V\u00e0 Du L\u1ecbch",
-      "uploads": 4
-    },
     {
       "channel_id": "UCaaPXM5X3Y-JYRje_AsE7nw",
       "channel_title": "S\u00e0i G\u00f2n D\u1ec5 Th\u01b0\u01a1ng",
-      "uploads": 3
+      "uploads": 6
+    },
+    {
+      "channel_id": "UCONojYxqNuHhMoQCRyhGvUQ",
+      "channel_title": "\u0102n V\u1eb7t S\u00e0i G\u00f2n V\u00e0 Du L\u1ecbch",
+      "uploads": 5
     },
     {
       "channel_id": "UC6oN6JQYskroabAvCCtULbQ",
       "channel_title": "Street Food Review",
-      "uploads": 2
+      "uploads": 3
     },
     {
       "channel_id": "UCB_Uip4N7tTs7caTpdU6mzw",
       "channel_title": "TRAVEL VIETNAM 4K",
+      "uploads": 3
+    },
+    {
+      "channel_id": "UCRNNTsT9f7E5gN1JRaYdQXg",
+      "channel_title": "\u0110I \u0110\u00c2U \u0102N G\u00cc ?",
+      "uploads": 3
+    },
+    {
+      "channel_id": "UCcmQw_3sz5oXxDPy3xcampA",
+      "channel_title": "Ti\u1ec3u Sanh Ph\u00e0m \u0102n",
+      "uploads": 3
+    },
+    {
+      "channel_id": "UCfNaGmiVzcAemwe70TZe7Gg",
+      "channel_title": "Vietnam Street Food",
+      "uploads": 3
+    },
+    {
+      "channel_id": "UCK1b1IFoXmSLDvTrfTUNEhA",
+      "channel_title": "PM FOOD TRAVEL",
       "uploads": 2
     },
     {
       "channel_id": "UCVso5jEGkxZ_8HFEUrPG5_A",
       "channel_title": "H\u1ea2I VI VU ( \u01af\u1edbc M\u01a1 V\u00f2ng Quanh Th\u1ebf Gian )",
-      "uploads": 2
-    },
-    {
-      "channel_id": "UCfNaGmiVzcAemwe70TZe7Gg",
-      "channel_title": "Vietnam Street Food",
       "uploads": 2
     },
     {
@@ -72,6 +87,11 @@
       "uploads": 2
     },
     {
+      "channel_id": "UC-mkKpgOgvbNNrSLsZz-ntQ",
+      "channel_title": "QPVN DIGITAL",
+      "uploads": 1
+    },
+    {
       "channel_id": "UC5nlH_yy8ZS1woePhBTboug",
       "channel_title": "Mon Tran",
       "uploads": 1
@@ -82,6 +102,11 @@
       "uploads": 1
     },
     {
+      "channel_id": "UC7bj5lkGqbpOwfoKpLAImuw",
+      "channel_title": "\u0110i \u0102n Th\u00f4i Official",
+      "uploads": 1
+    },
+    {
       "channel_id": "UC7kkGMvSxZT6r72W7wHl2Mw",
       "channel_title": "eat the world",
       "uploads": 1
@@ -89,6 +114,11 @@
     {
       "channel_id": "UC8C3FyW_bX22wvGlAudqP5Q",
       "channel_title": "C\u01a0M CH\u00c1Y KHO QU\u1eb8T HO\u00c0NG B\u00c1CH",
+      "uploads": 1
+    },
+    {
+      "channel_id": "UC8wZWvVFV9BPLJnSMmGGdrw",
+      "channel_title": "NH\u00c2N \u0110I \u0102N",
       "uploads": 1
     },
     {
@@ -127,6 +157,11 @@
       "uploads": 1
     },
     {
+      "channel_id": "UCFxAzYFWx87yWuJXBit7Sgg",
+      "channel_title": "Say Cooking & Sharing",
+      "uploads": 1
+    },
+    {
       "channel_id": "UCG04ZTq6kxSq5cqopW-jaNA",
       "channel_title": "S\u00e0i G\u00f2n D\u1ea5u Y\u00eau",
       "uploads": 1
@@ -152,8 +187,18 @@
       "uploads": 1
     },
     {
+      "channel_id": "UCH9zbz2Pv7UJRmUyEbNanQQ",
+      "channel_title": "It's Trish",
+      "uploads": 1
+    },
+    {
       "channel_id": "UCIcXtwE6hKmHYB6kEz0oSfg",
       "channel_title": "Ng\u1ecdc S\u00e0i G\u00f2n Ph\u1ed1",
+      "uploads": 1
+    },
+    {
+      "channel_id": "UCIoPRMQON2-TuS2-nOKXWMQ",
+      "channel_title": "Ph\u1ed1 X\u00e1 S\u00c0I G\u00d2N",
       "uploads": 1
     },
     {
@@ -177,8 +222,13 @@
       "uploads": 1
     },
     {
-      "channel_id": "UCRNNTsT9f7E5gN1JRaYdQXg",
-      "channel_title": "\u0110I \u0110\u00c2U \u0102N G\u00cc ?",
+      "channel_id": "UCP33utDHhNj5xJDiaB9fq0g",
+      "channel_title": "Thailand and more",
+      "uploads": 1
+    },
+    {
+      "channel_id": "UCQ7rR102IuvruSEqoWvSeUg",
+      "channel_title": "Jenny Food Monster",
       "uploads": 1
     },
     {
@@ -197,8 +247,18 @@
       "uploads": 1
     },
     {
+      "channel_id": "UCTEc4Dj4bxn736Vjl4lc1pw",
+      "channel_title": "World Towning",
+      "uploads": 1
+    },
+    {
       "channel_id": "UCV4St2tsxENK23lLJBrQ3wg",
       "channel_title": "VIETNAM MARKET ",
+      "uploads": 1
+    },
+    {
+      "channel_id": "UCVKFb_Fs1eYrNzWMXMLzuOA",
+      "channel_title": "Vegan Everywhere!",
       "uploads": 1
     },
     {
@@ -267,8 +327,28 @@
       "uploads": 1
     },
     {
+      "channel_id": "UCo7a6riBFJ3tkeHjvkXPn1g",
+      "channel_title": "CNBC International",
+      "uploads": 1
+    },
+    {
       "channel_id": "UCp6nlKj9ETQmf2J48Kq-c5g",
       "channel_title": "Curious About Vietnam",
+      "uploads": 1
+    },
+    {
+      "channel_id": "UCrFAMmy03MQlzfWWEYmMoaA",
+      "channel_title": "T\u00fd v\u00e0 Nh\u1eefng c\u00e2u chuy\u1ec7n",
+      "uploads": 1
+    },
+    {
+      "channel_id": "UCsdKYg5O1zpL6bTR3hVDpgw",
+      "channel_title": "TeamCanlasTV - Manyaman Keni!",
+      "uploads": 1
+    },
+    {
+      "channel_id": "UCu58oAf7aP32-hiCIErjjag",
+      "channel_title": "EpicSpouse",
       "uploads": 1
     },
     {
@@ -279,6 +359,16 @@
     {
       "channel_id": "UCw10Jty04JFLfYyqmwonDGQ",
       "channel_title": "Curiosity Spirit",
+      "uploads": 1
+    },
+    {
+      "channel_id": "UCw4Qy21mQQHksJZ1sOT_9vA",
+      "channel_title": "Nicole's Travel Tips",
+      "uploads": 1
+    },
+    {
+      "channel_id": "UCyblaFB45aIwXqmMF8_2OCg",
+      "channel_title": "\u1ed0NG K\u00cdNH \u0110\u00d3 \u0110\u00c2Y",
       "uploads": 1
     },
     {

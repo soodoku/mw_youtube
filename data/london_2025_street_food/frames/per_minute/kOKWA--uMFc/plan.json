@@ -1,0 +1,106 @@
+{
+  "video_id": "kOKWA--uMFc",
+  "seed": "20261121",
+  "duration": "1011341/1000",
+  "per_interval": 6,
+  "capture_method": "chrome",
+  "source_sha256": null,
+  "first_time": null,
+  "source": {
+    "watch_url": "https://www.youtube.com/watch?v=kOKWA--uMFc",
+    "opened_utc": "2026-12-09T17:43:35.324049+00:00",
+    "browser_version": "158.0.8127.108"
+  },
+  "moments": [
+    {
+      "interval": 0,
+      "rank": 1,
+      "requested_ms": 232910
+    },
+    {
+      "interval": 0,
+      "rank": 2,
+      "requested_ms": 36163
+    },
+    {
+      "interval": 0,
+      "rank": 3,
+      "requested_ms": 189769
+    },
+    {
+      "interval": 0,
+      "rank": 4,
+      "requested_ms": 87250
+    },
+    {
+      "interval": 0,
+      "rank": 5,
+      "requested_ms": 101352
+    },
+    {
+      "interval": 0,
+      "rank": 6,
+      "requested_ms": 326650
+    },
+    {
+      "interval": 1,
+      "rank": 1,
+      "requested_ms": 495070
+    },
+    {
+      "interval": 1,
+      "rank": 2,
+      "requested_ms": 367784
+    },
+    {
+      "interval": 1,
+      "rank": 3,
+      "requested_ms": 650098
+    },
+    {
+      "interval": 1,
+      "rank": 4,
+      "requested_ms": 434974
+    },
+    {
+      "interval": 1,
+      "rank": 5,
+      "requested_ms": 635095
+    },
+    {
+      "interval": 1,
+      "rank": 6,
+      "requested_ms": 470068
+    },
+    {
+      "interval": 2,
+      "rank": 1,
+      "requested_ms": 763965
+    },
+    {
+      "interval": 2,
+      "rank": 2,
+      "requested_ms": 876473
+    },
+    {
+      "interval": 2,
+      "rank": 3,
+      "requested_ms": 911266
+    },
+    {
+      "interval": 2,
+      "rank": 4,
+      "requested_ms": 897301
+    },
+    {
+      "interval": 2,
+      "rank": 5,
+      "requested_ms": 955828
+    },
+    {
+      "interval": 2,
+      "rank": 6,
+      "requested_ms": 802026
+    }
+  ]
+}
