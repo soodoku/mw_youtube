@@ -1,0 +1,46 @@
+{
+  "video_id": "MYfpvx3N-PY",
+  "seed": "20261121",
+  "duration": "298461/1000",
+  "per_interval": 2,
+  "capture_method": "chrome",
+  "source_sha256": null,
+  "first_time": null,
+  "source": {
+    "watch_url": "https://www.youtube.com/watch?v=MYfpvx3N-PY",
+    "opened_utc": "2026-12-09T06:06:29.117643+00:00",
+    "browser_version": "158.0.8127.108"
+  },
+  "moments": [
+    {
+      "interval": 0,
+      "rank": 1,
+      "requested_ms": 50110
+    },
+    {
+      "interval": 0,
+      "rank": 2,
+      "requested_ms": 80004
+    },
+    {
+      "interval": 1,
+      "rank": 1,
+      "requested_ms": 170909
+    },
+    {
+      "interval": 1,
+      "rank": 2,
+      "requested_ms": 194736
+    },
+    {
+      "interval": 2,
+      "rank": 1,
+      "requested_ms": 286548
+    },
+    {
+      "interval": 2,
+      "rank": 2,
+      "requested_ms": 204735
+    }
+  ]
+}
